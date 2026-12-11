@@ -1,0 +1,240 @@
+{
+ "info": {
+  "layers": {
+   "14": {
+    "experts": [
+     40,
+     100,
+     126,
+     115
+    ],
+    "prefill_share_of_selected": 0.21707454819277108,
+    "convert_s": 3.633448957989458,
+    "planned": [
+     "ios18.gelu:MLNeuralEngineComputeDevice",
+     "ios18.matmul:MLNeuralEngineComputeDevice",
+     "ios18.mul:MLNeuralEngineComputeDevice"
+    ],
+    "shape_warmup_s": 0.010365709022153169
+   }
+  },
+  "topn": 4,
+  "overlap": false,
+  "buckets": [
+   8,
+   16,
+   32,
+   64,
+   128,
+   256
+  ],
+  "setup_s": 6.868683709006291,
+  "engine": "resident",
+  "offload": false,
+  "opt": "b_fused",
+  "arg": "14:4",
+  "time": "2026-12-09 05:07:07"
+ },
+ "rows": [
+  {
+   "input": 128,
+   "output": 128,
+   "B0_ttft_ms": 203.4712919848971,
+   "opt_ttft_ms": 213.06391601683572,
+   "B0_prefill_tps": 629.0813743370783,
+   "opt_prefill_tps": 600.7586943529461,
+   "B0_decode_tps": 46.78200078369631,
+   "opt_decode_tps": 46.88869869942272,
+   "B0_e2e_ms": 2918.190583004616,
+   "opt_e2e_ms": 2921.6057080193423,
+   "tokens_equal": true,
+   "first_divergence": null
+  },
+  {
+   "input": 128,
+   "output": 256,
+   "B0_ttft_ms": 206.29941602237523,
+   "opt_ttft_ms": 211.8079589563422,
+   "B0_prefill_tps": 620.4574034572988,
+   "opt_prefill_tps": 604.321011498833,
+   "B0_decode_tps": 46.38646553019538,
+   "opt_decode_tps": 46.659045742713204,
+   "B0_e2e_ms": 5703.592583013233,
+   "opt_e2e_ms": 5676.98616697453,
+   "tokens_equal": false,
+   "first_divergence": 183
+  },
+  {
+   "input": 128,
+   "output": 512,
+   "B0_ttft_ms": 207.8279170091264,
+   "opt_ttft_ms": 248.04600002244115,
+   "B0_prefill_tps": 615.8941582154197,
+   "opt_prefill_tps": 516.0333163543037,
+   "B0_decode_tps": 44.72514293475316,
+   "opt_decode_tps": 43.6284468702294,
+   "B0_e2e_ms": 11633.16870899871,
+   "opt_e2e_ms": 11960.587624984328,
+   "tokens_equal": false,
+   "first_divergence": 183
+  },
+  {
+   "input": 512,
+   "output": 128,
+   "B0_ttft_ms": 750.3008749918081,
+   "opt_ttft_ms": 760.0415420019999,
+   "B0_prefill_tps": 682.392913383701,
+   "opt_prefill_tps": 673.6473886037307,
+   "B0_decode_tps": 41.250898870828756,
+   "opt_decode_tps": 41.71661574387268,
+   "B0_e2e_ms": 3829.0216659661382,
+   "opt_e2e_ms": 3804.392042045947,
+   "tokens_equal": true,
+   "first_divergence": null
+  },
+  {
+   "input": 512,
+   "output": 256,
+   "B0_ttft_ms": 809.1058330028318,
+   "opt_ttft_ms": 859.892791020684,
+   "B0_prefill_tps": 632.7973166375727,
+   "opt_prefill_tps": 595.4230636033839,
+   "B0_decode_tps": 39.93868915066528,
+   "opt_decode_tps": 39.03832829012653,
+   "B0_e2e_ms": 7193.892249953933,
+   "opt_e2e_ms": 7391.934790997766,
+   "tokens_equal": false,
+   "first_divergence": 160
+  },
+  {
+   "input": 512,
+   "output": 512,
+   "B0_ttft_ms": 957.5409170356579,
+   "opt_ttft_ms": 926.4617090229876,
+   "B0_prefill_tps": 534.7029989956384,
+   "opt_prefill_tps": 552.6402170899609,
+   "B0_decode_tps": 35.08611648908883,
+   "opt_decode_tps": 36.62668122565016,
+   "B0_e2e_ms": 15521.706208994146,
+   "opt_e2e_ms": 14878.039709001314,
+   "tokens_equal": false,
+   "first_divergence": 160
+  }
+ ],
+ "stats_total": {
+  "calls": 10,
+  "ane_calls": 10,
+  "rows": 4697,
+  "padded_rows": 3495,
+  "host_s": 1.5224903780617751,
+  "fp16_overflow": 0,
+  "bucket_hist": {},
+  "gpu_pairs": 11687,
+  "skipped_pairs": 4697,
+  "prefill_gpu_eval_s": 0.0709183340659365,
+  "prefill_ane_s": 0.1366882500005886,
+  "prefill_wall_s": 0.22988133400212973,
+  "per_forward": [
+   {
+    "layer": 14,
+    "tokens": 128,
+    "gpu_eval_s": 0.003971541009377688,
+    "ane_s": 0.01435020798817277,
+    "wall_s": 0.020321874995715916,
+    "overlap": false,
+    "pack_s": 0.0003350829938426614,
+    "call_s": 0.013499833003152162
+   },
+   {
+    "layer": 14,
+    "tokens": 128,
+    "gpu_eval_s": 0.0037761670537292957,
+    "ane_s": 0.0030245420057326555,
+    "wall_s": 0.007523417007178068,
+    "overlap": false,
+    "pack_s": 0.0002466249861754477,
+    "call_s": 0.002406708023045212
+   },
+   {
+    "layer": 14,
+    "tokens": 128,
+    "gpu_eval_s": 0.004431166977155954,
+    "ane_s": 0.0028416249551810324,
+    "wall_s": 0.008145916974171996,
+    "overlap": false,
+    "pack_s": 0.00013191701145842671,
+    "call_s": 0.0023229169892147183
+   },
+   {
+    "layer": 14,
+    "tokens": 128,
+    "gpu_eval_s": 0.004508958023507148,
+    "ane_s": 0.03139445901615545,
+    "wall_s": 0.03674362495075911,
+    "overlap": false,
+    "pack_s": 0.00013558397768065333,
+    "call_s": 0.030906833009794354
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.008001499983947724,
+    "ane_s": 0.021388875029515475,
+    "wall_s": 0.032411167048849165,
+    "overlap": false,
+    "pack_s": 0.0003400829737074673,
+    "call_s": 0.019702458987012506
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.009806082991417497,
+    "ane_s": 0.008449457993265241,
+    "wall_s": 0.020513500028755516,
+    "overlap": false,
+    "pack_s": 0.000533541024196893,
+    "call_s": 0.006611666991375387
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.007672834035474807,
+    "ane_s": 0.013473958009853959,
+    "wall_s": 0.0241030830075033,
+    "overlap": false,
+    "pack_s": 0.0003060420276597142,
+    "call_s": 0.01207183301448822
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.010571125021670014,
+    "ane_s": 0.007233958051074296,
+    "wall_s": 0.02114008303033188,
+    "overlap": false,
+    "pack_s": 0.0004620839608833194,
+    "call_s": 0.005566583015024662
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.008860874979291111,
+    "ane_s": 0.025554291962180287,
+    "wall_s": 0.036999791976995766,
+    "overlap": false,
+    "pack_s": 0.0003214579774066806,
+    "call_s": 0.024403208983130753
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.009318083990365267,
+    "ane_s": 0.008976874989457428,
+    "wall_s": 0.021978874981869012,
+    "overlap": false,
+    "pack_s": 0.00039912498323246837,
+    "call_s": 0.006910916999913752
+   }
+  ]
+ }
+}

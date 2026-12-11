@@ -1,0 +1,238 @@
+[
+ {
+  "mode": "reuse",
+  "config": "gpu_only",
+  "start_epoch": 1796791336.436147,
+  "end_epoch": 1796791344.4464269,
+  "wall_s": 8.010258375026751,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "gpu": {
+   "calls": 28095,
+   "calls_per_s": 3507.3775007795766,
+   "median_ms": 0.2862920518964529,
+   "p95_ms": 0.29850000282749534,
+   "logical_weight_GBps": 11.733608750128003,
+   "tokens_per_s": 28059.020006236613
+  }
+ },
+ {
+  "mode": "reuse",
+  "config": "ane_only",
+  "start_epoch": 1796791347.961741,
+  "end_epoch": 1796791355.96319,
+  "wall_s": 8.001429166994058,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "ane": {
+   "calls": 15645,
+   "calls_per_s": 1955.2756980635056,
+   "median_ms": 0.5111670470796525,
+   "p95_ms": 0.5239580059424043,
+   "logical_weight_GBps": 23.257582088914617,
+   "tokens_per_s": 250275.28935212872
+  }
+ },
+ {
+  "mode": "reuse",
+  "config": "both",
+  "start_epoch": 1796791359.990935,
+  "end_epoch": 1796791368.003353,
+  "wall_s": 8.012395625002682,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "gpu": {
+   "calls": 5794,
+   "calls_per_s": 723.1295446669934,
+   "median_ms": 1.3504999806173146,
+   "p95_ms": 2.0590000203810632,
+   "logical_weight_GBps": 2.4191633637653176,
+   "tokens_per_s": 5785.036357335947
+  },
+  "ane": {
+   "calls": 6042,
+   "calls_per_s": 754.0815859299231,
+   "median_ms": 1.3077500043436885,
+   "p95_ms": 2.047582995146513,
+   "logical_weight_GBps": 8.969637583013874,
+   "tokens_per_s": 96522.44299903016
+  }
+ },
+ {
+  "mode": "reuse",
+  "config": "gpu_only",
+  "start_epoch": 1796791371.519685,
+  "end_epoch": 1796791379.5296059,
+  "wall_s": 8.009900041972287,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "gpu": {
+   "calls": 28028,
+   "calls_per_s": 3499.1697590646377,
+   "median_ms": 0.2864580019377172,
+   "p95_ms": 0.298250000923872,
+   "logical_weight_GBps": 11.706150505332912,
+   "tokens_per_s": 27993.3580725171
+  }
+ },
+ {
+  "mode": "reuse",
+  "config": "ane_only",
+  "start_epoch": 1796791383.0537758,
+  "end_epoch": 1796791391.064285,
+  "wall_s": 8.010488583007827,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "ane": {
+   "calls": 15663,
+   "calls_per_s": 1955.3114442014173,
+   "median_ms": 0.5110829952172935,
+   "p95_ms": 0.5240410100668669,
+   "logical_weight_GBps": 23.25800728150391,
+   "tokens_per_s": 250279.86485778142
+  }
+ },
+ {
+  "mode": "reuse",
+  "config": "both",
+  "start_epoch": 1796791395.090913,
+  "end_epoch": 1796791403.103072,
+  "wall_s": 8.0121379159973,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "gpu": {
+   "calls": 5675,
+   "calls_per_s": 708.3003387484265,
+   "median_ms": 1.387708995025605,
+   "p95_ms": 2.0599999697878957,
+   "logical_weight_GBps": 2.3695536196516964,
+   "tokens_per_s": 5666.402709987412
+  },
+  "ane": {
+   "calls": 5895,
+   "calls_per_s": 735.7586778717135,
+   "median_ms": 1.359540969133377,
+   "p95_ms": 2.0488339941948652,
+   "logical_weight_GBps": 8.751690549409613,
+   "tokens_per_s": 94177.11076757933
+  }
+ },
+ {
+  "mode": "noreuse",
+  "config": "gpu_only",
+  "start_epoch": 1796791406.613139,
+  "end_epoch": 1796791414.623404,
+  "wall_s": 8.010244040982798,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "gpu": {
+   "calls": 28606,
+   "calls_per_s": 3571.1770894423653,
+   "median_ms": 0.2809590077959001,
+   "p95_ms": 0.2934579970315099,
+   "logical_weight_GBps": 11.947044404437204,
+   "tokens_per_s": 28569.416715538922
+  }
+ },
+ {
+  "mode": "noreuse",
+  "config": "ane_only",
+  "start_epoch": 1796791418.143252,
+  "end_epoch": 1796791426.146275,
+  "wall_s": 8.003002417040989,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "ane": {
+   "calls": 16026,
+   "calls_per_s": 2002.4984580631196,
+   "median_ms": 0.5009580054320395,
+   "p95_ms": 0.5123330047354102,
+   "logical_weight_GBps": 23.819286618993868,
+   "tokens_per_s": 256319.8026320793
+  }
+ },
+ {
+  "mode": "noreuse",
+  "config": "both",
+  "start_epoch": 1796791430.1806028,
+  "end_epoch": 1796791438.194407,
+  "wall_s": 8.013783457980026,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "gpu": {
+   "calls": 5373,
+   "calls_per_s": 670.4698259159516,
+   "median_ms": 1.4674589619971812,
+   "p95_ms": 2.226583019364625,
+   "logical_weight_GBps": 2.2429951193778312,
+   "tokens_per_s": 5363.7586073276125
+  },
+  "ane": {
+   "calls": 5489,
+   "calls_per_s": 684.944886367515,
+   "median_ms": 1.4555830275639892,
+   "p95_ms": 2.213125000707805,
+   "logical_weight_GBps": 8.147271475246136,
+   "tokens_per_s": 87672.94545504192
+  }
+ },
+ {
+  "mode": "noreuse",
+  "config": "gpu_only",
+  "start_epoch": 1796791441.719083,
+  "end_epoch": 1796791449.729162,
+  "wall_s": 8.010058582993224,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "gpu": {
+   "calls": 28432,
+   "calls_per_s": 3549.537085829332,
+   "median_ms": 0.28254202334210277,
+   "p95_ms": 0.29604200972244143,
+   "logical_weight_GBps": 11.874649763230135,
+   "tokens_per_s": 28396.296686634658
+  }
+ },
+ {
+  "mode": "noreuse",
+  "config": "ane_only",
+  "start_epoch": 1796791453.256418,
+  "end_epoch": 1796791461.2643971,
+  "wall_s": 8.007958750007674,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "ane": {
+   "calls": 15504,
+   "calls_per_s": 1936.0739089702656,
+   "median_ms": 0.5171669763512909,
+   "p95_ms": 0.5290409899316728,
+   "logical_weight_GBps": 23.029180955236974,
+   "tokens_per_s": 247817.460348194
+  }
+ },
+ {
+  "mode": "noreuse",
+  "config": "both",
+  "start_epoch": 1796791465.2912,
+  "end_epoch": 1796791473.3031948,
+  "wall_s": 8.011974667024333,
+  "n_gpu_tokens": 8,
+  "n_ane_tokens": 128,
+  "gpu": {
+   "calls": 5441,
+   "calls_per_s": 679.108487748227,
+   "median_ms": 1.4582910225726664,
+   "p95_ms": 2.1638330072164536,
+   "logical_weight_GBps": 2.271894967780821,
+   "tokens_per_s": 5432.867901985816
+  },
+  "ane": {
+   "calls": 5646,
+   "calls_per_s": 704.6951887201783,
+   "median_ms": 1.424728485289961,
+   "p95_ms": 2.1311669843271375,
+   "logical_weight_GBps": 8.382197055665758,
+   "tokens_per_s": 90200.98415618282
+  }
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "drafter": "ane",
+ "target": "<repo>/models/gemma-3-270m-it-bf16",
+ "stand_in": "mlx_lm target (not FreeToken)",
+ "drafter_build_s": 17.27813696861267,
+ "new": 128,
+ "workloads": {
+  "doc_questions": {
+   "prompt_len": 634,
+   "base_decode_s": 0.6717181249987334,
+   "base_tok_s": 189.06740085395117,
+   "spec": {
+    "1": {
+     "decode_s": 0.7951789160142653,
+     "tok_s": 159.71248412441767,
+     "speedup": 0.8447383494090065,
+     "equal_to_base": false,
+     "first_diff": 9,
+     "tokens_per_verify": 1.7162162162162162,
+     "verify_steps": 74,
+     "accepted": 53,
+     "verify_s": 0.44504108105320483,
+     "draft_calls": 127,
+     "draft_s": 0.3432822950417176,
+     "drafter_prefill_s": 0.11144166701706126
+    },
+    "2": {
+     "decode_s": 0.7251923329895362,
+     "tok_s": 175.1259551744771,
+     "speedup": 0.9262620334520629,
+     "equal_to_base": false,
+     "first_diff": 18,
+     "tokens_per_verify": 2.3518518518518516,
+     "verify_steps": 54,
+     "accepted": 75,
+     "verify_s": 0.3360783798270859,
+     "draft_calls": 143,
+     "draft_s": 0.38131250109290704,
+     "drafter_prefill_s": 0.10793900000862777
+    }
+   }
+  }
+ }
+}

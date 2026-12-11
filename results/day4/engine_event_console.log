@@ -1,0 +1,45 @@
+== n4_ftsplit_L14_6s8_ka_event_c256_cool (b_ftsplit 14:6:8:keepalive:event resident) start 12:58:35
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "256", "swa": "3", "setup_s": 0.9547735830419697, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive:event", "time": "2026-12-10 12:58:42"}
+in 128 out 128: TTFT 181 -> 179 ms, decode 48.9 -> 49.2 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 182 -> 184 ms, decode 43.7 -> 47.7 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 184 -> 189 ms, decode 43.6 -> 44.2 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 548 -> 1400 ms, decode 43.4 -> 43.4 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 555 -> 597 ms, decode 42.9 -> 43.5 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 588 -> 597 ms, decode 41.9 -> 42.5 tok/s, tokens equal False (first diff 160)
+== n4_ftsplit_L14_6s8_ka_event_c256_cool done 13:00:12
+== n4_ftsplit_L14_6s8_ka_aneforge_c256_b_cool (b_ftsplit 14:6:8:keepalive:aneforge resident) start 13:05:12
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "256", "swa": "3", "setup_s": 3.4299926250241697, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive:aneforge", "time": "2026-12-10 13:05:20"}
+in 128 out 128: TTFT 176 -> 181 ms, decode 50.2 -> 49.1 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 175 -> 180 ms, decode 47.2 -> 46.7 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 178 -> 191 ms, decode 45.4 -> 43.9 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 570 -> 601 ms, decode 43.0 -> 43.1 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 573 -> 611 ms, decode 42.5 -> 43.2 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 604 -> 612 ms, decode 41.9 -> 41.8 tok/s, tokens equal False (first diff 160)
+== n4_ftsplit_L14_6s8_ka_aneforge_c256_b_cool done 13:06:50
+== n4_ftsplit_L14_6s8_ka_event_c512_cool (b_ftsplit 14:6:8:keepalive:event resident) start 13:11:50
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "512", "swa": "4", "setup_s": 4.580912999983411, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive:event", "time": "2026-12-10 13:12:00"}
+in 128 out 128: TTFT 173 -> 182 ms, decode 50.4 -> 49.3 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 177 -> 183 ms, decode 48.0 -> 45.9 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 175 -> 188 ms, decode 46.1 -> 45.1 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 506 -> 540 ms, decode 45.3 -> 45.2 tok/s, tokens equal False (first diff 30)
+in 512 out 256: TTFT 508 -> 542 ms, decode 44.4 -> 43.9 tok/s, tokens equal False (first diff 30)
+in 512 out 512: TTFT 533 -> 548 ms, decode 42.5 -> 42.5 tok/s, tokens equal False (first diff 30)
+== n4_ftsplit_L14_6s8_ka_event_c512_cool done 13:13:25
+== n4_ftsplit_L14_6s8_ka_aneforge_c512_cool (b_ftsplit 14:6:8:keepalive:aneforge resident) start 13:18:25
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "512", "swa": "4", "setup_s": 4.2450350419967435, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive:aneforge", "time": "2026-12-10 13:18:36"}
+in 128 out 128: TTFT 172 -> 184 ms, decode 50.1 -> 48.9 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 181 -> 181 ms, decode 47.4 -> 45.9 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 182 -> 190 ms, decode 45.6 -> 44.4 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 504 -> 540 ms, decode 44.6 -> 44.5 tok/s, tokens equal False (first diff 30)
+in 512 out 256: TTFT 511 -> 536 ms, decode 43.7 -> 43.6 tok/s, tokens equal False (first diff 30)
+in 512 out 512: TTFT 533 -> 540 ms, decode 42.0 -> 42.1 tok/s, tokens equal False (first diff 30)
+== n4_ftsplit_L14_6s8_ka_aneforge_c512_cool done 13:20:04
+== n4_ftsplit_L14_6s8_ka_event_c256_cool2 (b_ftsplit 14:6:8:keepalive:event resident) start 13:25:09
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "256", "swa": "3", "setup_s": 4.506274249986745, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive:event", "time": "2026-12-10 13:25:18"}
+in 128 out 128: TTFT 173 -> 182 ms, decode 50.3 -> 49.1 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 174 -> 183 ms, decode 47.3 -> 48.0 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 175 -> 188 ms, decode 45.7 -> 44.2 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 567 -> 596 ms, decode 43.0 -> 43.1 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 572 -> 612 ms, decode 42.8 -> 43.6 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 599 -> 618 ms, decode 42.2 -> 42.1 tok/s, tokens equal False (first diff 160)
+== n4_ftsplit_L14_6s8_ka_event_c256_cool2 done 13:26:45

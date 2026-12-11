@@ -1,0 +1,18 @@
+== n4_ftsplit_L14_6s8_ka_aneforge_c256 (b_ftsplit 14:6:8:keepalive:aneforge resident) start 11:57:06
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "256", "swa": "3", "setup_s": 4.416249874979258, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive:aneforge", "time": "2026-12-10 11:57:18"}
+in 128 out 128: TTFT 183 -> 191 ms, decode 45.8 -> 46.4 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 182 -> 193 ms, decode 41.9 -> 45.8 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 185 -> 232 ms, decode 40.4 -> 38.6 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 676 -> 678 ms, decode 37.9 -> 37.8 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 747 -> 771 ms, decode 32.3 -> 29.3 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 1042 -> 848 ms, decode 28.5 -> 27.8 tok/s, tokens equal False (first diff 160)
+== n4_ftsplit_L14_6s8_ka_aneforge_c256 done 11:59:10
+== n4_ftsplit_L14_6s8_ka_c256 (b_ftsplit 14:6:8:keepalive resident) start 12:01:10
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "256", "swa": "3", "setup_s": 8.940033124992624, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive", "time": "2026-12-10 12:01:25"}
+in 128 out 128: TTFT 176 -> 185 ms, decode 48.8 -> 48.2 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 180 -> 187 ms, decode 46.6 -> 47.3 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 183 -> 199 ms, decode 44.6 -> 42.4 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 705 -> 712 ms, decode 40.2 -> 40.5 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 763 -> 881 ms, decode 37.5 -> 34.8 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 1304 -> 1088 ms, decode 24.7 -> 29.2 tok/s, tokens equal False (first diff 160)
+== n4_ftsplit_L14_6s8_ka_c256 done 12:03:21

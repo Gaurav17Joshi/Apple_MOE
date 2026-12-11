@@ -1,0 +1,32 @@
+{
+ "residual_scale": 8.0,
+ "V": 32699,
+ "N": 8,
+ "C": 1024,
+ "weights": "fp16",
+ "plan": {
+  "MLNeuralEngineComputeDevice": 1273
+ },
+ "non_ane_ops": [],
+ "workloads": {
+  "short_code": {
+   "positions": 286,
+   "argmax_agree_all": 0.6818181818181818,
+   "argmax_agree_target_part": 0.7042801556420234,
+   "logit_rel_rms_median": 0.6419177055358887,
+   "all_finite": true,
+   "step_ms_median": 4.730000015115365,
+   "step_ms_p90": 5.010749999200925
+  },
+  "doc_questions": {
+   "positions": 890,
+   "argmax_agree_all": 0.5550561797752809,
+   "argmax_agree_target_part": 0.5719844357976653,
+   "logit_rel_rms_median": 0.4914393275976181,
+   "all_finite": true,
+   "step_ms_median": 4.635020508430898,
+   "step_ms_p90": 4.855404375120997
+  }
+ },
+ "call_only_ms_median": 4.589500022120774
+}

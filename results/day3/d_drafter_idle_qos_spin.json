@@ -1,0 +1,98 @@
+[
+ {
+  "mode": "qos_ui",
+  "gap_ms": 0,
+  "median_ms": 3.0755000188946724,
+  "p90_ms": 3.248666995204985,
+  "pings": 0,
+  "model_call_median_ms": 3.0239999759942293
+ },
+ {
+  "mode": "qos_ui",
+  "gap_ms": 5,
+  "median_ms": 6.925291963852942,
+  "p90_ms": 10.149625013582408,
+  "pings": 0,
+  "model_call_median_ms": 6.554874998982996
+ },
+ {
+  "mode": "qos_ui",
+  "gap_ms": 10,
+  "median_ms": 8.772082976065576,
+  "p90_ms": 10.638083040248603,
+  "pings": 0,
+  "model_call_median_ms": 8.451292000245303
+ },
+ {
+  "mode": "qos_ui",
+  "gap_ms": 20,
+  "median_ms": 8.959874976426363,
+  "p90_ms": 10.819459042977542,
+  "pings": 0,
+  "model_call_median_ms": 8.495624992065132
+ },
+ {
+  "mode": "qos_ui",
+  "gap_ms": 30,
+  "median_ms": 9.36487497529015,
+  "p90_ms": 11.098042014054954,
+  "pings": 0,
+  "model_call_median_ms": 8.959666010923684
+ },
+ {
+  "mode": "qos_ui",
+  "gap_ms": 50,
+  "median_ms": 10.73549996362999,
+  "p90_ms": 11.249832983594388,
+  "pings": 0,
+  "model_call_median_ms": 10.400875005871058
+ },
+ {
+  "mode": "spinproc",
+  "gap_ms": 0,
+  "median_ms": 3.065333003178239,
+  "p90_ms": 3.2451250008307397,
+  "pings": 0,
+  "model_call_median_ms": 3.0118749709799886
+ },
+ {
+  "mode": "spinproc",
+  "gap_ms": 5,
+  "median_ms": 3.0516660190187395,
+  "p90_ms": 3.3918750123120844,
+  "pings": 0,
+  "model_call_median_ms": 2.997874980792403
+ },
+ {
+  "mode": "spinproc",
+  "gap_ms": 10,
+  "median_ms": 3.091083955951035,
+  "p90_ms": 3.193999989889562,
+  "pings": 0,
+  "model_call_median_ms": 3.0342090176418424
+ },
+ {
+  "mode": "spinproc",
+  "gap_ms": 20,
+  "median_ms": 3.076291992329061,
+  "p90_ms": 3.465708054136485,
+  "pings": 0,
+  "model_call_median_ms": 3.0149579979479313
+ },
+ {
+  "mode": "spinproc",
+  "gap_ms": 30,
+  "median_ms": 3.1053749844431877,
+  "p90_ms": 3.1910829711705446,
+  "pings": 0,
+  "model_call_median_ms": 3.051208972465247
+ },
+ {
+  "mode": "spinproc",
+  "gap_ms": 50,
+  "median_ms": 3.1550840358249843,
+  "p90_ms": 3.3178749727085233,
+  "pings": 0,
+  "model_call_median_ms": 3.0931660439819098
+ }
+]

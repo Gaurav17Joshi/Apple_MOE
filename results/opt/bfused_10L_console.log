@@ -1,0 +1,9 @@
+== bfused_10L_top6_overlap (b_fused 2,5,8,11,14,17,20,23,26,29:6:overlap resident) start 03:59:47
+setup: {"layers": {"2": {"experts": [6, 121, 61, 98, 15, 39], "prefill_share_of_selected": 0.2791039156626506, "convert_s": 4.938812416046858, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.021971458045300096}, "5": {"experts": [30, 104, 2, 75, 22, 49], "prefill_share_of_selected": 0.30974209337349395, "convert_s": 5.16420866700355, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0
+in 128 out 128: TTFT 178 -> 12582 ms, decode 48.4 -> 48.8 tok/s, tokens equal False (first diff 27)
+in 128 out 256: TTFT 181 -> 11178 ms, decode 47.6 -> 47.6 tok/s, tokens equal False (first diff 27)
+in 128 out 512: TTFT 180 -> 14498 ms, decode 46.2 -> 45.4 tok/s, tokens equal False (first diff 27)
+in 512 out 128: TTFT 561 -> 37495 ms, decode 44.4 -> 44.7 tok/s, tokens equal False (first diff 106)
+in 512 out 256: TTFT 559 -> 31064 ms, decode 43.6 -> 42.7 tok/s, tokens equal False (first diff 106)
+in 512 out 512: TTFT 560 -> 28708 ms, decode 41.4 -> 42.2 tok/s, tokens equal False (first diff 106)
+== bfused_10L_top6_overlap done 04:05:33

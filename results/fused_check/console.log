@@ -1,0 +1,39 @@
+== fused 19:30:48
+Traceback (most recent call last):
+  File "<repo>/bench/fused_check.py", line 36, in main
+    sched = Scheduler(config, eos_token_ids=set())
+  File "<repo>/FreeToken-metal/python/ftmetal/scheduler/scheduler.py", line 116, in __init__
+    self.engine = Engine(config)
+                  ~~~~~~^^^^^^^^
+  File "<repo>/FreeToken-metal/python/ftmetal/engine/engine.py", line 444, in __init__
+    report = plan_budget(
+        budget,
+    ...<5 lines>...
+        experts_bytes,
+    )
+  File "<repo>/FreeToken-metal/python/ftmetal/engine/cache_budget.py", line 255, in plan_budget
+    raise RuntimeError("model does not fit the memory budget:\n" + "\n".join(report.lines()))
+RuntimeError: model does not fit the memory budget:
+budget         16.76 GiB
+weights        14.29 GiB
+swa window      2.93 GiB
+activations     5.25 GiB
+encoder         0.35 GiB
+graphs          0.01 GiB
+kv pages       -6.07 GiB
+exit 1 19:30:52
+== auto 19:30:52
+{"strategy": "auto", "time": "2026-12-08 19:30:53", "swap_before": "total = 2048.00M  used = 1543.19M  free = 504.81M  (encrypted)", "load_s": 2.2128627080237493, "offload": true, "mlx_active_gb": 14.725069208, "swap_after_load": "total = 2048.00M  used = 1543.19M  free = 504.81M  (encrypted)"}
+-1 128 128 ok 180.2 48.1 total = 2048.00M  used = 1543.19M  free = 504.81M  (encrypted)
+-1 8192 512 ok 551.8 43.9 total = 2048.00M  used = 1543.19M  free = 504.81M  (encrypted)
+0 128 128 ok 163.1 50.6 total = 2048.00M  used = 1535.19M  free = 512.81M  (encrypted)
+0 8192 512 ok 522.0 44.4 total = 2048.00M  used = 1535.19M  free = 512.81M  (encrypted)
+1 128 128 ok 181.8 49.9 total = 2048.00M  used = 1535.19M  free = 512.81M  (encrypted)
+1 8192 512 ok 506.3 44.0 total = 2048.00M  used = 1535.19M  free = 512.81M  (encrypted)
+2 128 128 ok 156.7 49.7 total = 2048.00M  used = 1535.19M  free = 512.81M  (encrypted)
+2 8192 512 ok 488.9 43.0 total = 2048.00M  used = 1535.19M  free = 512.81M  (encrypted)
+3 128 128 ok 180.6 48.4 total = 2048.00M  used = 1535.19M  free = 512.81M  (encrypted)
+3 8192 512 ok 444.2 37.2 total = 2048.00M  used = 1535.19M  free = 512.81M  (encrypted)
+4 128 128 ok 177.4 41.4 total = 2048.00M  used = 1535.19M  free = 512.81M  (encrypted)
+4 8192 512 ok 382.6 31.6 total = 2048.00M  used = 1535.19M  free = 512.81M  (encrypted)
+exit 0 19:34:15

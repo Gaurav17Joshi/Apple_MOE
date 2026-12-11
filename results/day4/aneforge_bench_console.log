@@ -1,0 +1,44 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+floor {"aneforge_ms": [0.06735397619195282, 0.0521207635756582], "coreml_native_ms": [0.024229491828009486, 0.021249987185001373]}
+{"backend": "coreml", "rows": 1, "ms_median": 2.8804, "ms_p10": 2.8183, "compile_s": 2.258, "max_err_rel_to_max": 0.0016, "expert_rows_per_s": 5554.7127}
+{"backend": "aneforge", "rows": 1, "ms_median": 2.8192, "ms_p10": 2.7727, "compile_s": 0.7675, "max_err_rel_to_max": 0.0007, "expert_rows_per_s": 5675.4363}
+{"backend": "coreml", "rows": 8, "ms_median": 2.983, "ms_p10": 2.8636, "compile_s": 2.2396, "max_err_rel_to_max": 0.001, "expert_rows_per_s": 42910.1244}
+{"backend": "aneforge", "rows": 8, "ms_median": 2.7969, "ms_p10": 2.7682, "compile_s": 0.7123, "max_err_rel_to_max": 0.0005, "expert_rows_per_s": 45764.6751}
+{"backend": "coreml", "rows": 32, "ms_median": 3.1433, "ms_p10": 3.0614, "compile_s": 2.3291, "max_err_rel_to_max": 0.0009, "expert_rows_per_s": 162887.6418}
+{"backend": "aneforge", "rows": 32, "ms_median": 2.9605, "ms_p10": 2.9441, "compile_s": 0.7706, "max_err_rel_to_max": 0.0005, "expert_rows_per_s": 172943.7891}
+{"backend": "coreml", "rows": 64, "ms_median": 3.423, "ms_p10": 3.3516, "compile_s": 2.3499, "max_err_rel_to_max": 0.0008, "expert_rows_per_s": 299156.4156}
+window coreml 64 296.7
+{"backend": "aneforge", "rows": 64, "ms_median": 3.2345, "ms_p10": 3.2064, "compile_s": 1.053, "max_err_rel_to_max": 0.0005, "expert_rows_per_s": 316586.8007}
+window aneforge 64 308.4
+{"backend": "coreml", "rows": 128, "ms_median": 3.8591, "ms_p10": 3.8338, "compile_s": 2.4246, "max_err_rel_to_max": 0.0006, "expert_rows_per_s": 530698.8414}
+{"backend": "aneforge", "rows": 128, "ms_median": 3.903, "ms_p10": 3.8676, "compile_s": 0.8345, "max_err_rel_to_max": 0.0004, "expert_rows_per_s": 524718.9907}
+{"backend": "coreml", "rows": 256, "ms_median": 7.3378, "ms_p10": 7.1894, "compile_s": 2.4841, "max_err_rel_to_max": 0.0006, "expert_rows_per_s": 558202.9088}
+window coreml 256 137.0
+{"backend": "aneforge", "rows": 256, "ms_median": 7.0892, "ms_p10": 7.055, "compile_s": 0.8321, "max_err_rel_to_max": 0.0004, "expert_rows_per_s": 577783.0163}
+window aneforge 256 139.9
+{"backend": "coreml", "rows": 512, "ms_median": 13.7548, "ms_p10": 13.6368, "compile_s": 2.8111, "max_err_rel_to_max": 0.0006, "expert_rows_per_s": 595575.1643}
+{"backend": "aneforge", "rows": 512, "ms_median": 13.5378, "ms_p10": 13.4607, "compile_s": 0.9742, "max_err_rel_to_max": 0.0004, "expert_rows_per_s": 605121.7746}
+{"ane_backend": "coreml", "rows": 32, "config": "gpu_only", "gpu_rows_per_s": 392009, "ane_rows_per_s": 0, "total_rows_per_s": 392009}
+{"ane_backend": "coreml", "rows": 32, "config": "ane_only", "gpu_rows_per_s": 0, "ane_rows_per_s": 165470, "total_rows_per_s": 165470}
+{"ane_backend": "coreml", "rows": 32, "config": "both", "gpu_rows_per_s": 273308, "ane_rows_per_s": 138599, "total_rows_per_s": 411906}
+{"ane_backend": "aneforge", "rows": 32, "config": "gpu_only", "gpu_rows_per_s": 391073, "ane_rows_per_s": 0, "total_rows_per_s": 391073}
+{"ane_backend": "aneforge", "rows": 32, "config": "ane_only", "gpu_rows_per_s": 0, "ane_rows_per_s": 171365, "total_rows_per_s": 171365}
+{"ane_backend": "aneforge", "rows": 32, "config": "both", "gpu_rows_per_s": 343925, "ane_rows_per_s": 153435, "total_rows_per_s": 497360}
+{"ane_backend": "coreml", "rows": 64, "config": "gpu_only", "gpu_rows_per_s": 511311, "ane_rows_per_s": 0, "total_rows_per_s": 511311}
+{"ane_backend": "coreml", "rows": 64, "config": "ane_only", "gpu_rows_per_s": 0, "ane_rows_per_s": 300853, "total_rows_per_s": 300853}
+{"ane_backend": "coreml", "rows": 64, "config": "both", "gpu_rows_per_s": 440889, "ane_rows_per_s": 225557, "total_rows_per_s": 666445}
+{"ane_backend": "aneforge", "rows": 64, "config": "gpu_only", "gpu_rows_per_s": 509181, "ane_rows_per_s": 0, "total_rows_per_s": 509181}
+{"ane_backend": "aneforge", "rows": 64, "config": "ane_only", "gpu_rows_per_s": 0, "ane_rows_per_s": 312499, "total_rows_per_s": 312499}
+{"ane_backend": "aneforge", "rows": 64, "config": "both", "gpu_rows_per_s": 424474, "ane_rows_per_s": 285711, "total_rows_per_s": 710185}
+{"ane_backend": "coreml", "rows": 128, "config": "gpu_only", "gpu_rows_per_s": 608415, "ane_rows_per_s": 0, "total_rows_per_s": 608415}
+{"ane_backend": "coreml", "rows": 128, "config": "ane_only", "gpu_rows_per_s": 0, "ane_rows_per_s": 503213, "total_rows_per_s": 503213}
+{"ane_backend": "coreml", "rows": 128, "config": "both", "gpu_rows_per_s": 545929, "ane_rows_per_s": 364226, "total_rows_per_s": 910155}
+{"ane_backend": "aneforge", "rows": 128, "config": "gpu_only", "gpu_rows_per_s": 608465, "ane_rows_per_s": 0, "total_rows_per_s": 608465}
+{"ane_backend": "aneforge", "rows": 128, "config": "ane_only", "gpu_rows_per_s": 0, "ane_rows_per_s": 523858, "total_rows_per_s": 523858}
+{"ane_backend": "aneforge", "rows": 128, "config": "both", "gpu_rows_per_s": 561068, "ane_rows_per_s": 498409, "total_rows_per_s": 1059477}
+{"ane_backend": "coreml", "rows": 256, "config": "gpu_only", "gpu_rows_per_s": 667036, "ane_rows_per_s": 0, "total_rows_per_s": 667036}
+{"ane_backend": "coreml", "rows": 256, "config": "ane_only", "gpu_rows_per_s": 0, "ane_rows_per_s": 551685, "total_rows_per_s": 551685}
+{"ane_backend": "coreml", "rows": 256, "config": "both", "gpu_rows_per_s": 619793, "ane_rows_per_s": 398731, "total_rows_per_s": 1018524}
+{"ane_backend": "aneforge", "rows": 256, "config": "gpu_only", "gpu_rows_per_s": 665098, "ane_rows_per_s": 0, "total_rows_per_s": 665098}
+{"ane_backend": "aneforge", "rows": 256, "config": "ane_only", "gpu_rows_per_s": 0, "ane_rows_per_s": 576018, "total_rows_per_s": 576018}
+{"ane_backend": "aneforge", "rows": 256, "config": "both", "gpu_rows_per_s": 616553, "ane_rows_per_s": 556860, "total_rows_per_s": 1173414}

@@ -1,0 +1,194 @@
+[
+ {
+  "mode": "duty1_1",
+  "gap_ms": 0,
+  "median_ms": 3.0789999873377383,
+  "p90_ms": 3.2124999561347067,
+  "pings": 0,
+  "model_call_median_ms": 3.0254999874159694
+ },
+ {
+  "mode": "duty1_1",
+  "gap_ms": 5,
+  "median_ms": 9.737665997818112,
+  "p90_ms": 10.68712497362867,
+  "pings": 0,
+  "model_call_median_ms": 9.51945799170062
+ },
+ {
+  "mode": "duty1_1",
+  "gap_ms": 10,
+  "median_ms": 9.726458985824138,
+  "p90_ms": 11.260125029366463,
+  "pings": 0,
+  "model_call_median_ms": 9.342542034573853
+ },
+ {
+  "mode": "duty1_1",
+  "gap_ms": 20,
+  "median_ms": 10.067291965242475,
+  "p90_ms": 11.044625018257648,
+  "pings": 0,
+  "model_call_median_ms": 9.602000005543232
+ },
+ {
+  "mode": "duty1_1",
+  "gap_ms": 30,
+  "median_ms": 10.362208005972207,
+  "p90_ms": 11.617291020229459,
+  "pings": 0,
+  "model_call_median_ms": 9.950833045877516
+ },
+ {
+  "mode": "duty1_1",
+  "gap_ms": 50,
+  "median_ms": 10.375750018283725,
+  "p90_ms": 11.412542022299021,
+  "pings": 0,
+  "model_call_median_ms": 9.964791999664158
+ },
+ {
+  "mode": "duty1_3",
+  "gap_ms": 0,
+  "median_ms": 5.763542023487389,
+  "p90_ms": 6.846875010523945,
+  "pings": 0,
+  "model_call_median_ms": 5.564249993767589
+ },
+ {
+  "mode": "duty1_3",
+  "gap_ms": 5,
+  "median_ms": 10.31704101478681,
+  "p90_ms": 11.2749999971129,
+  "pings": 0,
+  "model_call_median_ms": 9.937916998751462
+ },
+ {
+  "mode": "duty1_3",
+  "gap_ms": 10,
+  "median_ms": 10.17304096603766,
+  "p90_ms": 11.148833960760385,
+  "pings": 0,
+  "model_call_median_ms": 9.82987496536225
+ },
+ {
+  "mode": "duty1_3",
+  "gap_ms": 20,
+  "median_ms": 10.316708008758724,
+  "p90_ms": 11.322333011776209,
+  "pings": 0,
+  "model_call_median_ms": 9.841457998845726
+ },
+ {
+  "mode": "duty1_3",
+  "gap_ms": 30,
+  "median_ms": 10.33908303361386,
+  "p90_ms": 11.515124992001802,
+  "pings": 0,
+  "model_call_median_ms": 9.847000008448958
+ },
+ {
+  "mode": "duty1_3",
+  "gap_ms": 50,
+  "median_ms": 10.624249989632517,
+  "p90_ms": 11.390083003789186,
+  "pings": 0,
+  "model_call_median_ms": 10.085167014040053
+ },
+ {
+  "mode": "duty1_9",
+  "gap_ms": 0,
+  "median_ms": 4.477542010135949,
+  "p90_ms": 7.288916036486626,
+  "pings": 0,
+  "model_call_median_ms": 4.337958991527557
+ },
+ {
+  "mode": "duty1_9",
+  "gap_ms": 5,
+  "median_ms": 10.199125041253865,
+  "p90_ms": 11.124042037408799,
+  "pings": 0,
+  "model_call_median_ms": 9.80841601267457
+ },
+ {
+  "mode": "duty1_9",
+  "gap_ms": 10,
+  "median_ms": 8.558999979868531,
+  "p90_ms": 9.689832979347557,
+  "pings": 0,
+  "model_call_median_ms": 8.168625005055219
+ },
+ {
+  "mode": "duty1_9",
+  "gap_ms": 20,
+  "median_ms": 7.2604589513503015,
+  "p90_ms": 10.074874968267977,
+  "pings": 0,
+  "model_call_median_ms": 6.970166985411197
+ },
+ {
+  "mode": "duty1_9",
+  "gap_ms": 30,
+  "median_ms": 10.206874983850867,
+  "p90_ms": 11.175292020197958,
+  "pings": 0,
+  "model_call_median_ms": 9.810500021558255
+ },
+ {
+  "mode": "duty1_9",
+  "gap_ms": 50,
+  "median_ms": 8.238792011979967,
+  "p90_ms": 10.326999996323138,
+  "pings": 0,
+  "model_call_median_ms": 7.76033301372081
+ },
+ {
+  "mode": "duty2_18",
+  "gap_ms": 0,
+  "median_ms": 5.679291964042932,
+  "p90_ms": 7.660292030777782,
+  "pings": 0,
+  "model_call_median_ms": 5.360917013604194
+ },
+ {
+  "mode": "duty2_18",
+  "gap_ms": 5,
+  "median_ms": 9.123999974690378,
+  "p90_ms": 10.860790964215994,
+  "pings": 0,
+  "model_call_median_ms": 8.540874987374991
+ },
+ {
+  "mode": "duty2_18",
+  "gap_ms": 10,
+  "median_ms": 7.291459012776613,
+  "p90_ms": 9.776499995496124,
+  "pings": 0,
+  "model_call_median_ms": 7.046207960229367
+ },
+ {
+  "mode": "duty2_18",
+  "gap_ms": 20,
+  "median_ms": 8.035500010009855,
+  "p90_ms": 10.07795799523592,
+  "pings": 0,
+  "model_call_median_ms": 7.674459018744528
+ },
+ {
+  "mode": "duty2_18",
+  "gap_ms": 30,
+  "median_ms": 10.109041992109269,
+  "p90_ms": 11.265165987424552,
+  "pings": 0,
+  "model_call_median_ms": 9.625584003515542
+ },
+ {
+  "mode": "duty2_18",
+  "gap_ms": 50,
+  "median_ms": 10.388124966993928,
+  "p90_ms": 11.74604200059548,
+  "pings": 0,
+  "model_call_median_ms": 9.870792040601373
+ }
+]

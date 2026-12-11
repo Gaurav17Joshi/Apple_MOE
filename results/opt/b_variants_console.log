@@ -1,0 +1,25 @@
+== B 14:16:fine start 23:59:39
+setup: {"layer": 14, "experts": [40, 100, 126, 115, 119, 120, 103, 121, 80, 64, 75, 57, 114, 72, 93, 96], "prefill_share_of_selected": 0.5472703313253012, "buckets": [4, 8, 16, 32, 64, 128, 256], "compile_s": 34.8837723750039, "overlap": false, "fine": true, "setup_s": 34.88437762501417, "engine": "resident", "offload": false, "opt": "b_prefill_experts", "arg": "14:16:fine", "time": "2026-12-09 00:00:18"}
+in 128 out 128: TTFT 176 -> 195 ms, decode 49.8 -> 49.5 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 178 -> 197 ms, decode 48.2 -> 48.5 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 179 -> 224 ms, decode 46.6 -> 46.3 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 578 -> 656 ms, decode 44.5 -> 44.5 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 583 -> 661 ms, decode 43.6 -> 43.4 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 600 -> 670 ms, decode 41.5 -> 41.7 tok/s, tokens equal False (first diff 2)
+== B 14:16:overlap start 00:01:45
+setup: {"layer": 14, "experts": [40, 100, 126, 115, 119, 120, 103, 121, 80, 64, 75, 57, 114, 72, 93, 96], "prefill_share_of_selected": 0.5472703313253012, "buckets": [4, 16, 64, 256], "compile_s": 19.032352542039007, "overlap": true, "fine": false, "setup_s": 19.033152332995087, "engine": "resident", "offload": false, "opt": "b_prefill_experts", "arg": "14:16:overlap", "time": "2026-12-09 00:02:08"}
+in 128 out 128: TTFT 180 -> 193 ms, decode 48.6 -> 49.7 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 190 -> 192 ms, decode 47.6 -> 48.4 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 193 -> 240 ms, decode 45.8 -> 44.5 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 771 -> 756 ms, decode 41.4 -> 41.0 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 766 -> 805 ms, decode 40.2 -> 37.3 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 883 -> 880 ms, decode 34.8 -> 35.6 tok/s, tokens equal False (first diff 2)
+== B 14:16:overlap:fine start 00:03:44
+setup: {"layer": 14, "experts": [40, 100, 126, 115, 119, 120, 103, 121, 80, 64, 75, 57, 114, 72, 93, 96], "prefill_share_of_selected": 0.5472703313253012, "buckets": [4, 8, 16, 32, 64, 128, 256], "compile_s": 32.354271207994316, "overlap": true, "fine": true, "setup_s": 32.355033208965324, "engine": "resident", "offload": false, "opt": "b_prefill_experts", "arg": "14:16:overlap:fine", "time": "2026-12-09 00:04:20"}
+in 128 out 128: TTFT 248 -> 275 ms, decode 41.8 -> 42.6 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 251 -> 268 ms, decode 41.4 -> 41.8 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 243 -> 294 ms, decode 39.0 -> 34.9 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 869 -> 949 ms, decode 36.4 -> 36.9 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 976 -> 997 ms, decode 35.2 -> 34.9 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 949 -> 957 ms, decode 32.6 -> 33.2 tok/s, tokens equal False (first diff 2)
+B ALL DONE 00:06:09

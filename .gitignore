@@ -1,0 +1,10 @@
+.cache/
+models/
+FreeToken-metal/
+__pycache__/
+*.pyc
+*.so
+*.mlpackage/
+*.mlmodelc/
+.DS_Store
+results/powermetrics*.txt

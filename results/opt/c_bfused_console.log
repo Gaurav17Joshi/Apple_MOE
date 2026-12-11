@@ -1,0 +1,18 @@
+== C c_bfused_L14_top4 (b_fused 14:4:overlap) start 04:36:07
+B0 {'arrive_s': 0.8, 'req2_ttft_ms': 671.8, 'wall_s': 8.6, 'aggregate_tps': 44.8, 'req1_itl_max_during_ms': 140.0, 'req1_itl_median_outside_ms': 23.1, 'req1_itl_max_outside_ms': 571.3}
+opt {'arrive_s': 0.8, 'req2_ttft_ms': 743.7, 'wall_s': 9.3, 'aggregate_tps': 41.4, 'req1_itl_max_during_ms': 147.5, 'req1_itl_median_outside_ms': 22.8, 'req1_itl_max_outside_ms': 641.4}
+opt {'arrive_s': 0.8, 'req2_ttft_ms': 735.0, 'wall_s': 9.3, 'aggregate_tps': 41.2, 'req1_itl_max_during_ms': 145.5, 'req1_itl_median_outside_ms': 23.1, 'req1_itl_max_outside_ms': 638.1}
+B0 {'arrive_s': 0.8, 'req2_ttft_ms': 676.3, 'wall_s': 8.6, 'aggregate_tps': 44.7, 'req1_itl_max_during_ms': 141.8, 'req1_itl_median_outside_ms': 22.9, 'req1_itl_max_outside_ms': 573.9}
+opt 0 req1 tokens equal B0: False req2: False
+opt 1 req1 tokens equal B0: False req2: False
+B0 run-to-run equal: True True
+== C c_bfused_L14_top4 done 04:37:16
+== C c_bfused_L14_top8 (b_fused 14:8:overlap) start 04:37:16
+B0 {'arrive_s': 0.8, 'req2_ttft_ms': 676.4, 'wall_s': 8.6, 'aggregate_tps': 44.9, 'req1_itl_max_during_ms': 140.9, 'req1_itl_median_outside_ms': 23.2, 'req1_itl_max_outside_ms': 575.3}
+opt {'arrive_s': 0.8, 'req2_ttft_ms': 755.5, 'wall_s': 9.4, 'aggregate_tps': 40.7, 'req1_itl_max_during_ms': 150.4, 'req1_itl_median_outside_ms': 23.5, 'req1_itl_max_outside_ms': 658.8}
+opt {'arrive_s': 0.8, 'req2_ttft_ms': 766.4, 'wall_s': 9.4, 'aggregate_tps': 40.7, 'req1_itl_max_during_ms': 149.0, 'req1_itl_median_outside_ms': 23.4, 'req1_itl_max_outside_ms': 670.9}
+B0 {'arrive_s': 0.8, 'req2_ttft_ms': 713.1, 'wall_s': 8.7, 'aggregate_tps': 44.2, 'req1_itl_max_during_ms': 147.7, 'req1_itl_median_outside_ms': 23.8, 'req1_itl_max_outside_ms': 605.2}
+opt 0 req1 tokens equal B0: False req2: False
+opt 1 req1 tokens equal B0: False req2: False
+B0 run-to-run equal: True True
+== C c_bfused_L14_top8 done 04:38:32

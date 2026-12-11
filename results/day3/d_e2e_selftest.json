@@ -1,0 +1,74 @@
+{
+ "target": "<repo>/models/gemma-3-270m-it-bf16",
+ "stand_in": "mlx_lm target (not FreeToken)",
+ "drafter_build_s": 19.83556890487671,
+ "new": 128,
+ "workloads": {
+  "short_code": {
+   "prompt_len": 30,
+   "base_decode_s": 0.6755811659968458,
+   "base_tok_s": 187.9862944559839,
+   "spec": {
+    "1": {
+     "decode_s": 0.8401681670220569,
+     "tok_s": 151.1602140915985,
+     "speedup": 0.8041023125065745,
+     "equal_to_base": false,
+     "first_diff": 13,
+     "tokens_per_verify": 1.984375,
+     "verify_steps": 64,
+     "accepted": 63,
+     "verify_s": 0.43725787196308374,
+     "draft_calls": 127,
+     "draft_s": 0.39755329029867426
+    },
+    "2": {
+     "decode_s": 0.6796539589995518,
+     "tok_s": 186.85979580983172,
+     "speedup": 0.9940075490640838,
+     "equal_to_base": false,
+     "first_diff": 13,
+     "tokens_per_verify": 2.8863636363636362,
+     "verify_steps": 44,
+     "accepted": 85,
+     "verify_s": 0.27329120598733425,
+     "draft_calls": 130,
+     "draft_s": 0.400864296418149
+    }
+   }
+  },
+  "doc_questions": {
+   "prompt_len": 634,
+   "base_decode_s": 0.6793477500323206,
+   "base_tok_s": 186.9440209288363,
+   "spec": {
+    "1": {
+     "decode_s": 0.8550115419784561,
+     "tok_s": 148.5360065504239,
+     "speedup": 0.7945480460536734,
+     "equal_to_base": false,
+     "first_diff": 9,
+     "tokens_per_verify": 1.7162162162162162,
+     "verify_steps": 74,
+     "accepted": 53,
+     "verify_s": 0.4501377868000418,
+     "draft_calls": 127,
+     "draft_s": 0.3998312472831458
+    },
+    "2": {
+     "decode_s": 0.7840999170439318,
+     "tok_s": 161.96915372570356,
+     "speedup": 0.8664045681747699,
+     "equal_to_base": false,
+     "first_diff": 18,
+     "tokens_per_verify": 2.3518518518518516,
+     "verify_steps": 54,
+     "accepted": 75,
+     "verify_s": 0.3343092853319831,
+     "draft_calls": 143,
+     "draft_s": 0.44352002948289737
+    }
+   }
+  }
+ }
+}

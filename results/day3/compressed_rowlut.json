@@ -1,0 +1,124 @@
+[
+ {
+  "form": "rows_slice",
+  "compression": "fp16",
+  "rows_each": 64,
+  "compress_s": 2.207991201430559e-06,
+  "size_mb": 190.377142,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "call_ms": 3.3688335097394884,
+  "rel_rms_vs_exact": 0.001072040926231205,
+  "status": "ok"
+ },
+ {
+  "form": "rows_slice",
+  "compression": "pal8_row",
+  "rows_each": 64,
+  "status": "failed",
+  "error": "\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"<repo>/.cache/uv/archive-v0/uote1MxgG1QbHUHd/lib/python3.13/site-packages/coremltools/models/neural_network/quantization_utils.py\", line 416, in _get_kmeans_lookup_table_and_weight\n    raise ModuleNotFoundError(\n    ...<2 lines>...\n    )\nModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: \"pip install scikit-learn\".\n"
+ },
+ {
+  "form": "rows_slice",
+  "compression": "pal6_row",
+  "rows_each": 64,
+  "status": "failed",
+  "error": "\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"<repo>/.cache/uv/archive-v0/uote1MxgG1QbHUHd/lib/python3.13/site-packages/coremltools/models/neural_network/quantization_utils.py\", line 416, in _get_kmeans_lookup_table_and_weight\n    raise ModuleNotFoundError(\n    ...<2 lines>...\n    )\nModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: \"pip install scikit-learn\".\n"
+ },
+ {
+  "form": "rows_slice",
+  "compression": "pal4_row",
+  "rows_each": 64,
+  "status": "failed",
+  "error": "\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"<repo>/.cache/uv/archive-v0/uote1MxgG1QbHUHd/lib/python3.13/site-packages/coremltools/models/neural_network/quantization_utils.py\", line 416, in _get_kmeans_lookup_table_and_weight\n    raise ModuleNotFoundError(\n    ...<2 lines>...\n    )\nModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: \"pip install scikit-learn\".\n"
+ },
+ {
+  "form": "rows_slice",
+  "compression": "int8_channel",
+  "rows_each": 64,
+  "compress_s": 1.4039787089568563,
+  "size_mb": 95.364052,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "call_ms": 2.0649789948947728,
+  "rel_rms_vs_exact": 0.014644960880359072,
+  "status": "ok"
+ },
+ {
+  "form": "rows_slice",
+  "compression": "fp16",
+  "rows_each": 256,
+  "compress_s": 7.919734343886375e-07,
+  "size_mb": 190.377251,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "call_ms": 6.265978998271748,
+  "rel_rms_vs_exact": 0.0010774362235640028,
+  "status": "ok"
+ },
+ {
+  "form": "rows_slice",
+  "compression": "pal8_row",
+  "rows_each": 256,
+  "status": "failed",
+  "error": "\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"<repo>/.cache/uv/archive-v0/uote1MxgG1QbHUHd/lib/python3.13/site-packages/coremltools/models/neural_network/quantization_utils.py\", line 416, in _get_kmeans_lookup_table_and_weight\n    raise ModuleNotFoundError(\n    ...<2 lines>...\n    )\nModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: \"pip install scikit-learn\".\n"
+ },
+ {
+  "form": "rows_slice",
+  "compression": "pal6_row",
+  "rows_each": 256,
+  "status": "failed",
+  "error": "\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"<repo>/.cache/uv/archive-v0/uote1MxgG1QbHUHd/lib/python3.13/site-packages/coremltools/models/neural_network/quantization_utils.py\", line 416, in _get_kmeans_lookup_table_and_weight\n    raise ModuleNotFoundError(\n    ...<2 lines>...\n    )\nModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: \"pip install scikit-learn\".\n"
+ },
+ {
+  "form": "rows_slice",
+  "compression": "pal4_row",
+  "rows_each": 256,
+  "status": "failed",
+  "error": "\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"<repo>/.cache/uv/archive-v0/uote1MxgG1QbHUHd/lib/python3.13/site-packages/coremltools/models/neural_network/quantization_utils.py\", line 416, in _get_kmeans_lookup_table_and_weight\n    raise ModuleNotFoundError(\n    ...<2 lines>...\n    )\nModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: \"pip install scikit-learn\".\n"
+ },
+ {
+  "form": "rows_slice",
+  "compression": "int8_channel",
+  "rows_each": 256,
+  "compress_s": 1.5078848749981262,
+  "size_mb": 95.364161,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "call_ms": 5.3445830126293,
+  "rel_rms_vs_exact": 0.01467319786334206,
+  "status": "ok"
+ }
+]

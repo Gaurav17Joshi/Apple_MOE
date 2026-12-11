@@ -1,0 +1,28 @@
+== null_aa_1 (null_opt x resident) start 11:18:32
+setup: {"note": "A/A noise test", "chunk": "256", "swa": "3", "setup_s": 1.1249969247728586e-05, "engine": "resident", "offload": false, "opt": "null_opt", "arg": "x", "time": "2026-12-09 11:18:36"}
+in 128 out 128: TTFT 173 -> 173 ms, decode 50.8 -> 50.8 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 175 -> 174 ms, decode 49.1 -> 49.5 tok/s, tokens equal True (first diff None)
+in 128 out 512: TTFT 176 -> 176 ms, decode 47.6 -> 47.2 tok/s, tokens equal True (first diff None)
+in 512 out 128: TTFT 576 -> 574 ms, decode 45.4 -> 45.5 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 579 -> 585 ms, decode 44.7 -> 44.3 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 595 -> 592 ms, decode 42.3 -> 42.7 tok/s, tokens equal True (first diff None)
+== null_aa_1 done 11:20:01
+== null_aa_2 (null_opt x resident) start 11:20:01
+setup: {"note": "A/A noise test", "chunk": "256", "swa": "3", "setup_s": 9.125040378421545e-06, "engine": "resident", "offload": false, "opt": "null_opt", "arg": "x", "time": "2026-12-09 11:20:05"}
+in 128 out 128: TTFT 203 -> 205 ms, decode 48.1 -> 47.5 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 210 -> 206 ms, decode 44.6 -> 45.8 tok/s, tokens equal True (first diff None)
+in 128 out 512: TTFT 214 -> 232 ms, decode 42.4 -> 40.4 tok/s, tokens equal True (first diff None)
+in 512 out 128: TTFT 859 -> 970 ms, decode 36.7 -> 37.1 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 901 -> 1016 ms, decode 35.5 -> 34.9 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 934 -> 936 ms, decode 33.7 -> 33.9 tok/s, tokens equal True (first diff None)
+== null_aa_2 done 11:21:47
+== null_aa_3 (null_opt x resident) start 11:21:47
+setup: {"note": "A/A noise test", "chunk": "256", "swa": "3", "setup_s": 1.1708005331456661e-05, "engine": "resident", "offload": false, "opt": "null_opt", "arg": "x", "time": "2026-12-09 11:21:51"}
+in 128 out 128: TTFT 311 -> 300 ms, decode 35.7 -> 37.5 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 288 -> 287 ms, decode 36.8 -> 37.2 tok/s, tokens equal True (first diff None)
+in 128 out 512: TTFT 294 -> 284 ms, decode 35.8 -> 35.5 tok/s, tokens equal True (first diff None)
+in 512 out 128: TTFT 923 -> 1072 ms, decode 34.9 -> 34.8 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 934 -> 939 ms, decode 34.6 -> 34.6 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 1006 -> 952 ms, decode 33.4 -> 33.5 tok/s, tokens equal True (first diff None)
+== null_aa_3 done 11:23:43
+AA DONE

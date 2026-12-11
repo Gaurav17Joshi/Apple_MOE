@@ -1,0 +1,473 @@
+[
+ {
+  "check_lut_vs_fp16_dense_mismatches": {
+   "gate_proj": 0,
+   "up_proj": 0,
+   "down_proj": 0
+  }
+ },
+ {
+  "variant": "matmul_fp16",
+  "experts": 16,
+  "rows_each": 32,
+  "convert_s": 2.413037040969357,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.matmul:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 190.319897,
+  "call_ms": 3.052499989280477,
+  "rel_rms_vs_exact": 0.0010703634316609535,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_fp16",
+  "experts": 16,
+  "rows_each": 32,
+  "convert_s": 1.2031125419889577,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 190.377142,
+  "call_ms": 3.083124989643693,
+  "rel_rms_vs_exact": 0.0010703634316609535,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_lut4",
+  "experts": 16,
+  "rows_each": 32,
+  "convert_s": 1.4209535419940948,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": false,
+  "size_mb": 95.231059,
+  "call_ms": 3.6563330213539302,
+  "rel_rms_vs_exact": 0.01104754709902188,
+  "status": "ok"
+ },
+ {
+  "variant": "matmul_fp16",
+  "experts": 16,
+  "rows_each": 64,
+  "convert_s": 2.3996245830203407,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.matmul:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 190.319897,
+  "call_ms": 3.358791524078697,
+  "rel_rms_vs_exact": 0.0010821393387490089,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_fp16",
+  "experts": 16,
+  "rows_each": 64,
+  "convert_s": 1.072331374976784,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 190.377142,
+  "call_ms": 3.3547494967933744,
+  "rel_rms_vs_exact": 0.0010821393387490089,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_lut4",
+  "experts": 16,
+  "rows_each": 64,
+  "convert_s": 1.341572790988721,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": false,
+  "size_mb": 95.231059,
+  "call_ms": 5.379207985242829,
+  "rel_rms_vs_exact": 0.01108399142141003,
+  "status": "ok"
+ },
+ {
+  "variant": "matmul_fp16",
+  "experts": 16,
+  "rows_each": 128,
+  "convert_s": 2.512535999994725,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.matmul:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 190.319905,
+  "call_ms": 3.859770979033783,
+  "rel_rms_vs_exact": 0.0010802707657646894,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_fp16",
+  "experts": 16,
+  "rows_each": 128,
+  "convert_s": 1.1179437499959022,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 190.377251,
+  "call_ms": 3.99300002027303,
+  "rel_rms_vs_exact": 0.0010802707657646894,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_lut4",
+  "experts": 16,
+  "rows_each": 128,
+  "convert_s": 1.3538377920049243,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": false,
+  "size_mb": 95.23117,
+  "call_ms": 9.273687493987381,
+  "rel_rms_vs_exact": 0.011039907401777144,
+  "status": "ok"
+ },
+ {
+  "variant": "matmul_fp16",
+  "experts": 16,
+  "rows_each": 256,
+  "convert_s": 2.474976625002455,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.matmul:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 190.319905,
+  "call_ms": 7.44343749829568,
+  "rel_rms_vs_exact": 0.0010801178979129885,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_fp16",
+  "experts": 16,
+  "rows_each": 256,
+  "convert_s": 1.5973962919670157,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 190.377251,
+  "call_ms": 6.388312496710569,
+  "rel_rms_vs_exact": 0.0010801178979129885,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_lut4",
+  "experts": 16,
+  "rows_each": 256,
+  "convert_s": 1.3814283750252798,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": false,
+  "size_mb": 95.23117,
+  "call_ms": 17.114854010287672,
+  "rel_rms_vs_exact": 0.011050897523152534,
+  "status": "ok"
+ },
+ {
+  "variant": "matmul_fp16",
+  "experts": 4,
+  "rows_each": 32,
+  "convert_s": 0.6235483330092393,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.matmul:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 47.582489,
+  "call_ms": 0.9410209604538977,
+  "rel_rms_vs_exact": 0.0011875094006437586,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_fp16",
+  "experts": 4,
+  "rows_each": 32,
+  "convert_s": 0.38700229104142636,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 47.597677,
+  "call_ms": 0.8735830488149077,
+  "rel_rms_vs_exact": 0.0011875094006437586,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_lut4",
+  "experts": 4,
+  "rows_each": 32,
+  "convert_s": 0.42520270799286664,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": false,
+  "size_mb": 23.809826,
+  "call_ms": 1.014875015243888,
+  "rel_rms_vs_exact": 0.011202798568796406,
+  "status": "ok"
+ },
+ {
+  "variant": "matmul_fp16",
+  "experts": 4,
+  "rows_each": 64,
+  "convert_s": 0.7031359999673441,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.matmul:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 47.582489,
+  "call_ms": 0.9582080238033086,
+  "rel_rms_vs_exact": 0.0012286004396443349,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_fp16",
+  "experts": 4,
+  "rows_each": 64,
+  "convert_s": 0.3834331249818206,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 47.597677,
+  "call_ms": 0.9196249884553254,
+  "rel_rms_vs_exact": 0.0012286004396443349,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_lut4",
+  "experts": 4,
+  "rows_each": 64,
+  "convert_s": 0.4354092499706894,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": false,
+  "size_mb": 23.809826,
+  "call_ms": 1.4953544887248427,
+  "rel_rms_vs_exact": 0.010975744198555484,
+  "status": "ok"
+ },
+ {
+  "variant": "matmul_fp16",
+  "experts": 4,
+  "rows_each": 128,
+  "convert_s": 0.7058390409802087,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.matmul:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 47.582497,
+  "call_ms": 1.0861459886655211,
+  "rel_rms_vs_exact": 0.0011680414099872667,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_fp16",
+  "experts": 4,
+  "rows_each": 128,
+  "convert_s": 0.39628016599453986,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 47.597714,
+  "call_ms": 1.0969999711960554,
+  "rel_rms_vs_exact": 0.0011680414099872667,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_lut4",
+  "experts": 4,
+  "rows_each": 128,
+  "convert_s": 0.4343779169721529,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": false,
+  "size_mb": 23.809859,
+  "call_ms": 2.4484584864694625,
+  "rel_rms_vs_exact": 0.011059514590888652,
+  "status": "ok"
+ },
+ {
+  "variant": "matmul_fp16",
+  "experts": 4,
+  "rows_each": 256,
+  "convert_s": 0.7209177920012735,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.matmul:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 47.582497,
+  "call_ms": 1.936895481776446,
+  "rel_rms_vs_exact": 0.0011832844745914587,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_fp16",
+  "experts": 4,
+  "rows_each": 256,
+  "convert_s": 0.5230651249876246,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": true,
+  "size_mb": 47.597714,
+  "call_ms": 1.7202500021085143,
+  "rel_rms_vs_exact": 0.0011832844745914587,
+  "status": "ok"
+ },
+ {
+  "variant": "conv_lut4",
+  "experts": 4,
+  "rows_each": 256,
+  "convert_s": 0.42570087499916553,
+  "planned": [
+   "identity:MLNeuralEngineComputeDevice",
+   "ios18.concat:MLNeuralEngineComputeDevice",
+   "ios18.conv:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.reshape:MLNeuralEngineComputeDevice",
+   "ios18.transpose:MLNeuralEngineComputeDevice",
+   "split:MLNeuralEngineComputeDevice"
+  ],
+  "all_ane": false,
+  "size_mb": 23.809859,
+  "call_ms": 4.43533348152414,
+  "rel_rms_vs_exact": 0.011059027714723335,
+  "status": "ok"
+ }
+]

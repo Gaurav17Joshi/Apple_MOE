@@ -1,0 +1,55 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 285.87 passes/s]Running MIL default pipeline:  66%|██████▋   | 63/95 [00:00<00:00, 271.89 passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 268.89 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 276.81 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 853.38 passes/s]
+rows_slice 64 fp16 ok 3.369 0.00107 190.4 True 
+Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]
+rows_slice 64 pal8_row failed 0 0 0 True leNotFoundError(
+    ...<2 lines>...
+    )
+ModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: "pip install scikit-learn".
+
+Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]
+rows_slice 64 pal6_row failed 0 0 0 True leNotFoundError(
+    ...<2 lines>...
+    )
+ModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: "pip install scikit-learn".
+
+Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]
+rows_slice 64 pal4_row failed 0 0 0 True leNotFoundError(
+    ...<2 lines>...
+    )
+ModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: "pip install scikit-learn".
+
+Running compression pass linear_quantize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  12%|█▎        | 6/48 [00:00<00:00, 56.14 ops/s]Running compression pass linear_quantize_weights:  25%|██▌       | 12/48 [00:00<00:00, 56.34 ops/s]Running compression pass linear_quantize_weights:  38%|███▊      | 18/48 [00:00<00:00, 56.46 ops/s]Running compression pass linear_quantize_weights:  50%|█████     | 24/48 [00:00<00:00, 56.64 ops/s]Running compression pass linear_quantize_weights:  62%|██████▎   | 30/48 [00:00<00:00, 56.73 ops/s]Running compression pass linear_quantize_weights:  75%|███████▌  | 36/48 [00:00<00:00, 56.50 ops/s]Running compression pass linear_quantize_weights:  88%|████████▊ | 42/48 [00:00<00:00, 56.41 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 56.34 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 56.43 ops/s]
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/92 [00:00<?, ? passes/s]Running MIL default pipeline:  61%|██████    | 56/92 [00:00<00:00, 530.04 passes/s]Running MIL default pipeline: 100%|██████████| 92/92 [00:00<00:00, 545.06 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 685.52 passes/s]
+rows_slice 64 int8_channel ok 2.065 0.01464 95.4 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 267.25 passes/s]Running MIL default pipeline:  64%|██████▍   | 61/95 [00:00<00:00, 235.56 passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 239.94 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 247.24 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 854.57 passes/s]
+rows_slice 256 fp16 ok 6.266 0.00108 190.4 True 
+Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]
+rows_slice 256 pal8_row failed 0 0 0 True leNotFoundError(
+    ...<2 lines>...
+    )
+ModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: "pip install scikit-learn".
+
+Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]
+rows_slice 256 pal6_row failed 0 0 0 True leNotFoundError(
+    ...<2 lines>...
+    )
+ModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: "pip install scikit-learn".
+
+Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass palettize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]
+rows_slice 256 pal4_row failed 0 0 0 True leNotFoundError(
+    ...<2 lines>...
+    )
+ModuleNotFoundError: scikit-learn is required for k-means quantization. To install, run: "pip install scikit-learn".
+
+Running compression pass linear_quantize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  12%|█▎        | 6/48 [00:00<00:00, 55.75 ops/s]Running compression pass linear_quantize_weights:  25%|██▌       | 12/48 [00:00<00:00, 56.00 ops/s]Running compression pass linear_quantize_weights:  38%|███▊      | 18/48 [00:00<00:00, 56.22 ops/s]Running compression pass linear_quantize_weights:  50%|█████     | 24/48 [00:00<00:00, 56.23 ops/s]Running compression pass linear_quantize_weights:  62%|██████▎   | 30/48 [00:00<00:00, 56.31 ops/s]Running compression pass linear_quantize_weights:  75%|███████▌  | 36/48 [00:00<00:00, 56.12 ops/s]Running compression pass linear_quantize_weights:  88%|████████▊ | 42/48 [00:00<00:00, 56.17 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 56.24 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 56.18 ops/s]
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/92 [00:00<?, ? passes/s]Running MIL default pipeline:  61%|██████    | 56/92 [00:00<00:00, 539.21 passes/s]Running MIL default pipeline: 100%|██████████| 92/92 [00:00<00:00, 551.63 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 681.78 passes/s]
+rows_slice 256 int8_channel ok 5.345 0.01467 95.4 True 

@@ -1,0 +1,18 @@
+== sync_only_6L (sync_control 5,8,11,14,17,20;synconly resident) start 11:02:21
+setup: {"layers": [5, 8, 11, 14, 17, 20], "mode": "synconly", "note": "control, no ANE", "chunk": "256", "swa": "3", "setup_s": 1.9417027942836285e-05, "engine": "resident", "offload": false, "opt": "sync_control", "arg": "5,8,11,14,17,20;synconly", "time": "2026-12-09 11:02:26"}
+in 128 out 128: TTFT 172 -> 180 ms, decode 49.5 -> 48.7 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 175 -> 178 ms, decode 49.4 -> 49.8 tok/s, tokens equal True (first diff None)
+in 128 out 512: TTFT 175 -> 184 ms, decode 47.5 -> 47.5 tok/s, tokens equal True (first diff None)
+in 512 out 128: TTFT 547 -> 569 ms, decode 45.8 -> 45.7 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 546 -> 567 ms, decode 45.0 -> 44.9 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 566 -> 572 ms, decode 43.2 -> 43.4 tok/s, tokens equal True (first diff None)
+== sync_only_6L done 11:03:49
+== sync_rebuild_6L_b (sync_control 5,8,11,14,17,20;rebuild resident) start 11:03:49
+setup: {"layers": [5, 8, 11, 14, 17, 20], "mode": "rebuild", "note": "control, no ANE", "chunk": "256", "swa": "3", "setup_s": 3.4415978007018566e-05, "engine": "resident", "offload": false, "opt": "sync_control", "arg": "5,8,11,14,17,20;rebuild", "time": "2026-12-09 11:03:54"}
+in 128 out 128: TTFT 177 -> 188 ms, decode 50.3 -> 50.1 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 184 -> 189 ms, decode 48.4 -> 49.1 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 189 -> 205 ms, decode 46.5 -> 46.2 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 615 -> 698 ms, decode 44.6 -> 44.6 tok/s, tokens equal False (first diff 93)
+in 512 out 256: TTFT 672 -> 720 ms, decode 43.3 -> 43.5 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 667 -> 743 ms, decode 41.7 -> 42.1 tok/s, tokens equal True (first diff None)
+== sync_rebuild_6L_b done 11:05:20

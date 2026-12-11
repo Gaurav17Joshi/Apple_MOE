@@ -1,0 +1,9 @@
+== bfused_L14_top8_overlap_t (b_fused 14:8:overlap resident) start 03:54:26
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120, 103, 121], "prefill_share_of_selected": 0.3600527108433735, "convert_s": 6.1126387499971315, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.019767333986237645}}, "topn": 8, "overlap": true, "buckets": [8, 16, 32, 64, 128, 256], "setup_s": 10.38798954198137, "engine": "resident", "offload": false, "opt": "b_fused", "arg": "14:8:overlap", "time": "2026-12-09 03:54:41"}
+in 128 out 128: TTFT 176 -> 181 ms, decode 49.5 -> 50.1 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 176 -> 180 ms, decode 48.7 -> 49.0 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 177 -> 206 ms, decode 46.9 -> 46.9 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 553 -> 612 ms, decode 45.2 -> 45.0 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 551 -> 582 ms, decode 44.4 -> 44.4 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 566 -> 607 ms, decode 42.6 -> 42.9 tok/s, tokens equal False (first diff 2)
+== bfused_L14_top8_overlap_t done 03:56:14

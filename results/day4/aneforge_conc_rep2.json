@@ -1,0 +1,266 @@
+{
+ "layer": 14,
+ "experts": [
+  40,
+  57,
+  64,
+  72,
+  75,
+  80,
+  93,
+  96,
+  100,
+  103,
+  114,
+  115,
+  119,
+  120,
+  121,
+  126
+ ],
+ "floor": {},
+ "rows": [],
+ "windows": [],
+ "conc": [
+  {
+   "ane_backend": "coreml",
+   "rows": 32,
+   "config": "gpu_only",
+   "start_epoch": 1796932353.102696,
+   "end_epoch": 1796932358.103895,
+   "gpu_rows_per_s": 381553.3029811529,
+   "ane_rows_per_s": 0.0,
+   "total_rows_per_s": 381553.3029811529
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 32,
+   "config": "ane_only",
+   "start_epoch": 1796932360.1091788,
+   "end_epoch": 1796932365.115247,
+   "gpu_rows_per_s": 0.0,
+   "ane_rows_per_s": 160777.67283092058,
+   "total_rows_per_s": 160777.67283092058
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 32,
+   "config": "both",
+   "start_epoch": 1796932367.1204789,
+   "end_epoch": 1796932372.124185,
+   "gpu_rows_per_s": 218871.36305491024,
+   "ane_rows_per_s": 122175.03856361049,
+   "total_rows_per_s": 341046.40161852073
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 32,
+   "config": "gpu_only",
+   "start_epoch": 1796932375.2162719,
+   "end_epoch": 1796932380.2163682,
+   "gpu_rows_per_s": 385118.9809827653,
+   "ane_rows_per_s": 0.0,
+   "total_rows_per_s": 385118.9809827653
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 32,
+   "config": "ane_only",
+   "start_epoch": 1796932382.2216141,
+   "end_epoch": 1796932387.2273989,
+   "gpu_rows_per_s": 0.0,
+   "ane_rows_per_s": 169378.4376171158,
+   "total_rows_per_s": 169378.4376171158
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 32,
+   "config": "both",
+   "start_epoch": 1796932389.232623,
+   "end_epoch": 1796932394.237924,
+   "gpu_rows_per_s": 206322.05740888458,
+   "ane_rows_per_s": 141673.79747709722,
+   "total_rows_per_s": 347995.85488598177
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 64,
+   "config": "gpu_only",
+   "start_epoch": 1796932398.911267,
+   "end_epoch": 1796932403.912558,
+   "gpu_rows_per_s": 511663.084845522,
+   "ane_rows_per_s": 0.0,
+   "total_rows_per_s": 511663.084845522
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 64,
+   "config": "ane_only",
+   "start_epoch": 1796932405.917713,
+   "end_epoch": 1796932410.923124,
+   "gpu_rows_per_s": 0.0,
+   "ane_rows_per_s": 291115.346351014,
+   "total_rows_per_s": 291115.346351014
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 64,
+   "config": "both",
+   "start_epoch": 1796932412.92828,
+   "end_epoch": 1796932417.9301279,
+   "gpu_rows_per_s": 430535.29619896214,
+   "ane_rows_per_s": 239527.4829066979,
+   "total_rows_per_s": 670062.77910566
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 64,
+   "config": "gpu_only",
+   "start_epoch": 1796932420.997143,
+   "end_epoch": 1796932425.997917,
+   "gpu_rows_per_s": 507415.8614922331,
+   "ane_rows_per_s": 0.0,
+   "total_rows_per_s": 507415.8614922331
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 64,
+   "config": "ane_only",
+   "start_epoch": 1796932428.003139,
+   "end_epoch": 1796932433.006691,
+   "gpu_rows_per_s": 0.0,
+   "ane_rows_per_s": 317009.99863359245,
+   "total_rows_per_s": 317009.99863359245
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 64,
+   "config": "both",
+   "start_epoch": 1796932435.011868,
+   "end_epoch": 1796932440.013622,
+   "gpu_rows_per_s": 467599.1619600992,
+   "ane_rows_per_s": 294194.39393023757,
+   "total_rows_per_s": 761793.5558903367
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 128,
+   "config": "gpu_only",
+   "start_epoch": 1796932444.783927,
+   "end_epoch": 1796932449.785386,
+   "gpu_rows_per_s": 617496.5994619032,
+   "ane_rows_per_s": 0.0,
+   "total_rows_per_s": 617496.5994619032
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 128,
+   "config": "ane_only",
+   "start_epoch": 1796932451.790591,
+   "end_epoch": 1796932456.799128,
+   "gpu_rows_per_s": 0.0,
+   "ane_rows_per_s": 525029.9581725937,
+   "total_rows_per_s": 525029.9581725937
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 128,
+   "config": "both",
+   "start_epoch": 1796932458.80429,
+   "end_epoch": 1796932463.8115761,
+   "gpu_rows_per_s": 565652.5230232434,
+   "ane_rows_per_s": 362786.5422426731,
+   "total_rows_per_s": 928439.0652659165
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 128,
+   "config": "gpu_only",
+   "start_epoch": 1796932466.936254,
+   "end_epoch": 1796932471.939053,
+   "gpu_rows_per_s": 617331.2137740275,
+   "ane_rows_per_s": 0.0,
+   "total_rows_per_s": 617331.2137740275
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 128,
+   "config": "ane_only",
+   "start_epoch": 1796932473.944235,
+   "end_epoch": 1796932478.945141,
+   "gpu_rows_per_s": 0.0,
+   "ane_rows_per_s": 527878.7493629656,
+   "total_rows_per_s": 527878.7493629656
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 128,
+   "config": "both",
+   "start_epoch": 1796932480.9503381,
+   "end_epoch": 1796932485.952873,
+   "gpu_rows_per_s": 575196.3908068152,
+   "ane_rows_per_s": 501505.7499917072,
+   "total_rows_per_s": 1076702.1407985224
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 256,
+   "config": "gpu_only",
+   "start_epoch": 1796932490.918491,
+   "end_epoch": 1796932495.920405,
+   "gpu_rows_per_s": 669849.1784719098,
+   "ane_rows_per_s": 0.0,
+   "total_rows_per_s": 669849.1784719098
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 256,
+   "config": "ane_only",
+   "start_epoch": 1796932497.9256089,
+   "end_epoch": 1796932502.9354198,
+   "gpu_rows_per_s": 0.0,
+   "ane_rows_per_s": 549424.3278768476,
+   "total_rows_per_s": 549424.3278768476
+  },
+  {
+   "ane_backend": "coreml",
+   "rows": 256,
+   "config": "both",
+   "start_epoch": 1796932504.9406312,
+   "end_epoch": 1796932509.951991,
+   "gpu_rows_per_s": 620363.3431646458,
+   "ane_rows_per_s": 402950.1030041771,
+   "total_rows_per_s": 1023313.4461688229
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 256,
+   "config": "gpu_only",
+   "start_epoch": 1796932513.2046568,
+   "end_epoch": 1796932518.2071521,
+   "gpu_rows_per_s": 668133.762654498,
+   "ane_rows_per_s": 0.0,
+   "total_rows_per_s": 668133.762654498
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 256,
+   "config": "ane_only",
+   "start_epoch": 1796932520.2123232,
+   "end_epoch": 1796932525.2234812,
+   "gpu_rows_per_s": 0.0,
+   "ane_rows_per_s": 576250.0416170275,
+   "total_rows_per_s": 576250.0416170275
+  },
+  {
+   "ane_backend": "aneforge",
+   "rows": 256,
+   "config": "both",
+   "start_epoch": 1796932527.228676,
+   "end_epoch": 1796932532.239573,
+   "gpu_rows_per_s": 619603.2464548483,
+   "ane_rows_per_s": 555027.1825103457,
+   "total_rows_per_s": 1174630.4289651942
+  }
+ ]
+}

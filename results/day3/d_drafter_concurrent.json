@@ -1,0 +1,16 @@
+{
+ "matmul_bf16_4096": {
+  "gpu_job_alone_ms": 31.648854026570916,
+  "gpu_job_with_drafter_ms": 33.7230000004638,
+  "draft_alone_ms": 3.0595409916713834,
+  "draft_during_gpu_ms": 5.650104518281296,
+  "drafts_during": 211
+ },
+ "matmul_bf16_2048": {
+  "gpu_job_alone_ms": 28.603874990949407,
+  "gpu_job_with_drafter_ms": 29.872207989683375,
+  "draft_alone_ms": 3.0647090170532465,
+  "draft_during_gpu_ms": 5.224541528150439,
+  "drafts_during": 201
+ }
+}

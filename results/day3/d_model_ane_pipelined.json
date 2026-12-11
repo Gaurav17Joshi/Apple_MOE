@@ -1,0 +1,22 @@
+{
+ "short_explain": {
+  "k1_tokens_per_verify": 1.4970760233918128,
+  "serial": 1.0113339379130921,
+  "pipelined": 1.0552595362760817
+ },
+ "short_code": {
+  "k1_tokens_per_verify": 1.7066666666666668,
+  "serial": 1.1529206892209252,
+  "pipelined": 1.2254379724174103
+ },
+ "doc_summarize": {
+  "k1_tokens_per_verify": 1.4797687861271676,
+  "serial": 0.9996422160875073,
+  "pipelined": 1.041485002254262
+ },
+ "doc_questions": {
+  "k1_tokens_per_verify": 1.5705521472392638,
+  "serial": 1.0609699594057593,
+  "pipelined": 1.1142047995712794
+ }
+}

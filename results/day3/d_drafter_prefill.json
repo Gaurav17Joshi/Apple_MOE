@@ -1,0 +1,22 @@
+{
+ "short_explain": {
+  "prompt_len": 30,
+  "prefill_ms": 5.566874984651804,
+  "calls": 2
+ },
+ "short_code": {
+  "prompt_len": 30,
+  "prefill_ms": 5.4416669881902635,
+  "calls": 2
+ },
+ "doc_summarize": {
+  "prompt_len": 599,
+  "prefill_ms": 104.51412497786805,
+  "calls": 38
+ },
+ "doc_questions": {
+  "prompt_len": 634,
+  "prefill_ms": 108.49158302880824,
+  "calls": 40
+ }
+}

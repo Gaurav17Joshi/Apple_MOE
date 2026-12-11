@@ -1,0 +1,72 @@
+== environment
+ProductName:		macOS
+ProductVersion:		27.0
+BuildVersion:		26A428
+Apple M5
+Mac17,3
+25769803776
+4
+6
+0
+      Chipset Model: Apple M5
+      Total Number of Cores: 10
+      Metal Support: Metal 4
+/dev/disk3s5   460Gi   101Gi   334Gi    24%    886k  3.5G    0%   /System/Volumes/Data
+ lowpowermode         0
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23330915)	72%; charging; 0:56 remaining present: true
+vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+/Library/Developer/CommandLineTools
+== repo
+46185bb57d504d93a17bd573d41f90acdaa14cc7 Fri Dec 4 01:48:54 2026 -0800
+== build
+Resolved 63 packages in 9ms
+Checked 61 packages in 10ms
+mlx 0.32.3
+{'device_name': 'Apple M5', 'max_recommended_working_set_size': 19069665280, 'memory_size': 25769803776, 'architecture': 'applegpu_g17g', 'max_buffer_length': 14302248960, 'resource_limit': 499000}
+== model
+path=<repo>/models/gemma-4-26b-a4b-it-4bit
+== smoke: prefill
+depth 128: 192.8 tok/s prefill (best 664 ms, runs 664, 666, 665 ms)
+depth 512: 628.1 tok/s prefill (best 815 ms, runs 869, 815, 818 ms)
+depth 2048: 636.9 tok/s prefill (best 3216 ms, runs 3232, 3217, 3216 ms)
+       25.92 real         6.50 user         8.72 sys
+          9867001856  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              680511  page reclaims
+                1969  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+               55821  voluntary context switches
+               75097  involuntary context switches
+           185877741  instructions retired
+            87771880  cycles elapsed
+            10584544  peak memory footprint
+== smoke: decode
+metal page 1 depth 512: 46.7 tok/s over 55 steps (21.41 ms per step)
+        5.11 real         3.93 user         1.43 sys
+         10774626304  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              662074  page reclaims
+                1894  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   1  messages sent
+                   1  messages received
+                   1  signals received
+               19413  voluntary context switches
+               14626  involuntary context switches
+           269876122  instructions retired
+           122250041  cycles elapsed
+            10535368  peak memory footprint
+vm.swapusage: total = 2048.00M  used = 972.75M  free = 1075.25M  (encrypted)
+== done

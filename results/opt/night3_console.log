@@ -1,0 +1,245 @@
+NIGHT3 START 01:03:26
+== n3_null_c256_a (null_opt x resident) start 01:07:26
+setup: {"note": "A/A noise test", "chunk": "256", "swa": "3", "setup_s": 7.62502895668149e-06, "engine": "resident", "offload": false, "opt": "null_opt", "arg": "x", "time": "2026-12-10 01:07:31"}
+in 128 out 128: TTFT 171 -> 171 ms, decode 50.4 -> 50.0 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 177 -> 172 ms, decode 47.9 -> 48.8 tok/s, tokens equal True (first diff None)
+in 128 out 512: TTFT 173 -> 174 ms, decode 45.0 -> 44.2 tok/s, tokens equal True (first diff None)
+in 512 out 128: TTFT 545 -> 547 ms, decode 43.4 -> 41.7 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 543 -> 542 ms, decode 42.0 -> 44.0 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 558 -> 547 ms, decode 42.9 -> 42.5 tok/s, tokens equal True (first diff None)
+== n3_null_c256_a done 01:08:57
+== d_ft tau0 start 01:12:57
+CommandGraph needs a capturable attention backend, not 'mlx': decode runs eagerly
+Running compression pass linear_quantize_weights:   0%|          | 0/240 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  12%|█▏        | 29/240 [00:00<00:00, 279.86 ops/s]Running compression pass linear_quantize_weights:  24%|██▍       | 57/240 [00:00<00:00, 277.32 ops/s]Running compression pass linear_quantize_weights:  35%|███▌      | 85/240 [00:00<00:00, 269.42 ops/s]Running compression pass linear_quantize_weights:  47%|████▋     | 112/240 [00:00<00:00, 266.58 ops/s]Running compression pass linear_quantize_weights:  58%|█████▊    | 139/240 [00:00<00:00, 262.54 ops/s]Running compression pass linear_quantize_weights:  69%|██████▉   | 166/240 [00:00<00:00, 262.36 ops/s]Running compression pass linear_quantize_weights:  80%|████████  | 193/240 [00:00<00:00, 258.99 ops/s]Running compression pass linear_quantize_weights:  91%|█████████▏| 219/240 [00:00<00:00, 256.09 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 240/240 [00:01<00:00, 216.35 ops/s]
+workload short_explain prompt 30 new 256 01:13:29
+    [kv before run_one] free pages 1364 available 1364 evictable 0 swa free 3072 swa avail 3072 running 0 prefill_runnable False
+  mode plain_eager 01:13:34
+    [kv before plain_eager] free pages 1364 available 1364 evictable 0 swa free 3072 swa avail 3072 running 0 prefill_runnable False
+  mode spec 01:13:41
+    [kv before spec] free pages 1364 available 1364 evictable 0 swa free 3072 swa avail 3072 running 0 prefill_runnable False
+short_explain FreeToken 50.1 tok/s | plain-eager 42.2 (equal True, diff@None) | spec 43.9 (equal False, diff@120, accepted 90/166) -> 0.88x vs FreeToken, 1.04x vs plain-eager
+workload short_code prompt 30 new 256 01:13:47
+    [kv before run_one] free pages 1288 available 1288 evictable 0 swa free 2996 swa avail 2996 running 0 prefill_runnable False
+  mode plain_eager 01:13:52
+    [kv before plain_eager] free pages 1288 available 1288 evictable 0 swa free 2996 swa avail 2996 running 0 prefill_runnable False
+  mode spec 01:13:58
+    [kv before spec] free pages 1288 available 1288 evictable 0 swa free 2996 swa avail 2996 running 0 prefill_runnable False
+short_code FreeToken 47.8 tok/s | plain-eager 41.4 (equal True, diff@None) | spec 49.3 (equal False, diff@17, accepted 110/145) -> 1.03x vs FreeToken, 1.19x vs plain-eager
+workload doc_summarize prompt 599 new 256 01:14:04
+    [kv before run_one] free pages 1253 available 1253 evictable 0 swa free 2961 swa avail 2961 running 0 prefill_runnable False
+  mode plain_eager 01:14:11
+    [kv before plain_eager] free pages 1253 available 1253 evictable 0 swa free 2961 swa avail 2961 running 0 prefill_runnable False
+  mode spec 01:14:18
+    [kv before spec] free pages 1253 available 1253 evictable 0 swa free 2961 swa avail 2961 running 0 prefill_runnable False
+doc_summarize FreeToken 41.8 tok/s | plain-eager 37.4 (equal True, diff@None) | spec 38.9 (equal False, diff@66, accepted 91/164) -> 0.93x vs FreeToken, 1.04x vs plain-eager
+workload doc_questions prompt 634 new 256 01:14:25
+    [kv before run_one] free pages 1180 available 1180 evictable 0 swa free 2888 swa avail 2888 running 0 prefill_runnable False
+  mode plain_eager 01:14:32
+    [kv before plain_eager] free pages 1180 available 1180 evictable 0 swa free 2888 swa avail 2888 running 0 prefill_runnable False
+  mode spec 01:14:40
+    [kv before spec] free pages 1180 available 1180 evictable 0 swa free 2888 swa avail 2888 running 0 prefill_runnable False
+doc_questions FreeToken 42.7 tok/s | plain-eager 37.3 (equal True, diff@None) | spec 39.6 (equal False, diff@207, accepted 95/160) -> 0.93x vs FreeToken, 1.06x vs plain-eager
+== d_ft tau0 done 01:14:47
+== d_ft tau08 start 01:18:47
+CommandGraph needs a capturable attention backend, not 'mlx': decode runs eagerly
+Running compression pass linear_quantize_weights:   0%|          | 0/240 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  12%|█▏        | 29/240 [00:00<00:00, 276.38 ops/s]Running compression pass linear_quantize_weights:  24%|██▍       | 57/240 [00:00<00:00, 269.92 ops/s]Running compression pass linear_quantize_weights:  35%|███▌      | 84/240 [00:00<00:00, 261.17 ops/s]Running compression pass linear_quantize_weights:  46%|████▋     | 111/240 [00:00<00:00, 260.90 ops/s]Running compression pass linear_quantize_weights:  57%|█████▊    | 138/240 [00:00<00:00, 260.83 ops/s]Running compression pass linear_quantize_weights:  69%|██████▉   | 165/240 [00:00<00:00, 260.49 ops/s]Running compression pass linear_quantize_weights:  80%|████████  | 192/240 [00:00<00:00, 260.75 ops/s]Running compression pass linear_quantize_weights:  91%|█████████▏| 219/240 [00:00<00:00, 257.84 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 240/240 [00:01<00:00, 215.38 ops/s]
+workload short_explain prompt 30 new 256 01:19:20
+    [kv before run_one] free pages 1364 available 1364 evictable 0 swa free 3072 swa avail 3072 running 0 prefill_runnable False
+  mode plain_eager 01:19:26
+    [kv before plain_eager] free pages 1364 available 1364 evictable 0 swa free 3072 swa avail 3072 running 0 prefill_runnable False
+  mode spec 01:19:32
+    [kv before spec] free pages 1364 available 1364 evictable 0 swa free 3072 swa avail 3072 running 0 prefill_runnable False
+short_explain FreeToken 49.7 tok/s | plain-eager 42.5 (equal True, diff@None) | spec 43.4 (equal False, diff@173, accepted 72/96) -> 0.87x vs FreeToken, 1.02x vs plain-eager
+workload short_code prompt 30 new 256 01:19:38
+    [kv before run_one] free pages 1340 available 1340 evictable 0 swa free 3048 swa avail 3048 running 0 prefill_runnable False
+  mode plain_eager 01:19:43
+    [kv before plain_eager] free pages 1340 available 1340 evictable 0 swa free 3048 swa avail 3048 running 0 prefill_runnable False
+  mode spec 01:19:50
+    [kv before spec] free pages 1340 available 1340 evictable 0 swa free 3048 swa avail 3048 running 0 prefill_runnable False
+short_code FreeToken 47.5 tok/s | plain-eager 41.4 (equal True, diff@None) | spec 47.8 (equal False, diff@17, accepted 98/119) -> 1.01x vs FreeToken, 1.16x vs plain-eager
+workload doc_summarize prompt 599 new 256 01:19:55
+    [kv before run_one] free pages 1319 available 1319 evictable 0 swa free 3027 swa avail 3027 running 0 prefill_runnable False
+  mode plain_eager 01:20:02
+    [kv before plain_eager] free pages 1319 available 1319 evictable 0 swa free 3027 swa avail 3027 running 0 prefill_runnable False
+  mode spec 01:20:10
+    [kv before spec] free pages 1319 available 1319 evictable 0 swa free 3027 swa avail 3027 running 0 prefill_runnable False
+doc_summarize FreeToken 41.7 tok/s | plain-eager 37.5 (equal True, diff@None) | spec 38.7 (equal False, diff@43, accepted 73/99) -> 0.93x vs FreeToken, 1.03x vs plain-eager
+workload doc_questions prompt 634 new 256 01:20:17
+    [kv before run_one] free pages 1293 available 1293 evictable 0 swa free 3001 swa avail 3001 running 0 prefill_runnable False
+  mode plain_eager 01:20:24
+    [kv before plain_eager] free pages 1293 available 1293 evictable 0 swa free 3001 swa avail 3001 running 0 prefill_runnable False
+  mode spec 01:20:31
+    [kv before spec] free pages 1293 available 1293 evictable 0 swa free 3001 swa avail 3001 running 0 prefill_runnable False
+doc_questions FreeToken 42.6 tok/s | plain-eager 37.1 (equal True, diff@None) | spec 40.0 (equal True, diff@None, accepted 84/106) -> 0.94x vs FreeToken, 1.08x vs plain-eager
+== d_ft tau08 done 01:20:39
+== d_ft bench_tau0 start 01:24:39
+  mode plain_eager 01:25:13
+    [kv before plain_eager] free pages 1364 available 1364 evictable 0 swa free 3072 swa avail 3072 running 0 prefill_runnable False
+  mode spec 01:25:16
+    [kv before spec] free pages 1364 available 1364 evictable 0 swa free 3072 swa avail 3072 running 0 prefill_runnable False
+in128_out128 FreeToken 49.0 tok/s | plain-eager 42.4 (equal True, diff@None) | spec 51.5 (equal False, diff@72, accepted 58/70) -> 1.05x vs FreeToken, 1.21x vs plain-eager
+workload in128_out256 prompt 128 new 256 01:25:19
+    [kv before run_one] free pages 1352 available 1352 evictable 0 swa free 3060 swa avail 3060 running 0 prefill_runnable False
+  mode plain_eager 01:25:24
+    [kv before plain_eager] free pages 1352 available 1352 evictable 0 swa free 3060 swa avail 3060 running 0 prefill_runnable False
+  mode spec 01:25:31
+    [kv before spec] free pages 1352 available 1352 evictable 0 swa free 3060 swa avail 3060 running 0 prefill_runnable False
+in128_out256 FreeToken 47.3 tok/s | plain-eager 40.5 (equal True, diff@None) | spec 50.4 (equal False, diff@72, accepted 118/138) -> 1.07x vs FreeToken, 1.24x vs plain-eager
+workload in128_out512 prompt 128 new 512 01:25:36
+    [kv before run_one] free pages 1332 available 1332 evictable 0 swa free 3040 swa avail 3040 running 0 prefill_runnable False
+  mode plain_eager 01:25:48
+    [kv before plain_eager] free pages 1332 available 1332 evictable 0 swa free 3040 swa avail 3040 running 0 prefill_runnable False
+  mode spec 01:26:01
+    [kv before spec] free pages 1332 available 1332 evictable 0 swa free 3040 swa avail 3040 running 0 prefill_runnable False
+in128_out512 FreeToken 44.2 tok/s | plain-eager 38.5 (equal True, diff@None) | spec 49.4 (equal False, diff@72, accepted 243/269) -> 1.12x vs FreeToken, 1.28x vs plain-eager
+workload in512_out128 prompt 512 new 128 01:26:12
+    [kv before run_one] free pages 1306 available 1306 evictable 0 swa free 3014 swa avail 3014 running 0 prefill_runnable False
+  mode plain_eager 01:26:15
+    [kv before plain_eager] free pages 1306 available 1306 evictable 0 swa free 3014 swa avail 3014 running 0 prefill_runnable False
+  mode spec 01:26:19
+    [kv before spec] free pages 1306 available 1306 evictable 0 swa free 3014 swa avail 3014 running 0 prefill_runnable False
+in512_out128 FreeToken 44.2 tok/s | plain-eager 38.3 (equal True, diff@None) | spec 48.7 (equal False, diff@2, accepted 62/66) -> 1.10x vs FreeToken, 1.27x vs plain-eager
+workload in512_out256 prompt 512 new 256 01:26:22
+    [kv before run_one] free pages 1302 available 1302 evictable 0 swa free 3010 swa avail 3010 running 0 prefill_runnable False
+  mode plain_eager 01:26:29
+    [kv before plain_eager] free pages 1302 available 1302 evictable 0 swa free 3010 swa avail 3010 running 0 prefill_runnable False
+  mode spec 01:26:36
+    [kv before spec] free pages 1302 available 1302 evictable 0 swa free 3010 swa avail 3010 running 0 prefill_runnable False
+in512_out256 FreeToken 43.2 tok/s | plain-eager 37.8 (equal True, diff@None) | spec 49.3 (equal False, diff@2, accepted 126/130) -> 1.14x vs FreeToken, 1.30x vs plain-eager
+workload in512_out512 prompt 512 new 512 01:26:42
+    [kv before run_one] free pages 1298 available 1298 evictable 0 swa free 3006 swa avail 3006 running 0 prefill_runnable False
+  mode plain_eager 01:26:55
+    [kv before plain_eager] free pages 1298 available 1298 evictable 0 swa free 3006 swa avail 3006 running 0 prefill_runnable False
+  mode spec 01:27:09
+    [kv before spec] free pages 1298 available 1298 evictable 0 swa free 3006 swa avail 3006 running 0 prefill_runnable False
+in512_out512 FreeToken 42.0 tok/s | plain-eager 37.1 (equal True, diff@None) | spec 48.4 (equal False, diff@2, accepted 253/258) -> 1.15x vs FreeToken, 1.31x vs plain-eager
+== d_ft bench_tau0 done 01:27:20
+== d_e2e ane start 01:31:20
+short_explain k=1 base 49.1 tok/s  spec 48.7 tok/s (0.99x)  tpv 1.53  equal False (first diff 79)  verify 4.75s draft 0.48s/167 calls
+short_explain k=2 base 49.1 tok/s  spec 42.5 tok/s (0.87x)  tpv 1.72  equal False (first diff 79)  verify 5.16s draft 0.81s/296 calls
+short_code k=1 base 48.1 tok/s  spec 56.1 tok/s (1.17x)  tpv 1.76  equal False (first diff 113)  verify 4.10s draft 0.43s/145 calls
+short_code k=2 base 48.1 tok/s  spec 46.0 tok/s (0.96x)  tpv 2.24  equal False (first diff 113)  verify 4.42s draft 1.07s/228 calls
+doc_summarize k=1 base 44.3 tok/s  spec 42.5 tok/s (0.96x)  tpv 1.52  equal False (first diff 22)  verify 5.43s draft 0.53s/168 calls
+doc_summarize k=2 base 44.3 tok/s  spec 37.0 tok/s (0.83x)  tpv 1.81  equal False (first diff 22)  verify 5.95s draft 0.90s/282 calls
+doc_questions k=1 base 45.4 tok/s  spec 42.3 tok/s (0.93x)  tpv 1.55  equal False (first diff 77)  verify 5.42s draft 0.54s/164 calls
+doc_questions k=2 base 45.4 tok/s  spec 37.9 tok/s (0.84x)  tpv 1.83  equal False (first diff 77)  verify 5.73s draft 0.95s/278 calls
+== d_e2e ane done 01:33:29
+== d_e2e gpu start 01:37:29
+short_explain k=1 base 49.3 tok/s  spec 44.7 tok/s (0.91x)  tpv 1.53  equal False (first diff 79)  verify 4.60s draft 1.11s/167 calls
+short_explain k=2 base 49.3 tok/s  spec 37.3 tok/s (0.76x)  tpv 1.73  equal False (first diff 79)  verify 5.17s draft 1.65s/294 calls
+short_code k=1 base 48.7 tok/s  spec 51.8 tok/s (1.06x)  tpv 1.72  equal False (first diff 113)  verify 4.07s draft 0.85s/148 calls
+short_code k=2 base 48.7 tok/s  spec 45.7 tok/s (0.94x)  tpv 2.20  equal False (first diff 113)  verify 4.21s draft 1.37s/232 calls
+doc_summarize k=1 base 46.2 tok/s  spec 40.2 tok/s (0.87x)  tpv 1.54  equal False (first diff 22)  verify 5.31s draft 1.02s/166 calls
+doc_summarize k=2 base 46.2 tok/s  spec 27.0 tok/s (0.58x)  tpv 1.39  equal False (first diff 22)  verify 7.30s draft 2.15s/366 calls
+doc_questions k=1 base 45.4 tok/s  spec 40.7 tok/s (0.90x)  tpv 1.55  equal False (first diff 77)  verify 5.27s draft 0.99s/164 calls
+doc_questions k=2 base 45.4 tok/s  spec 27.7 tok/s (0.61x)  tpv 1.49  equal False (first diff 77)  verify 7.17s draft 2.03s/342 calls
+== d_e2e gpu done 01:39:19
+== d_e2e ane_tau08 start 01:43:19
+short_explain k=1 base 49.1 tok/s  spec 48.4 tok/s (0.98x)  tpv 2.74  equal False (first diff 63)  verify 4.73s draft 0.52s/186 calls
+short_explain k=2 base 49.1 tok/s  spec 43.7 tok/s (0.89x)  tpv 3.27  equal False (first diff 79)  verify 5.01s draft 0.78s/248 calls
+short_code k=1 base 48.5 tok/s  spec 53.9 tok/s (1.11x)  tpv 2.14  equal False (first diff 113)  verify 4.26s draft 0.45s/157 calls
+short_code k=2 base 48.5 tok/s  spec 51.8 tok/s (1.07x)  tpv 2.66  equal False (first diff 154)  verify 4.01s draft 0.87s/210 calls
+doc_summarize k=1 base 45.9 tok/s  spec 41.2 tok/s (0.90x)  tpv 2.41  equal False (first diff 149)  verify 5.48s draft 0.68s/180 calls
+doc_summarize k=2 base 45.9 tok/s  spec 39.4 tok/s (0.86x)  tpv 2.93  equal False (first diff 60)  verify 5.42s draft 1.01s/245 calls
+doc_questions k=1 base 45.6 tok/s  spec 40.6 tok/s (0.89x)  tpv 2.45  equal False (first diff 11)  verify 5.52s draft 0.73s/177 calls
+doc_questions k=2 base 45.6 tok/s  spec 39.0 tok/s (0.85x)  tpv 3.04  equal False (first diff 11)  verify 5.52s draft 0.99s/245 calls
+== d_e2e ane_tau08 done 01:45:24
+== n3_ftsplit_L14_6s8_ka_int8_c256 (b_ftsplit 14:6:8:keepalive:int8 resident) start 01:49:24
+Running compression pass linear_quantize_weights:   0%|          | 0/18 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  33%|███▎      | 6/18 [00:00<00:00, 55.27 ops/s]Running compression pass linear_quantize_weights:  67%|██████▋   | 12/18 [00:00<00:00, 56.25 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 18/18 [00:00<00:00, 55.70 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 18/18 [00:00<00:00, 55.74 ops/s]
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "256", "swa": "3", "setup_s": 7.207462167018093, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive:int8", "time": "2026-12-10 01:49:36"}
+in 128 out 128: TTFT 174 -> 178 ms, decode 49.8 -> 49.4 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 176 -> 178 ms, decode 47.4 -> 48.2 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 176 -> 186 ms, decode 45.5 -> 44.0 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 551 -> 577 ms, decode 43.5 -> 43.3 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 561 -> 589 ms, decode 42.8 -> 43.5 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 586 -> 594 ms, decode 42.2 -> 42.4 tok/s, tokens equal False (first diff 2)
+== n3_ftsplit_L14_6s8_ka_int8_c256 done 01:51:05
+== n3_ftsplit_L14_6s8_ka_c256 (b_ftsplit 14:6:8:keepalive resident) start 01:55:05
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "256", "swa": "3", "setup_s": 8.888110166997649, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive", "time": "2026-12-10 01:55:18"}
+in 128 out 128: TTFT 172 -> 185 ms, decode 50.5 -> 49.2 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 177 -> 183 ms, decode 47.4 -> 48.1 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 178 -> 187 ms, decode 45.5 -> 44.0 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 554 -> 594 ms, decode 43.6 -> 43.0 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 564 -> 595 ms, decode 42.8 -> 43.2 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 587 -> 601 ms, decode 42.3 -> 42.4 tok/s, tokens equal False (first diff 160)
+== n3_ftsplit_L14_6s8_ka_c256 done 01:56:49
+== n3_null_c512 (null_opt x resident) start 02:00:49
+setup: {"note": "A/A noise test", "chunk": "512", "swa": "4", "setup_s": 2.483295975252986e-05, "engine": "resident", "offload": false, "opt": "null_opt", "arg": "x", "time": "2026-12-10 02:00:54"}
+in 128 out 128: TTFT 171 -> 174 ms, decode 50.6 -> 50.1 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 174 -> 173 ms, decode 47.7 -> 48.9 tok/s, tokens equal True (first diff None)
+in 128 out 512: TTFT 179 -> 178 ms, decode 46.0 -> 45.3 tok/s, tokens equal True (first diff None)
+in 512 out 128: TTFT 489 -> 490 ms, decode 45.2 -> 45.5 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 492 -> 501 ms, decode 44.4 -> 44.4 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 519 -> 508 ms, decode 42.8 -> 43.1 tok/s, tokens equal True (first diff None)
+== n3_null_c512 done 02:02:19
+== n3_ftsplit_L14_6s8_ka_int8_c512 (b_ftsplit 14:6:8:keepalive:int8 resident) start 02:06:19
+Running compression pass linear_quantize_weights:   0%|          | 0/18 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  33%|███▎      | 6/18 [00:00<00:00, 54.98 ops/s]Running compression pass linear_quantize_weights:  67%|██████▋   | 12/18 [00:00<00:00, 54.90 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 18/18 [00:00<00:00, 53.76 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 18/18 [00:00<00:00, 54.05 ops/s]
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "512", "swa": "4", "setup_s": 6.101938915962819, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive:int8", "time": "2026-12-10 02:06:32"}
+in 128 out 128: TTFT 175 -> 182 ms, decode 49.9 -> 49.3 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 178 -> 183 ms, decode 43.9 -> 47.2 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 178 -> 183 ms, decode 43.7 -> 44.7 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 500 -> 520 ms, decode 44.9 -> 44.9 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 502 -> 532 ms, decode 44.0 -> 44.2 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 524 -> 527 ms, decode 42.3 -> 42.5 tok/s, tokens equal False (first diff 256)
+== n3_ftsplit_L14_6s8_ka_int8_c512 done 02:08:00
+== n3_ftsplit_L14_6s8_ka_c512 (b_ftsplit 14:6:8:keepalive resident) start 02:12:00
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": true, "chunk": "512", "swa": "4", "setup_s": 8.031930208962876, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:keepalive", "time": "2026-12-10 02:12:13"}
+in 128 out 128: TTFT 175 -> 181 ms, decode 50.3 -> 49.1 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 176 -> 181 ms, decode 47.5 -> 48.3 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 175 -> 191 ms, decode 45.6 -> 44.9 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 497 -> 522 ms, decode 45.1 -> 44.7 tok/s, tokens equal False (first diff 30)
+in 512 out 256: TTFT 497 -> 529 ms, decode 44.0 -> 44.0 tok/s, tokens equal False (first diff 30)
+in 512 out 512: TTFT 517 -> 537 ms, decode 42.3 -> 42.5 tok/s, tokens equal False (first diff 30)
+== n3_ftsplit_L14_6s8_ka_c512 done 02:13:45
+== n3_ftsplit_L14_2s4_ka_c256 (b_ftsplit 14:2:4:keepalive resident) start 02:17:45
+setup: {"layers": {"14": {"experts": [40, 100], "slots": [0, 0, 1, 1], "share": 0.13658697289156627}}, "topn": 2, "slots": 4, "keepalive": true, "chunk": "256", "swa": "3", "setup_s": 5.697946915985085, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:2:4:keepalive", "time": "2026-12-10 02:17:56"}
+in 128 out 128: TTFT 172 -> 178 ms, decode 50.3 -> 49.3 tok/s, tokens equal False (first diff 72)
+in 128 out 256: TTFT 181 -> 178 ms, decode 47.4 -> 48.4 tok/s, tokens equal False (first diff 72)
+in 128 out 512: TTFT 175 -> 190 ms, decode 45.4 -> 44.1 tok/s, tokens equal False (first diff 72)
+in 512 out 128: TTFT 548 -> 569 ms, decode 43.4 -> 43.1 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 556 -> 580 ms, decode 42.9 -> 43.3 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 584 -> 586 ms, decode 42.3 -> 42.5 tok/s, tokens equal False (first diff 2)
+== n3_ftsplit_L14_2s4_ka_c256 done 02:19:26
+== n3_ftsplit_3L_4s8_ka_c256 (b_ftsplit 14,17,20:4:8:keepalive resident) start 02:23:26
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115], "slots": [0, 0, 0, 1, 1, 2, 2, 3], "share": 0.21707454819277108}, "17": {"experts": [28, 43, 29, 27], "slots": [0, 0, 0, 1, 1, 2, 2, 3], "share": 0.2746140813253012}, "20": {"experts": [106, 22, 103, 108], "slots": [0, 0, 0, 1, 1, 2, 2, 3], "share": 0.32702371987951806}}, "topn": 4, "slots": 8, "keepalive": true, "chunk": "256", "swa": "3", "setup_s": 34.94182120799087, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14,17,20:4:8:keepalive", "time": "2026-12-10 02:24:06"}
+in 128 out 128: TTFT 173 -> 186 ms, decode 49.4 -> 48.9 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 175 -> 186 ms, decode 47.0 -> 47.9 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 178 -> 191 ms, decode 45.3 -> 43.9 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 564 -> 597 ms, decode 43.2 -> 43.1 tok/s, tokens equal False (first diff 93)
+in 512 out 256: TTFT 565 -> 618 ms, decode 42.8 -> 43.3 tok/s, tokens equal False (first diff 93)
+in 512 out 512: TTFT 590 -> 619 ms, decode 41.9 -> 42.2 tok/s, tokens equal False (first diff 93)
+== n3_ftsplit_3L_4s8_ka_c256 done 02:25:38
+spinner 54277 on
+== n3_null_c256_spin (null_opt x resident) start 02:29:38
+setup: {"note": "A/A noise test", "chunk": "256", "swa": "3", "setup_s": 2.3250002413988113e-05, "engine": "resident", "offload": false, "opt": "null_opt", "arg": "x", "time": "2026-12-10 02:29:42"}
+in 128 out 128: TTFT 172 -> 173 ms, decode 50.7 -> 50.0 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 177 -> 174 ms, decode 47.1 -> 48.6 tok/s, tokens equal True (first diff None)
+in 128 out 512: TTFT 177 -> 176 ms, decode 45.3 -> 43.2 tok/s, tokens equal True (first diff None)
+in 512 out 128: TTFT 574 -> 576 ms, decode 42.2 -> 42.6 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 579 -> 585 ms, decode 41.9 -> 42.6 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 607 -> 599 ms, decode 41.5 -> 41.6 tok/s, tokens equal True (first diff None)
+== n3_null_c256_spin done 02:31:10
+spinner off
+bench/night3_queue.sh: line 59: 54277 Terminated: 15          python3 -c "while True: pass"
+spinner 54303 on
+== n3_bfused_L14_top4_spin (b_fused 14:4:overlap resident) start 02:35:10
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115], "prefill_share_of_selected": 0.21707454819277108, "convert_s": 4.17449275002582, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.010324582981411368}}, "topn": 4, "overlap": true, "buckets": [8, 16, 32, 64, 128, 256], "setup_s": 7.699805458018091, "prewarm": false, "jitwarm": false, "keepalive": null, "chunk": "256", "swa": "3", "engine": "resident", "offload": false, "opt": "b_fused", "arg": "14:4:overlap", "time": "2026-12-10 02:35:
+in 128 out 128: TTFT 173 -> 176 ms, decode 50.2 -> 49.3 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 176 -> 178 ms, decode 47.1 -> 48.1 tok/s, tokens equal False (first diff 183)
+in 128 out 512: TTFT 176 -> 204 ms, decode 44.8 -> 43.2 tok/s, tokens equal False (first diff 183)
+in 512 out 128: TTFT 581 -> 599 ms, decode 42.3 -> 42.5 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 584 -> 606 ms, decode 41.9 -> 42.6 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 609 -> 616 ms, decode 41.2 -> 41.3 tok/s, tokens equal False (first diff 160)
+== n3_bfused_L14_top4_spin done 02:36:53
+spinner off
+== n3_null_c256_b (null_opt x resident) start 02:40:53
+setup: {"note": "A/A noise test", "chunk": "256", "swa": "3", "setup_s": 1.1833966709673405e-05, "engine": "resident", "offload": false, "opt": "null_opt", "arg": "x", "time": "2026-12-10 02:40:58"}
+in 128 out 128: TTFT 171 -> 173 ms, decode 50.6 -> 50.2 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 177 -> 174 ms, decode 47.6 -> 49.1 tok/s, tokens equal True (first diff None)
+in 128 out 512: TTFT 180 -> 175 ms, decode 45.6 -> 44.2 tok/s, tokens equal True (first diff None)
+in 512 out 128: TTFT 546 -> 545 ms, decode 43.3 -> 43.5 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 550 -> 564 ms, decode 43.0 -> 44.0 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 585 -> 570 ms, decode 42.5 -> 42.6 tok/s, tokens equal True (first diff None)
+== n3_null_c256_b done 02:42:24
+bench/night3_queue.sh: line 8: 54303 Terminated: 15          python3 -c "while True: pass"
+NIGHT3 ALL DONE 02:42:24

@@ -1,0 +1,37 @@
+== ka_L14_top4 (b_fused 14:4:overlap:keepalive resident) start 11:59:45
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115], "prefill_share_of_selected": 0.21707454819277108, "convert_s": 3.5343892090022564, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.015655374969355762}}, "topn": 4, "overlap": true, "buckets": [8, 16, 32, 64, 128, 256], "setup_s": 6.730565625010058, "prewarm": false, "jitwarm": false, "keepalive": "models", "chunk": "256", "swa": "3", "engine": "resident", "offload": false, "opt": "b_fused", "arg": "14:4:overlap:keepalive", "time": "2
+in 128 out 128: TTFT 176 -> 180 ms, decode 50.8 -> 50.6 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 175 -> 179 ms, decode 49.7 -> 49.6 tok/s, tokens equal False (first diff 183)
+in 128 out 512: TTFT 175 -> 182 ms, decode 48.1 -> 47.5 tok/s, tokens equal False (first diff 183)
+in 512 out 128: TTFT 564 -> 589 ms, decode 45.8 -> 45.4 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 569 -> 608 ms, decode 44.4 -> 44.7 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 588 -> 597 ms, decode 41.6 -> 42.6 tok/s, tokens equal False (first diff 160)
+== ka_L14_top4 done 12:01:24
+== ka_tiny_L14_top4 (b_fused 14:4:overlap:keepalive_tiny resident) start 12:05:24
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115], "prefill_share_of_selected": 0.21707454819277108, "convert_s": 3.7823546250001527, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.011433792009484023}}, "topn": 4, "overlap": true, "buckets": [8, 16, 32, 64, 128, 256], "setup_s": 7.096602916019037, "prewarm": false, "jitwarm": false, "keepalive": "tiny", "chunk": "256", "swa": "3", "engine": "resident", "offload": false, "opt": "b_fused", "arg": "14:4:overlap:keepalive_tiny", "time":
+in 128 out 128: TTFT 174 -> 179 ms, decode 50.3 -> 50.2 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 177 -> 179 ms, decode 48.7 -> 49.0 tok/s, tokens equal False (first diff 183)
+in 128 out 512: TTFT 178 -> 199 ms, decode 47.2 -> 47.2 tok/s, tokens equal False (first diff 183)
+in 512 out 128: TTFT 558 -> 590 ms, decode 45.2 -> 45.2 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 560 -> 593 ms, decode 44.3 -> 44.3 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 584 -> 606 ms, decode 42.3 -> 42.8 tok/s, tokens equal False (first diff 160)
+== ka_tiny_L14_top4 done 12:07:04
+== ka_3L_top4 (b_fused 14,17,20:4:overlap:keepalive resident) start 12:11:04
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115], "prefill_share_of_selected": 0.21707454819277108, "convert_s": 3.4839230829966255, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.010394542012363672}, "17": {"experts": [28, 43, 29, 27], "prefill_share_of_selected": 0.2746140813253012, "convert_s": 3.0877057919860817, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.0101582
+in 128 out 128: TTFT 175 -> 211 ms, decode 50.0 -> 49.5 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 178 -> 187 ms, decode 48.4 -> 48.4 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 179 -> 203 ms, decode 46.9 -> 46.8 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 558 -> 620 ms, decode 45.0 -> 44.9 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 561 -> 619 ms, decode 44.1 -> 43.9 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 585 -> 637 ms, decode 42.0 -> 42.4 tok/s, tokens equal False (first diff 160)
+== ka_3L_top4 done 12:12:53
+== ka_6L_top4 (b_fused 5,8,11,14,17,20:4:overlap:keepalive resident) start 12:16:53
+setup: {"layers": {"5": {"experts": [30, 104, 2, 75], "prefill_share_of_selected": 0.22797439759036145, "convert_s": 3.5137140000006184, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.019960874982643872}, "8": {"experts": [89, 125, 115, 1], "prefill_share_of_selected": 0.21857115963855422, "convert_s": 2.592226999986451, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.01065562496
+in 128 out 128: TTFT 176 -> 225 ms, decode 49.8 -> 49.4 tok/s, tokens equal False (first diff 27)
+in 128 out 256: TTFT 178 -> 195 ms, decode 48.2 -> 48.1 tok/s, tokens equal False (first diff 27)
+in 128 out 512: TTFT 179 -> 301 ms, decode 46.7 -> 46.3 tok/s, tokens equal False (first diff 27)
+in 512 out 128: TTFT 569 -> 674 ms, decode 44.7 -> 44.4 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 571 -> 671 ms, decode 43.0 -> 43.0 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 603 -> 675 ms, decode 40.9 -> 40.8 tok/s, tokens equal False (first diff 160)
+== ka_6L_top4 done 12:18:59
+KAQ DONE 12:18:59

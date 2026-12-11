@@ -1,0 +1,98 @@
+[
+ {
+  "mode": "none",
+  "gap_ms": 0,
+  "median_ms": 3.05499997921288,
+  "p90_ms": 3.0987499631009996,
+  "pings": 0,
+  "model_call_median_ms": 3.0020829872228205
+ },
+ {
+  "mode": "none",
+  "gap_ms": 5,
+  "median_ms": 10.191374982241541,
+  "p90_ms": 10.391540999989957,
+  "pings": 0,
+  "model_call_median_ms": 9.857208002358675
+ },
+ {
+  "mode": "none",
+  "gap_ms": 10,
+  "median_ms": 10.29795897193253,
+  "p90_ms": 10.584333969745785,
+  "pings": 0,
+  "model_call_median_ms": 9.96616599150002
+ },
+ {
+  "mode": "none",
+  "gap_ms": 20,
+  "median_ms": 10.388959024567157,
+  "p90_ms": 10.761957964859903,
+  "pings": 0,
+  "model_call_median_ms": 10.058292013127357
+ },
+ {
+  "mode": "none",
+  "gap_ms": 30,
+  "median_ms": 10.685916000511497,
+  "p90_ms": 10.941040993202478,
+  "pings": 0,
+  "model_call_median_ms": 10.292959050275385
+ },
+ {
+  "mode": "none",
+  "gap_ms": 50,
+  "median_ms": 10.112625022884458,
+  "p90_ms": 11.057374998927116,
+  "pings": 0,
+  "model_call_median_ms": 9.587708045728505
+ },
+ {
+  "mode": "busy",
+  "gap_ms": 0,
+  "median_ms": 3.218500001821667,
+  "p90_ms": 7.962375006172806,
+  "pings": 0,
+  "model_call_median_ms": 3.1622499809600413
+ },
+ {
+  "mode": "busy",
+  "gap_ms": 5,
+  "median_ms": 3.0955419642850757,
+  "p90_ms": 3.1930420082062483,
+  "pings": 0,
+  "model_call_median_ms": 3.0349590233527124
+ },
+ {
+  "mode": "busy",
+  "gap_ms": 10,
+  "median_ms": 3.087792021688074,
+  "p90_ms": 3.1129579874686897,
+  "pings": 0,
+  "model_call_median_ms": 3.0313750030472875
+ },
+ {
+  "mode": "busy",
+  "gap_ms": 20,
+  "median_ms": 3.0979999573901296,
+  "p90_ms": 3.511040995363146,
+  "pings": 0,
+  "model_call_median_ms": 3.0457079992629588
+ },
+ {
+  "mode": "busy",
+  "gap_ms": 30,
+  "median_ms": 3.1064579961821437,
+  "p90_ms": 3.4699999960139394,
+  "pings": 0,
+  "model_call_median_ms": 3.052624990232289
+ },
+ {
+  "mode": "busy",
+  "gap_ms": 50,
+  "median_ms": 3.1099580228328705,
+  "p90_ms": 3.1713329954072833,
+  "pings": 0,
+  "model_call_median_ms": 3.054959001019597
+ }
+]

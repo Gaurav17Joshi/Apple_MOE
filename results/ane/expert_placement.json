@@ -1,0 +1,1520 @@
+[
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 1,
+  "ane_planned": [
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice"
+  ],
+  "window": [
+   "20:16:46",
+   "20:16:48"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 0.0,
+  "ane_mw_max": 0.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": false
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 2,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:16:49",
+   "20:16:51"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1132.5,
+  "ane_mw_max": 1135.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 4,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:16:51",
+   "20:16:53"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1137.5,
+  "ane_mw_max": 1167.0,
+  "gpu_mw_mean": 57.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 8,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:16:53",
+   "20:16:55"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 985.5,
+  "ane_mw_max": 1323.0,
+  "gpu_mw_mean": 419.5,
+  "gpu_mhz_mean": 646.5,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 16,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:16:56",
+   "20:16:58"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1421.5,
+  "ane_mw_max": 1423.0,
+  "gpu_mw_mean": 43.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 32,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:16:58",
+   "20:17:00"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1663.5,
+  "ane_mw_max": 1709.0,
+  "gpu_mw_mean": 122.5,
+  "gpu_mhz_mean": 700.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 64,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:01",
+   "20:17:03"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2159.5,
+  "ane_mw_max": 2161.0,
+  "gpu_mw_mean": 39.5,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 128,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:03",
+   "20:17:05"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2854.0,
+  "ane_mw_max": 2855.0,
+  "gpu_mw_mean": 42.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 256,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:06",
+   "20:17:08"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3660.5,
+  "ane_mw_max": 3661.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 512,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:08",
+   "20:17:10"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2848.0,
+  "ane_mw_max": 3482.0,
+  "gpu_mw_mean": 1964.5,
+  "gpu_mhz_mean": 847.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 40,
+  "tokens": 1024,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:12",
+   "20:17:14"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3525.0,
+  "ane_mw_max": 3525.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 1,
+  "ane_planned": [
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice"
+  ],
+  "window": [
+   "20:17:14",
+   "20:17:16"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1.0,
+  "ane_mw_max": 2.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": false
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 2,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:16",
+   "20:17:18"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1130.0,
+  "ane_mw_max": 1131.0,
+  "gpu_mw_mean": 38.5,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 4,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:19",
+   "20:17:21"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1170.5,
+  "ane_mw_max": 1173.0,
+  "gpu_mw_mean": 38.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 8,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:21",
+   "20:17:23"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1256.0,
+  "ane_mw_max": 1258.0,
+  "gpu_mw_mean": 38.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 16,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:23",
+   "20:17:25"
+  ],
+  "samples": 1,
+  "ane_mw_mean": 1418.0,
+  "ane_mw_max": 1418.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 32,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:26",
+   "20:17:28"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1708.0,
+  "ane_mw_max": 1709.0,
+  "gpu_mw_mean": 38.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 64,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:28",
+   "20:17:30"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1926.5,
+  "ane_mw_max": 2150.0,
+  "gpu_mw_mean": 590.0,
+  "gpu_mhz_mean": 773.5,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 128,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:31",
+   "20:17:33"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2850.5,
+  "ane_mw_max": 2852.0,
+  "gpu_mw_mean": 38.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 256,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:33",
+   "20:17:35"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3026.5,
+  "ane_mw_max": 3662.0,
+  "gpu_mw_mean": 1907.0,
+  "gpu_mhz_mean": 878.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 512,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:36",
+   "20:17:38"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3464.0,
+  "ane_mw_max": 3490.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 14,
+  "expert": 125,
+  "tokens": 1024,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:39",
+   "20:17:41"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3526.0,
+  "ane_mw_max": 3528.0,
+  "gpu_mw_mean": 45.0,
+  "gpu_mhz_mean": 392.5,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 1,
+  "ane_planned": [
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice"
+  ],
+  "window": [
+   "20:17:42",
+   "20:17:44"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 0.0,
+  "ane_mw_max": 0.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": false
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 2,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:44",
+   "20:17:46"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1131.5,
+  "ane_mw_max": 1132.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 4,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:46",
+   "20:17:48"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1170.0,
+  "ane_mw_max": 1175.0,
+  "gpu_mw_mean": 44.0,
+  "gpu_mhz_mean": 397.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 8,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:49",
+   "20:17:51"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1258.5,
+  "ane_mw_max": 1263.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 16,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:51",
+   "20:17:53"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1421.5,
+  "ane_mw_max": 1423.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 32,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:53",
+   "20:17:55"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1671.0,
+  "ane_mw_max": 1712.0,
+  "gpu_mw_mean": 170.5,
+  "gpu_mhz_mean": 655.5,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 64,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:56",
+   "20:17:58"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2173.0,
+  "ane_mw_max": 2174.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 128,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:17:58",
+   "20:18:00"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2850.5,
+  "ane_mw_max": 2854.0,
+  "gpu_mw_mean": 37.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 256,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:01",
+   "20:18:03"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3643.0,
+  "ane_mw_max": 3664.0,
+  "gpu_mw_mean": 37.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 512,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:04",
+   "20:18:06"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3481.0,
+  "ane_mw_max": 3491.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 39,
+  "tokens": 1024,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:07",
+   "20:18:09"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3562.0,
+  "ane_mw_max": 3568.0,
+  "gpu_mw_mean": 38.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 1,
+  "ane_planned": [
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice"
+  ],
+  "window": [
+   "20:18:09",
+   "20:18:11"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1.0,
+  "ane_mw_max": 2.0,
+  "gpu_mw_mean": 65.5,
+  "gpu_mhz_mean": 602.0,
+  "ane_observed": false
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 2,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:12",
+   "20:18:14"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1138.5,
+  "ane_mw_max": 1140.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 4,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:14",
+   "20:18:16"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1178.0,
+  "ane_mw_max": 1179.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 8,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:16",
+   "20:18:18"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1188.5,
+  "ane_mw_max": 1257.0,
+  "gpu_mw_mean": 329.5,
+  "gpu_mhz_mean": 798.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 16,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:19",
+   "20:18:21"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1421.0,
+  "ane_mw_max": 1421.0,
+  "gpu_mw_mean": 38.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 32,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:21",
+   "20:18:23"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1707.5,
+  "ane_mw_max": 1708.0,
+  "gpu_mw_mean": 38.5,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 64,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:24",
+   "20:18:26"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2178.5,
+  "ane_mw_max": 2179.0,
+  "gpu_mw_mean": 39.5,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 128,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:26",
+   "20:18:28"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2852.0,
+  "ane_mw_max": 2852.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 256,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:29",
+   "20:18:31"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3691.5,
+  "ane_mw_max": 3693.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 512,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:31",
+   "20:18:33"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3465.0,
+  "ane_mw_max": 3486.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 0,
+  "expert": 43,
+  "tokens": 1024,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:35",
+   "20:18:37"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3559.5,
+  "ane_mw_max": 3565.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 1,
+  "ane_planned": [
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice"
+  ],
+  "window": [
+   "20:18:37",
+   "20:18:39"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 0.0,
+  "ane_mw_max": 0.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": false
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 2,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:39",
+   "20:18:41"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 995.0,
+  "ane_mw_max": 1139.0,
+  "gpu_mw_mean": 212.0,
+  "gpu_mhz_mean": 680.5,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 4,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:42",
+   "20:18:44"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1180.0,
+  "ane_mw_max": 1181.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 8,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:44",
+   "20:18:46"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1261.0,
+  "ane_mw_max": 1261.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 16,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:46",
+   "20:18:48"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1183.5,
+  "ane_mw_max": 1446.0,
+  "gpu_mw_mean": 454.5,
+  "gpu_mhz_mean": 742.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 32,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:49",
+   "20:18:51"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1711.5,
+  "ane_mw_max": 1715.0,
+  "gpu_mw_mean": 38.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 64,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:51",
+   "20:18:53"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2172.5,
+  "ane_mw_max": 2180.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 128,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:54",
+   "20:18:56"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2853.0,
+  "ane_mw_max": 2855.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 256,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:56",
+   "20:18:58"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3694.5,
+  "ane_mw_max": 3715.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 512,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:18:59",
+   "20:19:01"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3483.0,
+  "ane_mw_max": 3490.0,
+  "gpu_mw_mean": 40.5,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 29,
+  "tokens": 1024,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:02",
+   "20:19:04"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3556.5,
+  "ane_mw_max": 3557.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 1,
+  "ane_planned": [
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice",
+   "ios18.gelu:MLCPUComputeDevice",
+   "ios18.mul:MLCPUComputeDevice",
+   "ios18.linear:MLCPUComputeDevice"
+  ],
+  "window": [
+   "20:19:05",
+   "20:19:07"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 0.0,
+  "ane_mw_max": 0.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": false
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 2,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:07",
+   "20:19:09"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1138.0,
+  "ane_mw_max": 1138.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 4,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:09",
+   "20:19:11"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 956.0,
+  "ane_mw_max": 1179.0,
+  "gpu_mw_mean": 238.0,
+  "gpu_mhz_mean": 661.5,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 8,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:12",
+   "20:19:14"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1265.5,
+  "ane_mw_max": 1269.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 16,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:14",
+   "20:19:16"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1416.0,
+  "ane_mw_max": 1418.0,
+  "gpu_mw_mean": 39.5,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 32,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:16",
+   "20:19:18"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 1278.5,
+  "ane_mw_max": 1707.0,
+  "gpu_mw_mean": 388.5,
+  "gpu_mhz_mean": 717.5,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 64,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:19",
+   "20:19:21"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2219.0,
+  "ane_mw_max": 2237.0,
+  "gpu_mw_mean": 40.5,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 128,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:21",
+   "20:19:23"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 2665.0,
+  "ane_mw_max": 2852.0,
+  "gpu_mw_mean": 646.5,
+  "gpu_mhz_mean": 794.5,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 256,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:24",
+   "20:19:26"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3704.5,
+  "ane_mw_max": 3708.0,
+  "gpu_mw_mean": 39.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 512,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:27",
+   "20:19:29"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3486.5,
+  "ane_mw_max": 3488.0,
+  "gpu_mw_mean": 41.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ },
+ {
+  "matrix": null,
+  "layer": 29,
+  "expert": 8,
+  "tokens": 1024,
+  "ane_planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ],
+  "window": [
+   "20:19:30",
+   "20:19:32"
+  ],
+  "samples": 2,
+  "ane_mw_mean": 3552.0,
+  "ane_mw_max": 3560.0,
+  "gpu_mw_mean": 40.0,
+  "gpu_mhz_mean": 338.0,
+  "ane_observed": true
+ }
+]

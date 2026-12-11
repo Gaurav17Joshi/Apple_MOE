@@ -1,0 +1,20 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 242.46 passes/s]Running MIL default pipeline:  86%|████████▋ | 82/95 [00:00<00:00, 308.21 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 233.78 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 213.14 passes/s]
+{"rep": 0, "config": "gpu_only", "gpu_experts": 16, "gpu_rows_each": 256, "ane_rows_each": 256, "gpu_calls_per_s": 163.87, "ane_calls_per_s": 0.0, "gpu_ms_median": 6.021, "ane_ms_median": null}
+{"rep": 0, "config": "ane_only", "gpu_experts": 16, "gpu_rows_each": 256, "ane_rows_each": 256, "gpu_calls_per_s": 0.0, "ane_calls_per_s": 133.732, "gpu_ms_median": null, "ane_ms_median": 7.292}
+{"rep": 0, "config": "both", "gpu_experts": 16, "gpu_rows_each": 256, "ane_rows_each": 256, "gpu_calls_per_s": 151.885, "ane_calls_per_s": 100.723, "gpu_ms_median": 6.525, "ane_ms_median": 10.007}
+{"rep": 1, "config": "gpu_only", "gpu_experts": 16, "gpu_rows_each": 256, "ane_rows_each": 256, "gpu_calls_per_s": 162.575, "ane_calls_per_s": 0.0, "gpu_ms_median": 6.045, "ane_ms_median": null}
+{"rep": 1, "config": "ane_only", "gpu_experts": 16, "gpu_rows_each": 256, "ane_rows_each": 256, "gpu_calls_per_s": 0.0, "ane_calls_per_s": 133.081, "gpu_ms_median": null, "ane_ms_median": 7.328}
+{"rep": 1, "config": "both", "gpu_experts": 16, "gpu_rows_each": 256, "ane_rows_each": 256, "gpu_calls_per_s": 151.761, "ane_calls_per_s": 100.974, "gpu_ms_median": 6.527, "ane_ms_median": 10.007}
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 218.51 passes/s]Running MIL default pipeline:  86%|████████▋ | 82/95 [00:00<00:00, 276.04 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 209.54 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 207.21 passes/s]
+{"rep": 0, "config": "gpu_only", "gpu_experts": 16, "gpu_rows_each": 32, "ane_rows_each": 32, "gpu_calls_per_s": 769.668, "ane_calls_per_s": 0.0, "gpu_ms_median": 1.279, "ane_ms_median": null}
+{"rep": 0, "config": "ane_only", "gpu_experts": 16, "gpu_rows_each": 32, "ane_rows_each": 32, "gpu_calls_per_s": 0.0, "ane_calls_per_s": 326.523, "gpu_ms_median": null, "ane_ms_median": 3.005}
+{"rep": 0, "config": "both", "gpu_experts": 16, "gpu_rows_each": 32, "ane_rows_each": 32, "gpu_calls_per_s": 432.755, "ane_calls_per_s": 247.174, "gpu_ms_median": 2.182, "ane_ms_median": 4.026}
+{"rep": 1, "config": "gpu_only", "gpu_experts": 16, "gpu_rows_each": 32, "ane_rows_each": 32, "gpu_calls_per_s": 742.066, "ane_calls_per_s": 0.0, "gpu_ms_median": 1.286, "ane_ms_median": null}
+{"rep": 1, "config": "ane_only", "gpu_experts": 16, "gpu_rows_each": 32, "ane_rows_each": 32, "gpu_calls_per_s": 0.0, "ane_calls_per_s": 326.256, "gpu_ms_median": null, "ane_ms_median": 3.006}
+{"rep": 1, "config": "both", "gpu_experts": 16, "gpu_rows_each": 32, "ane_rows_each": 32, "gpu_calls_per_s": 413.669, "ane_calls_per_s": 245.722, "gpu_ms_median": 2.321, "ane_ms_median": 4.042}

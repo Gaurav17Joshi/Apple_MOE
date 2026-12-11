@@ -1,0 +1,194 @@
+[
+ {
+  "mode": "prespin0.5",
+  "gap_ms": 0,
+  "median_ms": 3.087625023908913,
+  "p90_ms": 3.4880409948527813,
+  "pings": 0,
+  "model_call_median_ms": 3.030667023267597
+ },
+ {
+  "mode": "prespin0.5",
+  "gap_ms": 5,
+  "median_ms": 7.139332999940962,
+  "p90_ms": 8.395749959163368,
+  "pings": 0,
+  "model_call_median_ms": 6.825333985034376
+ },
+ {
+  "mode": "prespin0.5",
+  "gap_ms": 10,
+  "median_ms": 8.89191695023328,
+  "p90_ms": 10.51495800493285,
+  "pings": 0,
+  "model_call_median_ms": 8.520583040080965
+ },
+ {
+  "mode": "prespin0.5",
+  "gap_ms": 20,
+  "median_ms": 9.955957997590303,
+  "p90_ms": 11.646874947473407,
+  "pings": 0,
+  "model_call_median_ms": 9.5390829956159
+ },
+ {
+  "mode": "prespin0.5",
+  "gap_ms": 30,
+  "median_ms": 10.35370904719457,
+  "p90_ms": 11.117082962300628,
+  "pings": 0,
+  "model_call_median_ms": 9.866165986750275
+ },
+ {
+  "mode": "prespin0.5",
+  "gap_ms": 50,
+  "median_ms": 9.717625041957945,
+  "p90_ms": 10.843042051419616,
+  "pings": 0,
+  "model_call_median_ms": 9.32562502566725
+ },
+ {
+  "mode": "prespin1",
+  "gap_ms": 0,
+  "median_ms": 3.256124968174845,
+  "p90_ms": 7.386667013633996,
+  "pings": 0,
+  "model_call_median_ms": 3.1970410491339862
+ },
+ {
+  "mode": "prespin1",
+  "gap_ms": 5,
+  "median_ms": 10.236166999675333,
+  "p90_ms": 10.737375007010996,
+  "pings": 0,
+  "model_call_median_ms": 9.886207990348339
+ },
+ {
+  "mode": "prespin1",
+  "gap_ms": 10,
+  "median_ms": 8.969791990239173,
+  "p90_ms": 10.772167006507516,
+  "pings": 0,
+  "model_call_median_ms": 8.562333008740097
+ },
+ {
+  "mode": "prespin1",
+  "gap_ms": 20,
+  "median_ms": 10.24654199136421,
+  "p90_ms": 11.11520902486518,
+  "pings": 0,
+  "model_call_median_ms": 9.913749992847443
+ },
+ {
+  "mode": "prespin1",
+  "gap_ms": 30,
+  "median_ms": 10.29329199809581,
+  "p90_ms": 10.674708988517523,
+  "pings": 0,
+  "model_call_median_ms": 10.012999991886318
+ },
+ {
+  "mode": "prespin1",
+  "gap_ms": 50,
+  "median_ms": 10.392917029093951,
+  "p90_ms": 10.719957994297147,
+  "pings": 0,
+  "model_call_median_ms": 10.06599998800084
+ },
+ {
+  "mode": "prespin2",
+  "gap_ms": 0,
+  "median_ms": 3.5133750061504543,
+  "p90_ms": 6.97099999524653,
+  "pings": 0,
+  "model_call_median_ms": 3.424333001021296
+ },
+ {
+  "mode": "prespin2",
+  "gap_ms": 5,
+  "median_ms": 9.95645800139755,
+  "p90_ms": 10.374125035014004,
+  "pings": 0,
+  "model_call_median_ms": 9.662208030931652
+ },
+ {
+  "mode": "prespin2",
+  "gap_ms": 10,
+  "median_ms": 9.414375002961606,
+  "p90_ms": 10.477375006303191,
+  "pings": 0,
+  "model_call_median_ms": 9.029957989696413
+ },
+ {
+  "mode": "prespin2",
+  "gap_ms": 20,
+  "median_ms": 9.026165993418545,
+  "p90_ms": 10.965833032969385,
+  "pings": 0,
+  "model_call_median_ms": 8.601667010225356
+ },
+ {
+  "mode": "prespin2",
+  "gap_ms": 30,
+  "median_ms": 8.266583026852459,
+  "p90_ms": 9.887207997962832,
+  "pings": 0,
+  "model_call_median_ms": 7.810208015143871
+ },
+ {
+  "mode": "prespin2",
+  "gap_ms": 50,
+  "median_ms": 9.317875024862587,
+  "p90_ms": 10.997040953952819,
+  "pings": 0,
+  "model_call_median_ms": 9.02916700579226
+ },
+ {
+  "mode": "prespin5",
+  "gap_ms": 0,
+  "median_ms": 4.695332958362997,
+  "p90_ms": 5.962874973192811,
+  "pings": 0,
+  "model_call_median_ms": 4.44587500533089
+ },
+ {
+  "mode": "prespin5",
+  "gap_ms": 5,
+  "median_ms": 3.1282499548979104,
+  "p90_ms": 3.185541951097548,
+  "pings": 0,
+  "model_call_median_ms": 3.078791021835059
+ },
+ {
+  "mode": "prespin5",
+  "gap_ms": 10,
+  "median_ms": 6.2565000262111425,
+  "p90_ms": 7.314999995287508,
+  "pings": 0,
+  "model_call_median_ms": 6.163584010209888
+ },
+ {
+  "mode": "prespin5",
+  "gap_ms": 20,
+  "median_ms": 7.548749970737845,
+  "p90_ms": 9.963792050257325,
+  "pings": 0,
+  "model_call_median_ms": 7.2825829847715795
+ },
+ {
+  "mode": "prespin5",
+  "gap_ms": 30,
+  "median_ms": 10.133749980013818,
+  "p90_ms": 11.163707997184247,
+  "pings": 0,
+  "model_call_median_ms": 9.830292023252696
+ },
+ {
+  "mode": "prespin5",
+  "gap_ms": 50,
+  "median_ms": 10.14974998543039,
+  "p90_ms": 10.912541998550296,
+  "pings": 0,
+  "model_call_median_ms": 9.869291970971972
+ }
+]

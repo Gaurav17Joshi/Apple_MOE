@@ -1,0 +1,111 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 234.41 passes/s]Running MIL default pipeline:  61%|██████    | 58/95 [00:00<00:00, 230.12 passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 258.36 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 256.16 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 862.43 passes/s]
+Running compression pass linear_quantize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  12%|█▎        | 6/48 [00:00<00:00, 56.38 ops/s]Running compression pass linear_quantize_weights:  25%|██▌       | 12/48 [00:00<00:00, 56.67 ops/s]Running compression pass linear_quantize_weights:  38%|███▊      | 18/48 [00:00<00:00, 56.68 ops/s]Running compression pass linear_quantize_weights:  50%|█████     | 24/48 [00:00<00:00, 56.09 ops/s]Running compression pass linear_quantize_weights:  62%|██████▎   | 30/48 [00:00<00:00, 54.29 ops/s]Running compression pass linear_quantize_weights:  75%|███████▌  | 36/48 [00:00<00:00, 54.66 ops/s]Running compression pass linear_quantize_weights:  88%|████████▊ | 42/48 [00:00<00:00, 55.05 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 54.98 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 55.27 ops/s]
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/92 [00:00<?, ? passes/s]Running MIL default pipeline:  61%|██████    | 56/92 [00:00<00:00, 529.82 passes/s]Running MIL default pipeline: 100%|██████████| 92/92 [00:00<00:00, 545.03 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 677.69 passes/s]
+rows_slice 64 int8_channel ok 2.144 0.01464 95.4 True 
+Running compression pass linear_quantize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  10%|█         | 5/48 [00:00<00:00, 47.83 ops/s]Running compression pass linear_quantize_weights:  21%|██        | 10/48 [00:00<00:00, 47.99 ops/s]Running compression pass linear_quantize_weights:  31%|███▏      | 15/48 [00:00<00:00, 47.57 ops/s]Running compression pass linear_quantize_weights:  42%|████▏     | 20/48 [00:00<00:00, 47.67 ops/s]Running compression pass linear_quantize_weights:  52%|█████▏    | 25/48 [00:00<00:00, 47.78 ops/s]Running compression pass linear_quantize_weights:  62%|██████▎   | 30/48 [00:00<00:00, 47.82 ops/s]Running compression pass linear_quantize_weights:  73%|███████▎  | 35/48 [00:00<00:00, 47.77 ops/s]Running compression pass linear_quantize_weights:  83%|████████▎ | 40/48 [00:00<00:00, 47.61 ops/s]Running compression pass linear_quantize_weights:  94%|█████████▍| 45/48 [00:00<00:00, 47.44 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:01<00:00, 47.56 ops/s]
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/92 [00:00<?, ? passes/s]Running MIL default pipeline:  52%|█████▏    | 48/92 [00:00<00:00, 478.86 passes/s]Running MIL default pipeline: 100%|██████████| 92/92 [00:00<00:00, 477.62 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 616.11 passes/s]
+rows_slice 64 int8_channel_asym ok 2.06 0.01367 95.4 True 
+Running compression pass linear_quantize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  10%|█         | 5/48 [00:00<00:00, 49.51 ops/s]Running compression pass linear_quantize_weights:  21%|██        | 10/48 [00:00<00:00, 49.75 ops/s]Running compression pass linear_quantize_weights:  31%|███▏      | 15/48 [00:00<00:00, 49.82 ops/s]Running compression pass linear_quantize_weights:  42%|████▏     | 20/48 [00:00<00:00, 49.85 ops/s]Running compression pass linear_quantize_weights:  54%|█████▍    | 26/48 [00:00<00:00, 49.93 ops/s]Running compression pass linear_quantize_weights:  65%|██████▍   | 31/48 [00:00<00:00, 49.92 ops/s]Running compression pass linear_quantize_weights:  75%|███████▌  | 36/48 [00:00<00:00, 49.94 ops/s]Running compression pass linear_quantize_weights:  88%|████████▊ | 42/48 [00:00<00:00, 50.03 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 50.02 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 49.93 ops/s]
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/92 [00:00<?, ? passes/s]Running MIL default pipeline:  61%|██████    | 56/92 [00:00<00:00, 514.70 passes/s]Running MIL default pipeline: 100%|██████████| 92/92 [00:00<00:00, 530.38 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 669.46 passes/s]
+rows_slice 64 int8_block64 ok 5.908 0.01521 98.2 False 
+Running compression pass linear_quantize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  12%|█▎        | 6/48 [00:00<00:00, 52.79 ops/s]Running compression pass linear_quantize_weights:  25%|██▌       | 12/48 [00:00<00:00, 53.34 ops/s]Running compression pass linear_quantize_weights:  38%|███▊      | 18/48 [00:00<00:00, 53.81 ops/s]Running compression pass linear_quantize_weights:  50%|█████     | 24/48 [00:00<00:00, 54.07 ops/s]Running compression pass linear_quantize_weights:  62%|██████▎   | 30/48 [00:00<00:00, 54.23 ops/s]Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_32_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_33_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_34_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_35_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_36_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_37_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_38_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_39_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_40_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_41_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_42_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_43_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_44_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_45_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_46_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_47_weight_0. Skipped this op.
+Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 78.72 ops/s]
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/92 [00:00<?, ? passes/s]Running MIL default pipeline:  45%|████▍     | 41/92 [00:00<00:00, 409.92 passes/s]Running MIL default pipeline:  97%|█████████▋| 89/92 [00:00<00:00, 385.61 passes/s]Running MIL default pipeline: 100%|██████████| 92/92 [00:00<00:00, 394.25 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 737.09 passes/s]
+rows_slice 64 int8_block256 ok 4.939 0.01438 127.4 False 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 295.75 passes/s]Running MIL default pipeline:  67%|██████▋   | 64/95 [00:00<00:00, 277.84 passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 269.33 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 279.15 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 837.24 passes/s]
+Running compression pass linear_quantize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  10%|█         | 5/48 [00:00<00:01, 37.32 ops/s]Running compression pass linear_quantize_weights:  23%|██▎       | 11/48 [00:00<00:00, 45.90 ops/s]Running compression pass linear_quantize_weights:  35%|███▌      | 17/48 [00:00<00:00, 49.24 ops/s]Running compression pass linear_quantize_weights:  46%|████▌     | 22/48 [00:00<00:00, 49.51 ops/s]Running compression pass linear_quantize_weights:  56%|█████▋    | 27/48 [00:00<00:00, 49.30 ops/s]Running compression pass linear_quantize_weights:  69%|██████▉   | 33/48 [00:00<00:00, 50.34 ops/s]Running compression pass linear_quantize_weights:  81%|████████▏ | 39/48 [00:00<00:00, 50.83 ops/s]Running compression pass linear_quantize_weights:  94%|█████████▍| 45/48 [00:00<00:00, 52.15 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 50.24 ops/s]
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/92 [00:00<?, ? passes/s]Running MIL default pipeline:  61%|██████    | 56/92 [00:00<00:00, 526.89 passes/s]Running MIL default pipeline: 100%|██████████| 92/92 [00:00<00:00, 540.99 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 670.85 passes/s]
+rows_slice 256 int8_channel ok 5.468 0.01467 95.4 True 
+Running compression pass linear_quantize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  10%|█         | 5/48 [00:00<00:00, 45.41 ops/s]Running compression pass linear_quantize_weights:  21%|██        | 10/48 [00:00<00:00, 46.18 ops/s]Running compression pass linear_quantize_weights:  31%|███▏      | 15/48 [00:00<00:00, 46.48 ops/s]Running compression pass linear_quantize_weights:  42%|████▏     | 20/48 [00:00<00:00, 46.80 ops/s]Running compression pass linear_quantize_weights:  52%|█████▏    | 25/48 [00:00<00:00, 47.11 ops/s]Running compression pass linear_quantize_weights:  62%|██████▎   | 30/48 [00:00<00:00, 47.33 ops/s]Running compression pass linear_quantize_weights:  73%|███████▎  | 35/48 [00:00<00:00, 46.85 ops/s]Running compression pass linear_quantize_weights:  83%|████████▎ | 40/48 [00:00<00:00, 46.10 ops/s]Running compression pass linear_quantize_weights:  94%|█████████▍| 45/48 [00:00<00:00, 45.20 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:01<00:00, 46.03 ops/s]
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/92 [00:00<?, ? passes/s]Running MIL default pipeline:  57%|█████▋    | 52/92 [00:00<00:00, 518.44 passes/s]Running MIL default pipeline: 100%|██████████| 92/92 [00:00<00:00, 481.03 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 609.42 passes/s]
+rows_slice 256 int8_channel_asym ok 5.226 0.01369 95.4 True 
+Running compression pass linear_quantize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  10%|█         | 5/48 [00:00<00:00, 49.61 ops/s]Running compression pass linear_quantize_weights:  23%|██▎       | 11/48 [00:00<00:00, 50.04 ops/s]Running compression pass linear_quantize_weights:  35%|███▌      | 17/48 [00:00<00:00, 50.18 ops/s]Running compression pass linear_quantize_weights:  48%|████▊     | 23/48 [00:00<00:00, 50.24 ops/s]Running compression pass linear_quantize_weights:  60%|██████    | 29/48 [00:00<00:00, 50.27 ops/s]Running compression pass linear_quantize_weights:  73%|███████▎  | 35/48 [00:00<00:00, 50.27 ops/s]Running compression pass linear_quantize_weights:  85%|████████▌ | 41/48 [00:00<00:00, 50.27 ops/s]Running compression pass linear_quantize_weights:  98%|█████████▊| 47/48 [00:00<00:00, 50.27 ops/s]Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 50.22 ops/s]
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/92 [00:00<?, ? passes/s]Running MIL default pipeline:  61%|██████    | 56/92 [00:00<00:00, 515.87 passes/s]Running MIL default pipeline: 100%|██████████| 92/92 [00:00<00:00, 530.29 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 662.95 passes/s]
+rows_slice 256 int8_block64 ok 20.018 0.01519 98.2 False 
+Running compression pass linear_quantize_weights:   0%|          | 0/48 [00:00<?, ? ops/s]Running compression pass linear_quantize_weights:  12%|█▎        | 6/48 [00:00<00:00, 53.92 ops/s]Running compression pass linear_quantize_weights:  25%|██▌       | 12/48 [00:00<00:00, 53.91 ops/s]Running compression pass linear_quantize_weights:  38%|███▊      | 18/48 [00:00<00:00, 54.10 ops/s]Running compression pass linear_quantize_weights:  50%|█████     | 24/48 [00:00<00:00, 53.97 ops/s]Running compression pass linear_quantize_weights:  62%|██████▎   | 30/48 [00:00<00:00, 54.09 ops/s]Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_32_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_33_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_34_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_35_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_36_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_37_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_38_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_39_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_40_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_41_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_42_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_43_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_44_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_45_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_46_weight_0. Skipped this op.
+Invalid block_sizes; On 1th axis, the dim size 704 is not divisible by block size 256. Unable to perform structured quantization.
+Cannot perform quantization on conv_47_weight_0. Skipped this op.
+Running compression pass linear_quantize_weights: 100%|██████████| 48/48 [00:00<00:00, 78.85 ops/s]
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/92 [00:00<?, ? passes/s]Running MIL default pipeline:  49%|████▉     | 45/92 [00:00<00:00, 444.62 passes/s]Running MIL default pipeline:  98%|█████████▊| 90/92 [00:00<00:00, 371.91 passes/s]Running MIL default pipeline: 100%|██████████| 92/92 [00:00<00:00, 384.47 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 719.90 passes/s]
+rows_slice 256 int8_block256 ok 14.799 0.01438 127.4 False 

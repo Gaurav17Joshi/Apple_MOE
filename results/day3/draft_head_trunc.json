@@ -1,0 +1,202 @@
+[
+ {
+  "V": 4096,
+  "form": "linear",
+  "weights": "fp16",
+  "median_ms": 0.07124949479475617,
+  "p95_ms": 0.07300003198906779,
+  "planned": [
+   "ios18.linear:MLCPUComputeDevice"
+  ]
+ },
+ {
+  "V": 4096,
+  "form": "linear",
+  "weights": "int8",
+  "median_ms": 0.06889598444104195,
+  "p95_ms": 0.07395801367238164,
+  "planned": [
+   "ios18.linear:MLCPUComputeDevice"
+  ]
+ },
+ {
+  "V": 4096,
+  "form": "conv",
+  "weights": "fp16",
+  "median_ms": 0.21129200467839837,
+  "p95_ms": 0.23424997925758362,
+  "planned": [
+   "ios18.conv:MLNeuralEngineComputeDevice"
+  ]
+ },
+ {
+  "V": 4096,
+  "form": "conv",
+  "weights": "int8",
+  "median_ms": 0.17608297639526427,
+  "p95_ms": 0.1872080028988421,
+  "planned": [
+   "ios18.conv:MLNeuralEngineComputeDevice"
+  ]
+ },
+ {
+  "V": 8192,
+  "form": "linear",
+  "weights": "fp16",
+  "median_ms": 0.10968753485940397,
+  "p95_ms": 0.11995900422334671,
+  "planned": [
+   "ios18.linear:MLCPUComputeDevice"
+  ]
+ },
+ {
+  "V": 8192,
+  "form": "linear",
+  "weights": "int8",
+  "median_ms": 0.10714546078816056,
+  "p95_ms": 0.11562497820705175,
+  "planned": [
+   "ios18.linear:MLCPUComputeDevice"
+  ]
+ },
+ {
+  "V": 8192,
+  "form": "conv",
+  "weights": "fp16",
+  "median_ms": 0.31337549444288015,
+  "p95_ms": 0.3350000479258597,
+  "planned": [
+   "ios18.conv:MLNeuralEngineComputeDevice"
+  ]
+ },
+ {
+  "V": 8192,
+  "form": "conv",
+  "weights": "int8",
+  "median_ms": 0.21706250845454633,
+  "p95_ms": 0.22970797726884484,
+  "planned": [
+   "ios18.conv:MLNeuralEngineComputeDevice"
+  ]
+ },
+ {
+  "V": 16384,
+  "form": "linear",
+  "weights": "fp16",
+  "median_ms": 0.27747952844947577,
+  "p95_ms": 0.3321669646538794,
+  "planned": [
+   "ios18.linear:MLCPUComputeDevice"
+  ]
+ },
+ {
+  "V": 16384,
+  "form": "linear",
+  "weights": "int8",
+  "median_ms": 0.26422951486893,
+  "p95_ms": 0.31095900340005755,
+  "planned": [
+   "ios18.linear:MLCPUComputeDevice"
+  ]
+ },
+ {
+  "V": 16384,
+  "form": "conv",
+  "weights": "fp16",
+  "median_ms": 0.4990415181964636,
+  "p95_ms": 0.5080840201117098,
+  "planned": [
+   "ios18.conv:MLNeuralEngineComputeDevice"
+  ]
+ },
+ {
+  "V": 16384,
+  "form": "conv",
+  "weights": "int8",
+  "median_ms": 0.34081251942552626,
+  "p95_ms": 0.35749998642131686,
+  "planned": [
+   "ios18.conv:MLNeuralEngineComputeDevice"
+  ]
+ },
+ {
+  "V": 32768,
+  "form": "linear",
+  "weights": "fp16",
+  "median_ms": 0.5599994910880923,
+  "p95_ms": 0.6210000137798488,
+  "planned": [
+   "ios18.linear:MLCPUComputeDevice"
+  ]
+ },
+ {
+  "V": 32768,
+  "form": "linear",
+  "weights": "int8",
+  "median_ms": 0.5594584799837321,
+  "p95_ms": 0.6238329806365073,
+  "planned": [
+   "ios18.linear:MLCPUComputeDevice"
+  ]
+ },
+ {
+  "V": 32768,
+  "form": "conv",
+  "weights": "fp16",
+  "median_ms": 0.827458017738536,
+  "p95_ms": 0.8385830442421138,
+  "planned": [
+   "ios18.conv:MLNeuralEngineComputeDevice"
+  ]
+ },
+ {
+  "V": 32768,
+  "form": "conv",
+  "weights": "int8",
+  "median_ms": 0.5214169796090573,
+  "p95_ms": 0.543624977581203,
+  "planned": [
+   "ios18.conv:MLNeuralEngineComputeDevice"
+  ]
+ },
+ {
+  "V": 65536,
+  "form": "linear",
+  "weights": "fp16",
+  "median_ms": 1.1026040010619909,
+  "p95_ms": 1.4469589805230498,
+  "planned": [
+   "ios18.linear:MLCPUComputeDevice"
+  ]
+ },
+ {
+  "V": 65536,
+  "form": "linear",
+  "weights": "int8",
+  "median_ms": 0.7645624864380807,
+  "p95_ms": 0.7865409716032445,
+  "planned": [
+   "ios18.linear:MLNeuralEngineComputeDevice"
+  ]
+ },
+ {
+  "V": 65536,
+  "form": "conv",
+  "weights": "fp16",
+  "median_ms": 3.9841039979364723,
+  "p95_ms": 4.048667033202946,
+  "planned": [
+   "ios18.conv:MLNeuralEngineComputeDevice"
+  ]
+ },
+ {
+  "V": 65536,
+  "form": "conv",
+  "weights": "int8",
+  "median_ms": 0.8906665025278926,
+  "p95_ms": 0.9135419968515635,
+  "planned": [
+   "ios18.conv:MLNeuralEngineComputeDevice"
+  ]
+ }
+]

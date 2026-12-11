@@ -1,0 +1,18 @@
+== n4_ftsplit_L14_6s8_zeros_c256_cool (b_ftsplit 14:6:8:aneforge:zeros resident) start 13:33:11
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": false, "chunk": "256", "swa": "3", "setup_s": 4.6035687499679625, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:aneforge:zeros", "time": "2026-12-10 13:33:23"}
+in 128 out 128: TTFT 173 -> 175 ms, decode 50.4 -> 49.6 tok/s, tokens equal False (first diff 0)
+in 128 out 256: TTFT 177 -> 175 ms, decode 47.1 -> 48.2 tok/s, tokens equal False (first diff 0)
+in 128 out 512: TTFT 175 -> 179 ms, decode 45.4 -> 44.0 tok/s, tokens equal False (first diff 0)
+in 512 out 128: TTFT 563 -> 571 ms, decode 43.1 -> 43.2 tok/s, tokens equal False (first diff 1)
+in 512 out 256: TTFT 571 -> 579 ms, decode 42.5 -> 43.4 tok/s, tokens equal False (first diff 1)
+in 512 out 512: TTFT 594 -> 586 ms, decode 41.8 -> 41.9 tok/s, tokens equal False (first diff 1)
+== n4_ftsplit_L14_6s8_zeros_c256_cool done 13:34:52
+== n4_ftsplit_L14_6s8_event_noka_c256_cool (b_ftsplit 14:6:8:event resident) start 13:39:52
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115, 119, 120], "slots": [0, 0, 1, 1, 2, 3, 4, 5], "share": 0.2949359939759036}}, "topn": 6, "slots": 8, "keepalive": false, "chunk": "256", "swa": "3", "setup_s": 4.5512787500047125, "engine": "resident", "offload": false, "opt": "b_ftsplit", "arg": "14:6:8:event", "time": "2026-12-10 13:40:01"}
+in 128 out 128: TTFT 172 -> 175 ms, decode 50.6 -> 50.0 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 177 -> 175 ms, decode 47.5 -> 48.4 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 175 -> 195 ms, decode 45.7 -> 44.4 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 566 -> 582 ms, decode 43.3 -> 43.3 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 571 -> 596 ms, decode 43.0 -> 43.6 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 596 -> 617 ms, decode 42.2 -> 42.3 tok/s, tokens equal False (first diff 160)
+== n4_ftsplit_L14_6s8_event_noka_c256_cool done 13:41:28

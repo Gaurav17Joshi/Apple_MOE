@@ -1,0 +1,41 @@
+== E ratio 0.1 start 22:57:33
+setup: {"requested_ratio": 0.1, "layers": [14], "per_layer": [{"layer": 14, "out_rows": 2816, "gpu_rows": 2560, "ane_rows": 256, "actual_ratio": 0.09090909090909091}], "compile_s": 3.6361783749889582, "setup_s": 3.636206084047444, "engine": "default", "offload": true, "opt": "e_partition", "arg": "14;0.1", "time": "2026-12-08 22:57:40"}
+in 128 out 128: TTFT 748 -> 761 ms, decode 42.5 -> 41.7 tok/s, tokens equal False (first diff 34)
+in 128 out 256: TTFT 761 -> 754 ms, decode 45.0 -> 42.9 tok/s, tokens equal False (first diff 34)
+in 128 out 512: TTFT 771 -> 795 ms, decode 44.6 -> 37.0 tok/s, tokens equal False (first diff 34)
+in 512 out 128: TTFT 1305 -> 1903 ms, decode 25.9 -> 31.5 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 1413 -> 1434 ms, decode 31.3 -> 23.7 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 1402 -> 1444 ms, decode 30.0 -> 29.9 tok/s, tokens equal False (first diff 2)
+== E ratio 0.25 start 22:59:43
+setup: {"requested_ratio": 0.25, "layers": [14], "per_layer": [{"layer": 14, "out_rows": 2816, "gpu_rows": 2112, "ane_rows": 704, "actual_ratio": 0.25}], "compile_s": 3.7865935420268215, "setup_s": 3.7866170830093324, "engine": "default", "offload": true, "opt": "e_partition", "arg": "14;0.25", "time": "2026-12-08 22:59:49"}
+in 128 out 128: TTFT 785 -> 881 ms, decode 29.8 -> 28.2 tok/s, tokens equal False (first diff 34)
+in 128 out 256: TTFT 797 -> 1051 ms, decode 33.6 -> 27.5 tok/s, tokens equal False (first diff 34)
+in 128 out 512: TTFT 826 -> 849 ms, decode 30.5 -> 26.1 tok/s, tokens equal False (first diff 34)
+in 512 out 128: TTFT 1540 -> 1665 ms, decode 28.7 -> 29.0 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 1588 -> 1526 ms, decode 27.6 -> 31.1 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 1506 -> 1497 ms, decode 27.5 -> 25.0 tok/s, tokens equal False (first diff 2)
+== E ratio 0.75 start 23:02:16
+setup: {"requested_ratio": 0.75, "layers": [14], "per_layer": [{"layer": 14, "out_rows": 2816, "gpu_rows": 704, "ane_rows": 2112, "actual_ratio": 0.75}], "compile_s": 4.893778208002914, "setup_s": 4.893802749982569, "engine": "default", "offload": true, "opt": "e_partition", "arg": "14;0.75", "time": "2026-12-08 23:02:24"}
+in 128 out 128: TTFT 775 -> 807 ms, decode 31.8 -> 31.2 tok/s, tokens equal False (first diff 34)
+in 128 out 256: TTFT 821 -> 817 ms, decode 33.6 -> 31.9 tok/s, tokens equal False (first diff 34)
+in 128 out 512: TTFT 820 -> 849 ms, decode 30.5 -> 28.7 tok/s, tokens equal False (first diff 34)
+in 512 out 128: TTFT 1578 -> 1650 ms, decode 30.8 -> 28.1 tok/s, tokens equal False (first diff 10)
+in 512 out 256: TTFT 1557 -> 1625 ms, decode 30.4 -> 23.6 tok/s, tokens equal False (first diff 10)
+in 512 out 512: TTFT 1630 -> 1656 ms, decode 27.7 -> 21.8 tok/s, tokens equal False (first diff 10)
+== E ratio 0.9 start 23:04:52
+setup: {"requested_ratio": 0.9, "layers": [14], "per_layer": [{"layer": 14, "out_rows": 2816, "gpu_rows": 256, "ane_rows": 2560, "actual_ratio": 0.9090909090909091}], "compile_s": 4.260491375054698, "setup_s": 4.260514500027057, "engine": "default", "offload": true, "opt": "e_partition", "arg": "14;0.9", "time": "2026-12-08 23:05:00"}
+in 128 out 128: TTFT 763 -> 813 ms, decode 31.4 -> 30.7 tok/s, tokens equal False (first diff 27)
+in 128 out 256: TTFT 816 -> 807 ms, decode 31.9 -> 30.5 tok/s, tokens equal False (first diff 27)
+in 128 out 512: TTFT 825 -> 840 ms, decode 31.3 -> 29.7 tok/s, tokens equal False (first diff 27)
+in 512 out 128: TTFT 1654 -> 1663 ms, decode 27.0 -> 27.3 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 1680 -> 1643 ms, decode 29.8 -> 27.9 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 1760 -> 1648 ms, decode 25.7 -> 22.5 tok/s, tokens equal False (first diff 2)
+== E ratio 1.0 start 23:07:27
+setup: {"requested_ratio": 1.0, "layers": [14], "per_layer": [{"layer": 14, "out_rows": 2816, "gpu_rows": 0, "ane_rows": 2816, "actual_ratio": 1.0}], "compile_s": 4.592590207990725, "setup_s": 4.5926142079988495, "engine": "default", "offload": true, "opt": "e_partition", "arg": "14;1.0", "time": "2026-12-08 23:07:35"}
+in 128 out 128: TTFT 782 -> 839 ms, decode 26.8 -> 28.7 tok/s, tokens equal False (first diff 34)
+in 128 out 256: TTFT 850 -> 844 ms, decode 30.2 -> 27.1 tok/s, tokens equal False (first diff 34)
+in 128 out 512: TTFT 900 -> 837 ms, decode 27.2 -> 26.1 tok/s, tokens equal False (first diff 34)
+in 512 out 128: TTFT 1720 -> 1986 ms, decode 26.8 -> 22.2 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 1650 -> 1759 ms, decode 28.3 -> 23.1 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 1810 -> 1736 ms, decode 23.6 -> 24.7 tok/s, tokens equal False (first diff 2)
+E ALL DONE 23:10:14

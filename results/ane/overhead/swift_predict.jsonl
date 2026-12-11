@@ -1,0 +1,10 @@
+{"model": "expert_n128.mlmodelc", "plain_ms": 0.345, "reuse_ms": 0.301667, "backed_ms": 0.312083}
+{"model": "expert_n2.mlmodelc", "plain_ms": 0.286584, "reuse_ms": 0.273, "backed_ms": 0.265625}
+{"model": "expert_n256.mlmodelc", "plain_ms": 0.361542, "reuse_ms": 0.330542, "backed_ms": 0.34875}
+{"model": "expert_n32.mlmodelc", "plain_ms": 0.297125, "reuse_ms": 0.280667, "backed_ms": 0.273542}
+{"model": "expert_n8.mlmodelc", "plain_ms": 0.290667, "reuse_ms": 0.274375, "backed_ms": 0.266}
+{"model": "trivial_n128.mlmodelc", "plain_ms": 0.0335, "reuse_ms": 0.025417, "backed_ms": 0.035208}
+{"model": "trivial_n2.mlmodelc", "plain_ms": 0.029875, "reuse_ms": 0.022125, "backed_ms": 0.017917}
+{"model": "trivial_n256.mlmodelc", "plain_ms": 0.037291, "reuse_ms": 0.032792, "backed_ms": 0.048}
+{"model": "trivial_n32.mlmodelc", "plain_ms": 0.030708, "reuse_ms": 0.023209, "backed_ms": 0.02075}
+{"model": "trivial_n8.mlmodelc", "plain_ms": 0.029375, "reuse_ms": 0.022, "backed_ms": 0.018458}

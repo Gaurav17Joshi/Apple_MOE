@@ -1,0 +1,7 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 224.45 passes/s]Running MIL default pipeline:  86%|████████▋ | 82/95 [00:00<00:00, 295.94 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 228.05 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 211.08 passes/s]
+gpu_only 176.0 s 50000 0 284.1 units/s
+split 115.8 s 29191 20809 431.8 units/s
+gpu_only 179.1 s 50000 0 279.1 units/s

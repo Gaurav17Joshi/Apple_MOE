@@ -1,0 +1,172 @@
+[
+ {
+  "kind": "trivial",
+  "rows": 2,
+  "planned": [
+   "ios18.mul:MLCPUComputeDevice"
+  ],
+  "py_predict": {
+   "median_ms": 0.031083007343113422,
+   "mean_ms": 0.03104092611465603,
+   "min_ms": 0.025334011297672987,
+   "max_ms": 0.056333024986088276,
+   "p95_ms": 0.03854196984320879,
+   "std_ms": 0.004508363517441382,
+   "n": 300
+  }
+ },
+ {
+  "kind": "trivial",
+  "rows": 8,
+  "planned": [
+   "ios18.mul:MLCPUComputeDevice"
+  ],
+  "py_predict": {
+   "median_ms": 0.04299997817724943,
+   "mean_ms": 0.04300121314978848,
+   "min_ms": 0.036958022974431515,
+   "max_ms": 0.06854196544736624,
+   "p95_ms": 0.04470802377909422,
+   "std_ms": 0.0019367686171629795,
+   "n": 300
+  }
+ },
+ {
+  "kind": "trivial",
+  "rows": 32,
+  "planned": [
+   "ios18.mul:MLCPUComputeDevice"
+  ],
+  "py_predict": {
+   "median_ms": 0.08062500273808837,
+   "mean_ms": 0.08113900820414226,
+   "min_ms": 0.07399998139590025,
+   "max_ms": 0.12808298924937844,
+   "p95_ms": 0.08545804303139448,
+   "std_ms": 0.0045543451818040905,
+   "n": 300
+  }
+ },
+ {
+  "kind": "trivial",
+  "rows": 128,
+  "planned": [
+   "ios18.mul:MLCPUComputeDevice"
+  ],
+  "py_predict": {
+   "median_ms": 0.22287500905804336,
+   "mean_ms": 0.2236127965928366,
+   "min_ms": 0.21358300000429153,
+   "max_ms": 0.25641598040238023,
+   "p95_ms": 0.2329999697394669,
+   "std_ms": 0.006056627575105217,
+   "n": 300
+  }
+ },
+ {
+  "kind": "trivial",
+  "rows": 256,
+  "planned": [
+   "ios18.mul:MLCPUComputeDevice"
+  ],
+  "py_predict": {
+   "median_ms": 0.41524949483573437,
+   "mean_ms": 0.41725125183196116,
+   "min_ms": 0.40137500036507845,
+   "max_ms": 0.5091659841127694,
+   "p95_ms": 0.43995800660923123,
+   "std_ms": 0.011617845987333772,
+   "n": 300
+  }
+ },
+ {
+  "kind": "expert",
+  "rows": 2,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "py_predict": {
+   "median_ms": 0.2968540065921843,
+   "mean_ms": 0.2991814917186275,
+   "min_ms": 0.2586249611340463,
+   "max_ms": 0.36566704511642456,
+   "p95_ms": 0.3367920289747417,
+   "std_ms": 0.019562710464307572,
+   "n": 300
+  }
+ },
+ {
+  "kind": "expert",
+  "rows": 8,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "py_predict": {
+   "median_ms": 0.3278960066381842,
+   "mean_ms": 0.32442858539676916,
+   "min_ms": 0.280542008113116,
+   "max_ms": 0.42812502942979336,
+   "p95_ms": 0.34900003811344504,
+   "std_ms": 0.019014115937346168,
+   "n": 300
+  }
+ },
+ {
+  "kind": "expert",
+  "rows": 32,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "py_predict": {
+   "median_ms": 0.36964548053219914,
+   "mean_ms": 0.3645903811169167,
+   "min_ms": 0.3136669984087348,
+   "max_ms": 0.43516699224710464,
+   "p95_ms": 0.3920000162906945,
+   "std_ms": 0.02082449516610366,
+   "n": 300
+  }
+ },
+ {
+  "kind": "expert",
+  "rows": 128,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "py_predict": {
+   "median_ms": 0.5451040051411837,
+   "mean_ms": 0.5388839055861657,
+   "min_ms": 0.4931670264340937,
+   "max_ms": 0.587790971621871,
+   "p95_ms": 0.5608329665847123,
+   "std_ms": 0.017840171432288943,
+   "n": 300
+  }
+ },
+ {
+  "kind": "expert",
+  "rows": 256,
+  "planned": [
+   "ios18.gelu:MLNeuralEngineComputeDevice",
+   "ios18.linear:MLNeuralEngineComputeDevice",
+   "ios18.mul:MLNeuralEngineComputeDevice"
+  ],
+  "py_predict": {
+   "median_ms": 0.7627085142303258,
+   "mean_ms": 0.7591572151674578,
+   "min_ms": 0.7052920409478247,
+   "max_ms": 0.8440830279141665,
+   "p95_ms": 0.7846250082366168,
+   "std_ms": 0.02044810827221229,
+   "n": 300
+  }
+ }
+]

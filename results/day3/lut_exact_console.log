@@ -1,0 +1,98 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+lut vs fp16 dense mismatching elements: {'gate_proj': 0, 'up_proj': 0, 'down_proj': 0}
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 221.15 passes/s]Running MIL default pipeline:  86%|████████▋ | 82/95 [00:00<00:00, 281.67 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 213.10 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 205.99 passes/s]
+16 32 matmul_fp16 ok 3.052 0.00107 190.3 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 248.15 passes/s]Running MIL default pipeline:  62%|██████▏   | 59/95 [00:00<00:00, 218.37 passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 231.28 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 236.09 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 853.90 passes/s]
+16 32 conv_fp16 ok 3.083 0.00107 190.4 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  46%|████▋     | 44/95 [00:00<00:00, 434.31 passes/s]Running MIL default pipeline:  93%|█████████▎| 88/95 [00:00<00:00, 432.95 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 384.68 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 671.36 passes/s]
+16 32 conv_lut4 ok 3.656 0.01105 95.2 False 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 223.10 passes/s]Running MIL default pipeline:  86%|████████▋ | 82/95 [00:00<00:00, 300.31 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 225.91 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 210.58 passes/s]
+16 64 matmul_fp16 ok 3.359 0.00108 190.3 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 258.55 passes/s]Running MIL default pipeline:  63%|██████▎   | 60/95 [00:00<00:00, 234.14 passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 243.45 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 248.81 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 858.87 passes/s]
+16 64 conv_fp16 ok 3.355 0.00108 190.4 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  48%|████▊     | 46/95 [00:00<00:00, 453.39 passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 385.83 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 398.99 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 657.67 passes/s]
+16 64 conv_lut4 ok 5.379 0.01108 95.2 False 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 225.17 passes/s]Running MIL default pipeline:  86%|████████▋ | 82/95 [00:00<00:00, 281.72 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 212.49 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 208.34 passes/s]
+16 128 matmul_fp16 ok 3.86 0.00108 190.3 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 247.47 passes/s]Running MIL default pipeline:  62%|██████▏   | 59/95 [00:00<00:00, 217.04 passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 229.91 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 234.77 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 859.59 passes/s]
+16 128 conv_fp16 ok 3.993 0.00108 190.4 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  46%|████▋     | 44/95 [00:00<00:00, 435.33 passes/s]Running MIL default pipeline:  93%|█████████▎| 88/95 [00:00<00:00, 432.48 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 384.01 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 659.81 passes/s]
+16 128 conv_lut4 ok 9.274 0.01104 95.2 False 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 233.04 passes/s]Running MIL default pipeline:  86%|████████▋ | 82/95 [00:00<00:00, 294.76 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 223.43 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 208.49 passes/s]
+16 256 matmul_fp16 ok 7.443 0.00108 190.3 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  36%|███▌      | 34/95 [00:00<00:00, 249.02 passes/s]Running MIL default pipeline:  62%|██████▏   | 59/95 [00:00<00:00, 217.33 passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 229.82 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 234.87 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 855.72 passes/s]
+16 256 conv_fp16 ok 6.388 0.00108 190.4 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  46%|████▋     | 44/95 [00:00<00:00, 433.59 passes/s]Running MIL default pipeline:  93%|█████████▎| 88/95 [00:00<00:00, 431.95 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 383.56 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 657.00 passes/s]
+16 256 conv_lut4 ok 17.115 0.01105 95.2 False 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 860.38 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 885.98 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 819.68 passes/s]
+4 32 matmul_fp16 ok 0.941 0.00119 47.6 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 909.84 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 926.97 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 2764.41 passes/s]
+4 32 conv_fp16 ok 0.874 0.00119 47.6 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 1453.77 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 2363.54 passes/s]
+4 32 conv_lut4 ok 1.015 0.0112 23.8 False 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 817.83 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 842.16 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 816.05 passes/s]
+4 64 matmul_fp16 ok 0.958 0.00123 47.6 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 971.42 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 2737.35 passes/s]
+4 64 conv_fp16 ok 0.92 0.00123 47.6 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 1409.18 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 2397.09 passes/s]
+4 64 conv_lut4 ok 1.495 0.01098 23.8 False 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 836.16 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 861.01 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 817.99 passes/s]
+4 128 matmul_fp16 ok 1.086 0.00117 47.6 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 842.43 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 858.79 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 2742.87 passes/s]
+4 128 conv_fp16 ok 1.097 0.00117 47.6 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 1397.73 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 2403.04 passes/s]
+4 128 conv_lut4 ok 2.448 0.01106 23.8 False 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 785.87 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 809.43 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 819.05 passes/s]
+4 256 matmul_fp16 ok 1.937 0.00118 47.6 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline:  97%|█████████▋| 92/95 [00:00<00:00, 842.74 passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 859.36 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 2757.90 passes/s]
+4 256 conv_fp16 ok 1.72 0.00118 47.6 True 
+Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]Running MIL frontend_milinternal pipeline: 0 passes [00:00, ? passes/s]
+Running MIL default pipeline:   0%|          | 0/95 [00:00<?, ? passes/s]Running MIL default pipeline: 100%|██████████| 95/95 [00:00<00:00, 1391.68 passes/s]
+Running MIL backend_mlprogram pipeline:   0%|          | 0/12 [00:00<?, ? passes/s]Running MIL backend_mlprogram pipeline: 100%|██████████| 12/12 [00:00<00:00, 2387.99 passes/s]
+4 256 conv_lut4 ok 4.435 0.01106 23.8 False 

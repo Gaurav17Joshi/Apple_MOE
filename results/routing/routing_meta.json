@@ -1,0 +1,45 @@
+{
+ "offload": true,
+ "prompts": {
+  "code": {
+   "prompt_tokens": 2013,
+   "generated": 128,
+   "prefill_chunks": 1,
+   "decode_steps": 127,
+   "seconds": 9.342329263687134,
+   "generated_text": "This code is a high-performance **KV Cache Management System** designed for Large Language Model (LLM) inference engines. It is a specialized implementation of a \"Radix Cache\" (similar to SGLang) optimized for specific model architectures like **Mamba (Linear Attention)** and **Sliding Window Attent"
+  },
+  "english_docs": {
+   "prompt_tokens": 2013,
+   "generated": 128,
+   "prefill_chunks": 1,
+   "decode_steps": 127,
+   "seconds": 8.766986846923828,
+   "generated_text": "The provided text is a technical reference and performance analysis for a tool called `ftm` (likely \"FreeToken Metal\") and its core optimization engine, `CommandGraph`.\n\nBelow is a structured summary of the key information.\n\n---\n\n### 1. CLI Reference Summary\nThe `ftm` tool is designed to serve, inte"
+  },
+  "math": {
+   "prompt_tokens": 239,
+   "generated": 128,
+   "prefill_chunks": 1,
+   "decode_steps": 127,
+   "seconds": 5.561146020889282,
+   "generated_text": "### 1. Average Speed\n**Step 1: Calculate the time taken for each leg of the trip.**\n*   Time 1 ($t_1$) = $\\frac{\\text{Distance}_1}{\\text{Speed}_1} = \\frac{240 \\text{ km}}{80 \\text{ km/h}} = 3 \\text{ hours}$.\n*   Time 2 ($t_2$) = $\\frac{\\text{Distance}_2}{\\text{Speed}_2} = \\frac{150 \\text{ km}}{50 \\t"
+  },
+  "summarize": {
+   "prompt_tokens": 1189,
+   "generated": 128,
+   "prefill_chunks": 1,
+   "decode_steps": 127,
+   "seconds": 7.2858970165252686,
+   "generated_text": "Here is a five-point summary of the document:\n\n* **Purpose:** FreeToken-metal is an edge-native serving engine designed to run frontier open-weight Mixture-of-Experts (MoE) models on Apple Silicon Macs.\n* **Technical Foundation:** Built using MLX and Metal, the engine utilizes custom Metal kernels a"
+  },
+  "long_context": {
+   "prompt_tokens": 7826,
+   "generated": 128,
+   "prefill_chunks": 4,
+   "decode_steps": 127,
+   "seconds": 20.201993942260742,
+   "generated_text": "The title of the first section is **1. What it is and why**.```json\n{\n  \"answer\": \"1. What it is and why\"\n}\n```thought\nThe title of the first section is **1. What it is and why**.thought\nThe title of the first section is **1. What it is and why**.thought\nThe title of the first section is **1. What i"
+  }
+ }
+}

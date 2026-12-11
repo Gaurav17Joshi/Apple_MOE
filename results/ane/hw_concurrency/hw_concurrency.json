@@ -1,0 +1,62 @@
+[
+ {
+  "rep": 0,
+  "config": "gpu_only",
+  "start_epoch": 1796817019.328727,
+  "end_epoch": 1796817025.3289778,
+  "gpu_calls_per_s": 181.99239222222099,
+  "ane_calls_per_s": 0.0,
+  "gpu_ms_median": 5.421791487606242,
+  "ane_ms_median": null
+ },
+ {
+  "rep": 0,
+  "config": "ane_only",
+  "start_epoch": 1796817027.33969,
+  "end_epoch": 1796817033.34712,
+  "gpu_calls_per_s": 0.0,
+  "ane_calls_per_s": 295.63390290934774,
+  "gpu_ms_median": null,
+  "ane_ms_median": 3.299458505352959
+ },
+ {
+  "rep": 0,
+  "config": "both",
+  "start_epoch": 1796817035.358217,
+  "end_epoch": 1796817041.358646,
+  "gpu_calls_per_s": 142.48981399633965,
+  "ane_calls_per_s": 209.6516795408132,
+  "gpu_ms_median": 6.96145900292322,
+  "ane_ms_median": 4.7807079972699285
+ },
+ {
+  "rep": 1,
+  "config": "gpu_only",
+  "start_epoch": 1796817043.3691058,
+  "end_epoch": 1796817049.369596,
+  "gpu_calls_per_s": 180.8185608005124,
+  "ane_calls_per_s": 0.0,
+  "gpu_ms_median": 5.42924995534122,
+  "ane_ms_median": null
+ },
+ {
+  "rep": 1,
+  "config": "ane_only",
+  "start_epoch": 1796817051.380197,
+  "end_epoch": 1796817057.389282,
+  "gpu_calls_per_s": 0.0,
+  "ane_calls_per_s": 295.38607254448306,
+  "gpu_ms_median": null,
+  "ane_ms_median": 3.30775004113093
+ },
+ {
+  "rep": 1,
+  "config": "both",
+  "start_epoch": 1796817059.4021592,
+  "end_epoch": 1796817065.4058418,
+  "gpu_calls_per_s": 142.0794627117695,
+  "ane_calls_per_s": 209.53805872380542,
+  "gpu_ms_median": 6.980791979003698,
+  "ane_ms_median": 4.7921039804350585
+ }
+]

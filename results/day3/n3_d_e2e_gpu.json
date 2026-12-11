@@ -1,0 +1,165 @@
+{
+ "drafter": "gpu",
+ "target": "<repo>/models/gemma-4-26b-a4b-it-4bit",
+ "stand_in": "mlx_lm target (not FreeToken)",
+ "drafter_build_s": 0.0,
+ "new": 256,
+ "workloads": {
+  "short_explain": {
+   "prompt_len": 30,
+   "base_decode_s": 5.167197957984172,
+   "base_tok_s": 49.34976404493716,
+   "spec": {
+    "1": {
+     "decode_s": 5.707443542021792,
+     "tok_s": 44.678497145443394,
+     "speedup": 0.9053436831989677,
+     "equal_to_base": false,
+     "first_diff": 79,
+     "tokens_per_verify": 1.526946107784431,
+     "verify_steps": 167,
+     "accepted": 89,
+     "verify_s": 4.598369458050001,
+     "draft_calls": 167,
+     "draft_s": 1.1065644572372548,
+     "drafter_prefill_s": 0.07531195797491819,
+     "plain_steps": 0,
+     "tau": 0.0
+    },
+    "2": {
+     "decode_s": 6.830885124974884,
+     "tok_s": 37.330447714261275,
+     "speedup": 0.7564463262735912,
+     "equal_to_base": false,
+     "first_diff": 79,
+     "tokens_per_verify": 1.7346938775510203,
+     "verify_steps": 147,
+     "accepted": 110,
+     "verify_s": 5.1730612987303175,
+     "draft_calls": 294,
+     "draft_s": 1.6542924515088089,
+     "drafter_prefill_s": 0.008046375005505979,
+     "plain_steps": 0,
+     "tau": 0.0
+    }
+   }
+  },
+  "short_code": {
+   "prompt_len": 30,
+   "base_decode_s": 5.236971458012704,
+   "base_tok_s": 48.692264612182164,
+   "spec": {
+    "1": {
+     "decode_s": 4.923397000005934,
+     "tok_s": 51.79350761266919,
+     "speedup": 1.0636906708937734,
+     "equal_to_base": false,
+     "first_diff": 113,
+     "tokens_per_verify": 1.722972972972973,
+     "verify_steps": 148,
+     "accepted": 108,
+     "verify_s": 4.0749389217817225,
+     "draft_calls": 148,
+     "draft_s": 0.8463858259492554,
+     "drafter_prefill_s": 0.013704708020668477,
+     "plain_steps": 0,
+     "tau": 0.0
+    },
+    "2": {
+     "decode_s": 5.584546708036214,
+     "tok_s": 45.66171854790876,
+     "speedup": 0.9377612421929704,
+     "equal_to_base": false,
+     "first_diff": 113,
+     "tokens_per_verify": 2.1982758620689653,
+     "verify_steps": 116,
+     "accepted": 140,
+     "verify_s": 4.206499829015229,
+     "draft_calls": 232,
+     "draft_s": 1.3749072868959047,
+     "drafter_prefill_s": 0.008160249970387667,
+     "plain_steps": 0,
+     "tau": 0.0
+    }
+   }
+  },
+  "doc_summarize": {
+   "prompt_len": 599,
+   "base_decode_s": 5.518720249994658,
+   "base_tok_s": 46.20636460060588,
+   "spec": {
+    "1": {
+     "decode_s": 6.338900959002785,
+     "tok_s": 40.22779368998309,
+     "speedup": 0.8706115280373216,
+     "equal_to_base": false,
+     "first_diff": 22,
+     "tokens_per_verify": 1.536144578313253,
+     "verify_steps": 166,
+     "accepted": 89,
+     "verify_s": 5.312128911318723,
+     "draft_calls": 166,
+     "draft_s": 1.0235524944146164,
+     "drafter_prefill_s": 0.0457881250185892,
+     "plain_steps": 0,
+     "tau": 0.0
+    },
+    "2": {
+     "decode_s": 9.457839667040389,
+     "tok_s": 26.961759659412404,
+     "speedup": 0.5835074863054444,
+     "equal_to_base": false,
+     "first_diff": 22,
+     "tokens_per_verify": 1.3934426229508197,
+     "verify_steps": 183,
+     "accepted": 72,
+     "verify_s": 7.299816505808849,
+     "draft_calls": 366,
+     "draft_s": 2.153222710941918,
+     "drafter_prefill_s": 0.04449850000673905,
+     "plain_steps": 0,
+     "tau": 0.0
+    }
+   }
+  },
+  "doc_questions": {
+   "prompt_len": 634,
+   "base_decode_s": 5.615547958004754,
+   "base_tok_s": 45.40963800985922,
+   "spec": {
+    "1": {
+     "decode_s": 6.260924166999757,
+     "tok_s": 40.72881146589519,
+     "speedup": 0.8969199767030132,
+     "equal_to_base": false,
+     "first_diff": 77,
+     "tokens_per_verify": 1.5548780487804879,
+     "verify_steps": 164,
+     "accepted": 92,
+     "verify_s": 5.270124034374021,
+     "draft_calls": 164,
+     "draft_s": 0.9880102969473228,
+     "drafter_prefill_s": 0.049792250036261976,
+     "plain_steps": 0,
+     "tau": 0.0
+    },
+    "2": {
+     "decode_s": 9.201981916965451,
+     "tok_s": 27.711421550379622,
+     "speedup": 0.6102541831397774,
+     "equal_to_base": false,
+     "first_diff": 77,
+     "tokens_per_verify": 1.4912280701754386,
+     "verify_steps": 171,
+     "accepted": 86,
+     "verify_s": 7.165595299913548,
+     "draft_calls": 342,
+     "draft_s": 2.0318583837361075,
+     "drafter_prefill_s": 0.044582041969988495,
+     "plain_steps": 0,
+     "tau": 0.0
+    }
+   }
+  }
+ }
+}

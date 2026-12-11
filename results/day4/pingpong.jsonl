@@ -1,0 +1,24 @@
+{"rep": 1, "R": 1, "mode": "cpu", "round_ms": 3.8882, "gpu_produce_ms": 0.3002, "ane_ms": 3.1774, "gpu_consume_ms": 0.3862, "ref_mean_abs": 0.43308}
+{"rep": 1, "R": 1, "mode": "event", "round_ms": 3.3881, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 1, "R": 8, "mode": "cpu", "round_ms": 3.7987, "gpu_produce_ms": 0.3187, "ane_ms": 3.0708, "gpu_consume_ms": 0.3906, "ref_mean_abs": 0.42388}
+{"rep": 1, "R": 8, "mode": "event", "round_ms": 3.4105, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 1, "R": 32, "mode": "cpu", "round_ms": 4.4716, "gpu_produce_ms": 0.4340, "ane_ms": 3.5081, "gpu_consume_ms": 0.4892, "ref_mean_abs": 0.42465}
+{"rep": 1, "R": 32, "mode": "event", "round_ms": 3.6524, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 1, "R": 128, "mode": "cpu", "round_ms": 6.6012, "gpu_produce_ms": 1.1572, "ane_ms": 4.5862, "gpu_consume_ms": 0.7895, "ref_mean_abs": 0.42510}
+{"rep": 1, "R": 128, "mode": "event", "round_ms": 4.9503, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 2, "R": 1, "mode": "cpu", "round_ms": 3.7643, "gpu_produce_ms": 0.3015, "ane_ms": 3.0789, "gpu_consume_ms": 0.3907, "ref_mean_abs": 0.43308}
+{"rep": 2, "R": 1, "mode": "event", "round_ms": 3.3309, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 2, "R": 8, "mode": "cpu", "round_ms": 3.7242, "gpu_produce_ms": 0.3253, "ane_ms": 3.0048, "gpu_consume_ms": 0.3848, "ref_mean_abs": 0.42388}
+{"rep": 2, "R": 8, "mode": "event", "round_ms": 3.3994, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 2, "R": 32, "mode": "cpu", "round_ms": 4.3295, "gpu_produce_ms": 0.3797, "ane_ms": 3.4569, "gpu_consume_ms": 0.4788, "ref_mean_abs": 0.42465}
+{"rep": 2, "R": 32, "mode": "event", "round_ms": 3.6491, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 2, "R": 128, "mode": "cpu", "round_ms": 6.4384, "gpu_produce_ms": 0.9659, "ane_ms": 4.5658, "gpu_consume_ms": 0.7980, "ref_mean_abs": 0.42510}
+{"rep": 2, "R": 128, "mode": "event", "round_ms": 4.9450, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 3, "R": 1, "mode": "cpu", "round_ms": 3.7005, "gpu_produce_ms": 0.3020, "ane_ms": 3.0327, "gpu_consume_ms": 0.3791, "ref_mean_abs": 0.43308}
+{"rep": 3, "R": 1, "mode": "event", "round_ms": 3.3595, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 3, "R": 8, "mode": "cpu", "round_ms": 3.8185, "gpu_produce_ms": 0.3280, "ane_ms": 3.0873, "gpu_consume_ms": 0.4064, "ref_mean_abs": 0.42388}
+{"rep": 3, "R": 8, "mode": "event", "round_ms": 3.4145, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 3, "R": 32, "mode": "cpu", "round_ms": 4.3375, "gpu_produce_ms": 0.3883, "ane_ms": 3.4637, "gpu_consume_ms": 0.4765, "ref_mean_abs": 0.42465}
+{"rep": 3, "R": 32, "mode": "event", "round_ms": 3.6490, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}
+{"rep": 3, "R": 128, "mode": "cpu", "round_ms": 6.4703, "gpu_produce_ms": 1.0559, "ane_ms": 4.5706, "gpu_consume_ms": 0.8102, "ref_mean_abs": 0.42510}
+{"rep": 3, "R": 128, "mode": "event", "round_ms": 4.9371, "rounds_wrong": 0, "max_abs_diff": 0.00000, "g2a": 210, "a2g": 210, "rounds": 210}

@@ -1,0 +1,25 @@
+== E ratio 0.5 start 00:19:51
+setup: {"requested_ratio": 0.5, "layers": [14], "per_layer": [{"layer": 14, "out_rows": 2816, "gpu_rows": 1408, "ane_rows": 1408, "actual_ratio": 0.5, "ane_buckets": [2, 4, 8, 16, 32, 64, 128, 256, 512], "planned": {"1": ["ios18.linear:MLCPUComputeDevice"], "2": ["ios18.linear:MLNeuralEngineComputeDevice"], "4": ["ios18.linear:MLNeuralEngineComputeDevice"], "8": ["ios18.linear:MLNeuralEngineComputeDevice"], "16": ["ios18.linear:MLNeuralEngineComputeDevice"], "32": ["ios18.linear:MLNeuralEngineComputeDevice"], "64": ["ios18.linear:MLNeuralEngineComputeDevice"], "128": ["ios18.linear:MLNeuralEngineComp
+in 128 out 128: TTFT 761 -> 768 ms, decode 39.0 -> 37.3 tok/s, tokens equal False (first diff 34)
+in 128 out 256: TTFT 777 -> 772 ms, decode 39.0 -> 37.2 tok/s, tokens equal False (first diff 34)
+in 128 out 512: TTFT 784 -> 832 ms, decode 36.2 -> 32.0 tok/s, tokens equal False (first diff 34)
+in 512 out 128: TTFT 1529 -> 1575 ms, decode 29.7 -> 28.4 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 1586 -> 1658 ms, decode 28.8 -> 25.5 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 1666 -> 1632 ms, decode 28.0 -> 26.2 tok/s, tokens equal False (first diff 2)
+== E ratio 1.0 start 00:22:13
+setup: {"requested_ratio": 1.0, "layers": [14], "per_layer": [{"layer": 14, "out_rows": 2816, "gpu_rows": 0, "ane_rows": 2816, "actual_ratio": 1.0, "ane_buckets": [2, 4, 8, 16, 32, 64, 128, 256, 512], "planned": {"1": ["ios18.linear:MLCPUComputeDevice"], "2": ["ios18.linear:MLNeuralEngineComputeDevice"], "4": ["ios18.linear:MLNeuralEngineComputeDevice"], "8": ["ios18.linear:MLNeuralEngineComputeDevice"], "16": ["ios18.linear:MLNeuralEngineComputeDevice"], "32": ["ios18.linear:MLNeuralEngineComputeDevice"], "64": ["ios18.linear:MLNeuralEngineComputeDevice"], "128": ["ios18.linear:MLNeuralEngineCompute
+in 128 out 128: TTFT 784 -> 821 ms, decode 30.8 -> 29.3 tok/s, tokens equal False (first diff 34)
+in 128 out 256: TTFT 839 -> 825 ms, decode 30.6 -> 29.8 tok/s, tokens equal False (first diff 34)
+in 128 out 512: TTFT 818 -> 835 ms, decode 29.5 -> 26.9 tok/s, tokens equal False (first diff 34)
+in 512 out 128: TTFT 1525 -> 1757 ms, decode 30.2 -> 21.8 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 1529 -> 1529 ms, decode 30.8 -> 29.2 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 1486 -> 1503 ms, decode 31.4 -> 29.1 tok/s, tokens equal False (first diff 2)
+== E ratio 0.25 start 00:24:44
+setup: {"requested_ratio": 0.25, "layers": [14], "per_layer": [{"layer": 14, "out_rows": 2816, "gpu_rows": 2112, "ane_rows": 704, "actual_ratio": 0.25, "ane_buckets": [2, 4, 8, 16, 32, 64, 128, 256, 512], "planned": {"1": ["ios18.linear:MLCPUComputeDevice"], "2": ["ios18.linear:MLNeuralEngineComputeDevice"], "4": ["ios18.linear:MLNeuralEngineComputeDevice"], "8": ["ios18.linear:MLNeuralEngineComputeDevice"], "16": ["ios18.linear:MLNeuralEngineComputeDevice"], "32": ["ios18.linear:MLNeuralEngineComputeDevice"], "64": ["ios18.linear:MLNeuralEngineComputeDevice"], "128": ["ios18.linear:MLNeuralEngineCom
+in 128 out 128: TTFT 779 -> 801 ms, decode 34.9 -> 32.5 tok/s, tokens equal False (first diff 34)
+in 128 out 256: TTFT 820 -> 810 ms, decode 34.2 -> 32.8 tok/s, tokens equal False (first diff 34)
+in 128 out 512: TTFT 815 -> 833 ms, decode 32.8 -> 29.2 tok/s, tokens equal False (first diff 34)
+in 512 out 128: TTFT 1456 -> 1511 ms, decode 32.1 -> 29.2 tok/s, tokens equal False (first diff 2)
+in 512 out 256: TTFT 1455 -> 1482 ms, decode 31.7 -> 30.4 tok/s, tokens equal False (first diff 2)
+in 512 out 512: TTFT 1477 -> 1484 ms, decode 31.9 -> 29.7 tok/s, tokens equal False (first diff 2)
+E ALL DONE 00:27:02

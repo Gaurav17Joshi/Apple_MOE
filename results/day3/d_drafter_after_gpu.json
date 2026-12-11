@@ -1,0 +1,47 @@
+{
+ "gpu_ms_per_matmul": 10.732158401515335,
+ "rows": [
+  {
+   "mode": "plain",
+   "gpu_ms_target": 0,
+   "gpu_ms_measured": 4.202593117952347e-05,
+   "draft_ms_median": 3.0608749948441982,
+   "draft_ms_p90": 3.1838329741731286
+  },
+  {
+   "mode": "plain",
+   "gpu_ms_target": 10,
+   "gpu_ms_measured": 11.313875002088025,
+   "draft_ms_median": 3.529542009346187,
+   "draft_ms_p90": 3.6997090210206807
+  },
+  {
+   "mode": "plain",
+   "gpu_ms_target": 30,
+   "gpu_ms_measured": 32.82020796905272,
+   "draft_ms_median": 3.329875005874783,
+   "draft_ms_p90": 4.126999992877245
+  },
+  {
+   "mode": "spinproc",
+   "gpu_ms_target": 0,
+   "gpu_ms_measured": 8.297502063214779e-05,
+   "draft_ms_median": 3.0125839984975755,
+   "draft_ms_p90": 3.0791250173933804
+  },
+  {
+   "mode": "spinproc",
+   "gpu_ms_target": 10,
+   "gpu_ms_measured": 16.066041484009475,
+   "draft_ms_median": 3.0990419909358025,
+   "draft_ms_p90": 3.1847499776631594
+  },
+  {
+   "mode": "spinproc",
+   "gpu_ms_target": 30,
+   "gpu_ms_measured": 32.62747949338518,
+   "draft_ms_median": 3.114833030849695,
+   "draft_ms_p90": 3.180958970915526
+  }
+ ]
+}

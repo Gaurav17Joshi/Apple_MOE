@@ -1,0 +1,105 @@
+{
+ "overhead_ms": 1.2780314864357933,
+ "points": [
+  {
+   "topn": 12,
+   "slots": 16,
+   "T": 256,
+   "ft": 6.15,
+   "gpu": 5.93,
+   "ane": 7.92,
+   "need_parity": null,
+   "need_10pct": null
+  },
+  {
+   "topn": 12,
+   "slots": 16,
+   "T": 512,
+   "ft": 9.37,
+   "gpu": 7.57,
+   "ane": 13.96,
+   "need_parity": 1.73,
+   "need_10pct": null
+  },
+  {
+   "topn": 2,
+   "slots": 4,
+   "T": 256,
+   "ft": 5.94,
+   "gpu": 5.84,
+   "ane": 1.79,
+   "need_parity": null,
+   "need_10pct": null
+  },
+  {
+   "topn": 2,
+   "slots": 4,
+   "T": 512,
+   "ft": 9.03,
+   "gpu": 8.5,
+   "ane": 3.11,
+   "need_parity": null,
+   "need_10pct": null
+  },
+  {
+   "topn": 4,
+   "slots": 8,
+   "T": 256,
+   "ft": 5.98,
+   "gpu": 5.98,
+   "ane": 3.49,
+   "need_parity": null,
+   "need_10pct": null
+  },
+  {
+   "topn": 4,
+   "slots": 8,
+   "T": 512,
+   "ft": 9.1,
+   "gpu": 8.45,
+   "ane": 6.33,
+   "need_parity": null,
+   "need_10pct": null
+  },
+  {
+   "topn": 6,
+   "slots": 8,
+   "T": 256,
+   "ft": 5.97,
+   "gpu": 5.7,
+   "ane": 3.63,
+   "need_parity": null,
+   "need_10pct": null
+  },
+  {
+   "topn": 6,
+   "slots": 8,
+   "T": 512,
+   "ft": 9.15,
+   "gpu": 8.08,
+   "ane": 6.88,
+   "need_parity": null,
+   "need_10pct": null
+  },
+  {
+   "topn": 8,
+   "slots": 12,
+   "T": 256,
+   "ft": 5.99,
+   "gpu": 5.8,
+   "ane": 5.34,
+   "need_parity": null,
+   "need_10pct": null
+  },
+  {
+   "topn": 8,
+   "slots": 12,
+   "T": 512,
+   "ft": 9.16,
+   "gpu": 8.2,
+   "ane": 10.39,
+   "need_parity": null,
+   "need_10pct": null
+  }
+ ]
+}

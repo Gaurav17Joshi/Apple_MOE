@@ -1,0 +1,256 @@
+{
+ "info": {
+  "layers": {
+   "14": {
+    "experts": [
+     40,
+     100,
+     126,
+     115
+    ],
+    "prefill_share_of_selected": 0.21707454819277108,
+    "convert_s": 3.665105084015522,
+    "planned": [
+     "ios18.gelu:MLNeuralEngineComputeDevice",
+     "ios18.matmul:MLNeuralEngineComputeDevice",
+     "ios18.mul:MLNeuralEngineComputeDevice"
+    ],
+    "shape_warmup_s": 0.011441832990385592
+   }
+  },
+  "topn": 4,
+  "overlap": true,
+  "buckets": [
+   8,
+   16,
+   32,
+   64,
+   128,
+   256
+  ],
+  "setup_s": 6.927061916969251,
+  "prewarm": true,
+  "jitwarm": true,
+  "chunk": "256",
+  "swa": "3",
+  "engine": "resident",
+  "offload": false,
+  "opt": "b_fused",
+  "arg": "14:4:overlap:prewarm:jitwarm",
+  "time": "2026-12-09 11:13:02"
+ },
+ "rows": [
+  {
+   "input": 128,
+   "output": 128,
+   "B0_ttft_ms": 178.46024996833876,
+   "opt_ttft_ms": 291.55508300755173,
+   "B0_prefill_tps": 717.2465578340774,
+   "opt_prefill_tps": 439.02510180789614,
+   "B0_decode_tps": 36.82361035504405,
+   "opt_decode_tps": 38.43161584076107,
+   "B0_e2e_ms": 3627.334457996767,
+   "opt_e2e_ms": 3596.1259999894537,
+   "tokens_equal": true,
+   "first_divergence": null
+  },
+  {
+   "input": 128,
+   "output": 256,
+   "B0_ttft_ms": 293.15191600471735,
+   "opt_ttft_ms": 290.9242910100147,
+   "B0_prefill_tps": 436.633680395049,
+   "opt_prefill_tps": 439.9770110485334,
+   "B0_decode_tps": 36.412978652580385,
+   "opt_decode_tps": 37.09718391082553,
+   "B0_e2e_ms": 7296.149457979482,
+   "opt_e2e_ms": 7164.761416031979,
+   "tokens_equal": false,
+   "first_divergence": 183
+  },
+  {
+   "input": 128,
+   "output": 512,
+   "B0_ttft_ms": 293.8491660170257,
+   "opt_ttft_ms": 300.1252499525435,
+   "B0_prefill_tps": 435.5976289978092,
+   "opt_prefill_tps": 426.48860774040054,
+   "B0_decode_tps": 35.539750219640624,
+   "opt_decode_tps": 35.62484886885488,
+   "B0_e2e_ms": 14672.11566597689,
+   "opt_e2e_ms": 14644.045749970246,
+   "tokens_equal": false,
+   "first_divergence": 183
+  },
+  {
+   "input": 512,
+   "output": 128,
+   "B0_ttft_ms": 898.0543749639764,
+   "opt_ttft_ms": 1012.0874579879455,
+   "B0_prefill_tps": 570.1213804793699,
+   "opt_prefill_tps": 505.88513468773584,
+   "B0_decode_tps": 35.42491128940935,
+   "opt_decode_tps": 35.483309505763,
+   "B0_e2e_ms": 4483.102166967001,
+   "opt_e2e_ms": 4591.23499999987,
+   "tokens_equal": true,
+   "first_divergence": null
+  },
+  {
+   "input": 512,
+   "output": 256,
+   "B0_ttft_ms": 908.7923749466427,
+   "opt_ttft_ms": 971.5719579835422,
+   "B0_prefill_tps": 563.3850086275875,
+   "opt_prefill_tps": 526.9810391220378,
+   "B0_decode_tps": 34.74899035271533,
+   "opt_decode_tps": 34.98208111481602,
+   "B0_e2e_ms": 8247.135083947796,
+   "opt_e2e_ms": 8261.018207995221,
+   "tokens_equal": false,
+   "first_divergence": 160
+  },
+  {
+   "input": 512,
+   "output": 512,
+   "B0_ttft_ms": 916.0478330450132,
+   "opt_ttft_ms": 944.5974580012262,
+   "B0_prefill_tps": 558.92277840784,
+   "opt_prefill_tps": 542.0298304458653,
+   "B0_decode_tps": 34.21242480694704,
+   "opt_decode_tps": 34.057942536139755,
+   "B0_e2e_ms": 15852.142041025218,
+   "opt_e2e_ms": 15948.439791041892,
+   "tokens_equal": false,
+   "first_divergence": 160
+  }
+ ],
+ "stats_total": {
+  "calls": 10,
+  "ane_calls": 10,
+  "rows": 4697,
+  "padded_rows": 3495,
+  "host_s": 1.9234882519231178,
+  "fp16_overflow": 0,
+  "bucket_hist": {},
+  "gpu_pairs": 11687,
+  "skipped_pairs": 4697,
+  "prefill_gpu_eval_s": 0.0836711679585278,
+  "prefill_ane_s": 0.06952141493093222,
+  "prefill_wall_s": 0.15878233296098188,
+  "per_forward": [
+   {
+    "layer": 14,
+    "tokens": 128,
+    "gpu_eval_s": 0.003673125000204891,
+    "ane_s": 0.003454374964348972,
+    "wall_s": 0.00877474999288097,
+    "overlap": true,
+    "pack_s": 0.00039612496038898826,
+    "call_s": 0.0025770420324988663
+   },
+   {
+    "layer": 14,
+    "tokens": 128,
+    "gpu_eval_s": 0.00523675000295043,
+    "ane_s": 0.004654083983041346,
+    "wall_s": 0.00806525000371039,
+    "overlap": true,
+    "pack_s": 0.0005559580167755485,
+    "call_s": 0.003291708999313414
+   },
+   {
+    "layer": 14,
+    "tokens": 128,
+    "gpu_eval_s": 0.006310374999884516,
+    "ane_s": 0.004619374987669289,
+    "wall_s": 0.009108291997108608,
+    "overlap": true,
+    "pack_s": 0.0002708340180106461,
+    "call_s": 0.0034687909646891057
+   },
+   {
+    "layer": 14,
+    "tokens": 128,
+    "gpu_eval_s": 0.006522041978314519,
+    "ane_s": 0.005405290983617306,
+    "wall_s": 0.014277915994171053,
+    "overlap": true,
+    "pack_s": 0.0002720830379985273,
+    "call_s": 0.00421333295525983
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.010571999999228865,
+    "ane_s": 0.010229166015051305,
+    "wall_s": 0.02402312500635162,
+    "overlap": true,
+    "pack_s": 0.0015608749818056822,
+    "call_s": 0.007404125004541129
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.01067349995719269,
+    "ane_s": 0.008785707992501557,
+    "wall_s": 0.018832749978173524,
+    "overlap": true,
+    "pack_s": 0.0010168339940719306,
+    "call_s": 0.006298125023022294
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.009881749982014298,
+    "ane_s": 0.007903249992523342,
+    "wall_s": 0.023478791990783066,
+    "overlap": true,
+    "pack_s": 0.0010260000126436353,
+    "call_s": 0.0057594579993747175
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.010586584045086056,
+    "ane_s": 0.008403708052355796,
+    "wall_s": 0.016936041007284075,
+    "overlap": true,
+    "pack_s": 0.0008398749632760882,
+    "call_s": 0.0063567080069333315
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.009901459037791938,
+    "ane_s": 0.006828124984167516,
+    "wall_s": 0.018592250009533018,
+    "overlap": true,
+    "pack_s": 0.0007200000109151006,
+    "call_s": 0.005255749973002821
+   },
+   {
+    "layer": 14,
+    "tokens": 256,
+    "gpu_eval_s": 0.010313582955859601,
+    "ane_s": 0.009238332975655794,
+    "wall_s": 0.016693166980985552,
+    "overlap": true,
+    "pack_s": 0.001133333018515259,
+    "call_s": 0.006575708976015449
+   }
+  ],
+  "prewarm_s": [
+   0.007836542034056038,
+   0.002311707998160273,
+   0.001793542003724724,
+   0.024552582995966077,
+   0.011934083013329655,
+   0.0028024999774061143,
+   0.0260077909915708,
+   0.003020417003426701,
+   0.017687665997073054,
+   0.0026657090056687593
+  ]
+ }
+}

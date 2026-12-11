@@ -1,0 +1,74 @@
+[
+ {
+  "config": "gpu_only",
+  "wall_s": 176.0,
+  "units_per_s": 284.1,
+  "gpu_units": 50000,
+  "ane_units": 0,
+  "mean": {
+   "gpu_mw": 15290.1,
+   "ane_mw": 0.1,
+   "gpu_mhz": 1294.4
+  },
+  "first_third": {
+   "gpu_mw": 16904.4,
+   "ane_mw": 0.2,
+   "gpu_mhz": 1372.5
+  },
+  "last_third": {
+   "gpu_mw": 13920.6,
+   "ane_mw": 0.0,
+   "gpu_mhz": 1233.2
+  },
+  "gpu_plus_ane_J": 2629.9,
+  "mJ_per_unit": 52.6
+ },
+ {
+  "config": "split",
+  "wall_s": 115.8,
+  "units_per_s": 431.8,
+  "gpu_units": 29191,
+  "ane_units": 20809,
+  "mean": {
+   "gpu_mw": 12947.4,
+   "ane_mw": 3245.9,
+   "gpu_mhz": 1218.5
+  },
+  "first_third": {
+   "gpu_mw": 15628.7,
+   "ane_mw": 3319.0,
+   "gpu_mhz": 1356.4
+  },
+  "last_third": {
+   "gpu_mw": 10468.4,
+   "ane_mw": 3193.0,
+   "gpu_mhz": 1102.1
+  },
+  "gpu_plus_ane_J": 1813.7,
+  "mJ_per_unit": 36.27
+ },
+ {
+  "config": "gpu_only",
+  "wall_s": 179.1,
+  "units_per_s": 279.1,
+  "gpu_units": 50000,
+  "ane_units": 0,
+  "mean": {
+   "gpu_mw": 14752.2,
+   "ane_mw": 0.0,
+   "gpu_mhz": 1272.4
+  },
+  "first_third": {
+   "gpu_mw": 16779.2,
+   "ane_mw": 0.0,
+   "gpu_mhz": 1365.9
+  },
+  "last_third": {
+   "gpu_mw": 13023.7,
+   "ane_mw": 0.0,
+   "gpu_mhz": 1199.0
+  },
+  "gpu_plus_ane_J": 2589.0,
+  "mJ_per_unit": 51.78
+ }
+]

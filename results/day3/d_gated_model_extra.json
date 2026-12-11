@@ -1,0 +1,187 @@
+{
+ "V1": 23.23312498629093,
+ "V2": 31.511958048213273,
+ "D": 2.66,
+ "rows": [
+  {
+   "request": "short_explain",
+   "tau": 0.0,
+   "speedup": 1.0007105296535497
+  },
+  {
+   "request": "short_explain",
+   "tau": 0.3,
+   "speedup": 1.0235216715530273
+  },
+  {
+   "request": "short_explain",
+   "tau": 0.5,
+   "speedup": 1.0202411374612603
+  },
+  {
+   "request": "short_explain",
+   "tau": 0.6,
+   "speedup": 1.0147105886660797
+  },
+  {
+   "request": "short_explain",
+   "tau": 0.7,
+   "speedup": 1.0280602819436304
+  },
+  {
+   "request": "short_explain",
+   "tau": 0.8,
+   "speedup": 1.0233371417231538
+  },
+  {
+   "request": "short_explain",
+   "tau": 0.9,
+   "speedup": 1.0105694868971662
+  },
+  {
+   "request": "short_explain",
+   "tau": 0.95,
+   "speedup": 1.0026091869832026
+  },
+  {
+   "request": "short_explain",
+   "tau": 1.01,
+   "speedup": 0.8972700281867
+  },
+  {
+   "request": "short_code",
+   "tau": 0.0,
+   "speedup": 1.1128121025603455
+  },
+  {
+   "request": "short_code",
+   "tau": 0.3,
+   "speedup": 1.1162702437052747
+  },
+  {
+   "request": "short_code",
+   "tau": 0.5,
+   "speedup": 1.1148734622651166
+  },
+  {
+   "request": "short_code",
+   "tau": 0.6,
+   "speedup": 1.1138145076477983
+  },
+  {
+   "request": "short_code",
+   "tau": 0.7,
+   "speedup": 1.1263767943054552
+  },
+  {
+   "request": "short_code",
+   "tau": 0.8,
+   "speedup": 1.1193016650485728
+  },
+  {
+   "request": "short_code",
+   "tau": 0.9,
+   "speedup": 1.1203158009621723
+  },
+  {
+   "request": "short_code",
+   "tau": 0.95,
+   "speedup": 1.0986528680221976
+  },
+  {
+   "request": "short_code",
+   "tau": 1.01,
+   "speedup": 0.8972700281867
+  },
+  {
+   "request": "doc_summarize",
+   "tau": 0.0,
+   "speedup": 0.9698576633527779
+  },
+  {
+   "request": "doc_summarize",
+   "tau": 0.3,
+   "speedup": 0.983390415857234
+  },
+  {
+   "request": "doc_summarize",
+   "tau": 0.5,
+   "speedup": 1.0008923116160195
+  },
+  {
+   "request": "doc_summarize",
+   "tau": 0.6,
+   "speedup": 1.0056381155380927
+  },
+  {
+   "request": "doc_summarize",
+   "tau": 0.7,
+   "speedup": 1.005048662416755
+  },
+  {
+   "request": "doc_summarize",
+   "tau": 0.8,
+   "speedup": 1.0184232255429877
+  },
+  {
+   "request": "doc_summarize",
+   "tau": 0.9,
+   "speedup": 1.0271132902895668
+  },
+  {
+   "request": "doc_summarize",
+   "tau": 0.95,
+   "speedup": 1.0229627214555592
+  },
+  {
+   "request": "doc_summarize",
+   "tau": 1.01,
+   "speedup": 0.8972700281867
+  },
+  {
+   "request": "doc_questions",
+   "tau": 0.0,
+   "speedup": 1.0114357085003478
+  },
+  {
+   "request": "doc_questions",
+   "tau": 0.3,
+   "speedup": 1.0191657040668682
+  },
+  {
+   "request": "doc_questions",
+   "tau": 0.5,
+   "speedup": 1.0379763640515987
+  },
+  {
+   "request": "doc_questions",
+   "tau": 0.6,
+   "speedup": 1.049174480535178
+  },
+  {
+   "request": "doc_questions",
+   "tau": 0.7,
+   "speedup": 1.0513044904757027
+  },
+  {
+   "request": "doc_questions",
+   "tau": 0.8,
+   "speedup": 1.0609201911244512
+  },
+  {
+   "request": "doc_questions",
+   "tau": 0.9,
+   "speedup": 1.0420585701428975
+  },
+  {
+   "request": "doc_questions",
+   "tau": 0.95,
+   "speedup": 1.0279671885977228
+  },
+  {
+   "request": "doc_questions",
+   "tau": 1.01,
+   "speedup": 0.8972700281867
+  }
+ ]
+}

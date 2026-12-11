@@ -1,0 +1,12 @@
+reuse gpu_only {'gpu': {'calls': 28095, 'calls_per_s': 3507.378, 'median_ms': 0.286, 'p95_ms': 0.299, 'logical_weight_GBps': 11.734, 'tokens_per_s': 28059.02}}
+reuse ane_only {'ane': {'calls': 15645, 'calls_per_s': 1955.276, 'median_ms': 0.511, 'p95_ms': 0.524, 'logical_weight_GBps': 23.258, 'tokens_per_s': 250275.289}}
+reuse both {'gpu': {'calls': 5794, 'calls_per_s': 723.13, 'median_ms': 1.35, 'p95_ms': 2.059, 'logical_weight_GBps': 2.419, 'tokens_per_s': 5785.036}, 'ane': {'calls': 6042, 'calls_per_s': 754.082, 'median_ms': 1.308, 'p95_ms': 2.048, 'logical_weight_GBps': 8.97, 'tokens_per_s': 96522.443}}
+reuse gpu_only {'gpu': {'calls': 28028, 'calls_per_s': 3499.17, 'median_ms': 0.286, 'p95_ms': 0.298, 'logical_weight_GBps': 11.706, 'tokens_per_s': 27993.358}}
+reuse ane_only {'ane': {'calls': 15663, 'calls_per_s': 1955.311, 'median_ms': 0.511, 'p95_ms': 0.524, 'logical_weight_GBps': 23.258, 'tokens_per_s': 250279.865}}
+reuse both {'gpu': {'calls': 5675, 'calls_per_s': 708.3, 'median_ms': 1.388, 'p95_ms': 2.06, 'logical_weight_GBps': 2.37, 'tokens_per_s': 5666.403}, 'ane': {'calls': 5895, 'calls_per_s': 735.759, 'median_ms': 1.36, 'p95_ms': 2.049, 'logical_weight_GBps': 8.752, 'tokens_per_s': 94177.111}}
+noreuse gpu_only {'gpu': {'calls': 28606, 'calls_per_s': 3571.177, 'median_ms': 0.281, 'p95_ms': 0.293, 'logical_weight_GBps': 11.947, 'tokens_per_s': 28569.417}}
+noreuse ane_only {'ane': {'calls': 16026, 'calls_per_s': 2002.498, 'median_ms': 0.501, 'p95_ms': 0.512, 'logical_weight_GBps': 23.819, 'tokens_per_s': 256319.803}}
+noreuse both {'gpu': {'calls': 5373, 'calls_per_s': 670.47, 'median_ms': 1.467, 'p95_ms': 2.227, 'logical_weight_GBps': 2.243, 'tokens_per_s': 5363.759}, 'ane': {'calls': 5489, 'calls_per_s': 684.945, 'median_ms': 1.456, 'p95_ms': 2.213, 'logical_weight_GBps': 8.147, 'tokens_per_s': 87672.945}}
+noreuse gpu_only {'gpu': {'calls': 28432, 'calls_per_s': 3549.537, 'median_ms': 0.283, 'p95_ms': 0.296, 'logical_weight_GBps': 11.875, 'tokens_per_s': 28396.297}}
+noreuse ane_only {'ane': {'calls': 15504, 'calls_per_s': 1936.074, 'median_ms': 0.517, 'p95_ms': 0.529, 'logical_weight_GBps': 23.029, 'tokens_per_s': 247817.46}}
+noreuse both {'gpu': {'calls': 5441, 'calls_per_s': 679.108, 'median_ms': 1.458, 'p95_ms': 2.164, 'logical_weight_GBps': 2.272, 'tokens_per_s': 5432.868}, 'ane': {'calls': 5646, 'calls_per_s': 704.695, 'median_ms': 1.425, 'p95_ms': 2.131, 'logical_weight_GBps': 8.382, 'tokens_per_s': 90200.984}}

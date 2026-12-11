@@ -1,0 +1,28 @@
+== sync_rebuild_gather_6L (sync_control 5,8,11,14,17,20;rebuild resident) start 11:09:04
+setup: {"layers": [5, 8, 11, 14, 17, 20], "mode": "rebuild", "note": "control, no ANE", "chunk": "256", "swa": "3", "setup_s": 2.7542002499103546e-05, "engine": "resident", "offload": false, "opt": "sync_control", "arg": "5,8,11,14,17,20;rebuild", "time": "2026-12-09 11:09:09"}
+in 128 out 128: TTFT 174 -> 190 ms, decode 50.4 -> 50.3 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 175 -> 190 ms, decode 48.8 -> 49.2 tok/s, tokens equal True (first diff None)
+in 128 out 512: TTFT 177 -> 200 ms, decode 47.3 -> 47.3 tok/s, tokens equal True (first diff None)
+in 512 out 128: TTFT 559 -> 643 ms, decode 45.4 -> 45.5 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 562 -> 656 ms, decode 44.4 -> 44.4 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 587 -> 655 ms, decode 42.4 -> 42.8 tok/s, tokens equal True (first diff None)
+== sync_rebuild_gather_6L done 11:10:33
+== bfused_6L_top4_jitwarm_gather (b_fused 5,8,11,14,17,20:4:overlap:prewarm:jitwarm resident) start 11:10:33
+setup: {"layers": {"5": {"experts": [30, 104, 2, 75], "prefill_share_of_selected": 0.22797439759036145, "convert_s": 3.703020583023317, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.010638416977599263}, "8": {"experts": [89, 125, 115, 1], "prefill_share_of_selected": 0.21857115963855422, "convert_s": 2.538965542044025, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.010772417008
+in 128 out 128: TTFT 179 -> 217 ms, decode 49.1 -> 49.3 tok/s, tokens equal False (first diff 27)
+in 128 out 256: TTFT 182 -> 217 ms, decode 47.4 -> 48.1 tok/s, tokens equal False (first diff 27)
+in 128 out 512: TTFT 189 -> 254 ms, decode 45.5 -> 44.3 tok/s, tokens equal False (first diff 27)
+in 512 out 128: TTFT 706 -> 818 ms, decode 41.5 -> 42.0 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 721 -> 881 ms, decode 40.2 -> 39.2 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 866 -> 962 ms, decode 34.9 -> 36.7 tok/s, tokens equal False (first diff 160)
+== bfused_6L_top4_jitwarm_gather done 11:12:51
+== bfused_L14_top4_jitwarm_gather (b_fused 14:4:overlap:prewarm:jitwarm resident) start 11:12:51
+setup: {"layers": {"14": {"experts": [40, 100, 126, 115], "prefill_share_of_selected": 0.21707454819277108, "convert_s": 3.665105084015522, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.011441832990385592}}, "topn": 4, "overlap": true, "buckets": [8, 16, 32, 64, 128, 256], "setup_s": 6.927061916969251, "prewarm": true, "jitwarm": true, "chunk": "256", "swa": "3", "engine": "resident", "offload": false, "opt": "b_fused", "arg": "14:4:overlap:prewarm:jitwarm", "time": "2026-12-09 11:13:02"}
+in 128 out 128: TTFT 178 -> 292 ms, decode 36.8 -> 38.4 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 293 -> 291 ms, decode 36.4 -> 37.1 tok/s, tokens equal False (first diff 183)
+in 128 out 512: TTFT 294 -> 300 ms, decode 35.5 -> 35.6 tok/s, tokens equal False (first diff 183)
+in 512 out 128: TTFT 898 -> 1012 ms, decode 35.4 -> 35.5 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 909 -> 972 ms, decode 34.7 -> 35.0 tok/s, tokens equal False (first diff 160)
+in 512 out 512: TTFT 916 -> 945 ms, decode 34.2 -> 34.1 tok/s, tokens equal False (first diff 160)
+== bfused_L14_top4_jitwarm_gather done 11:14:53
+QUEUE2 DONE

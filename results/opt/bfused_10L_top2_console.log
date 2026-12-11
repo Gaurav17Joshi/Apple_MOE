@@ -1,0 +1,15 @@
+vm.swapusage: total = 3072.00M  used = 1805.75M  free = 1266.25M  (encrypted)
+Pageouts:                                      15582.
+Swapouts:                                    5542668.
+== bfused_10L_top2_overlap (b_fused 2,5,8,11,14,17,20,23,26,29:2:overlap resident) start 04:09:10
+setup: {"layers": {"2": {"experts": [6, 121], "prefill_share_of_selected": 0.13527861445783132, "convert_s": 2.4807262500398792, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.0065590410376898944}, "5": {"experts": [30, 104], "prefill_share_of_selected": 0.13120293674698796, "convert_s": 1.4461384169990197, "planned": ["ios18.gelu:MLNeuralEngineComputeDevice", "ios18.matmul:MLNeuralEngineComputeDevice", "ios18.mul:MLNeuralEngineComputeDevice"], "shape_warmup_s": 0.006182167038787156}, "8":
+in 128 out 128: TTFT 178 -> 205 ms, decode 49.3 -> 49.3 tok/s, tokens equal False (first diff 0)
+in 128 out 256: TTFT 179 -> 203 ms, decode 48.0 -> 48.0 tok/s, tokens equal False (first diff 0)
+in 128 out 512: TTFT 179 -> 329 ms, decode 46.2 -> 46.2 tok/s, tokens equal False (first diff 0)
+in 512 out 128: TTFT 577 -> 741 ms, decode 44.4 -> 44.4 tok/s, tokens equal False (first diff 1)
+in 512 out 256: TTFT 580 -> 709 ms, decode 43.6 -> 43.5 tok/s, tokens equal False (first diff 1)
+in 512 out 512: TTFT 600 -> 714 ms, decode 41.4 -> 41.7 tok/s, tokens equal False (first diff 1)
+== bfused_10L_top2_overlap done 04:11:15
+vm.swapusage: total = 3072.00M  used = 1985.25M  free = 1086.75M  (encrypted)
+Pageouts:                                      15766.
+Swapouts:                                    5614064.

@@ -1,0 +1,18 @@
+== sync_control_6L (sync_control 5,8,11,14,17,20 resident) start 10:36:53
+setup: {"layers": [5, 8, 11, 14, 17, 20], "note": "control: B wrapping, no ANE", "chunk": "256", "swa": "3", "setup_s": 2.3333996068686247e-05, "engine": "resident", "offload": false, "opt": "sync_control", "arg": "5,8,11,14,17,20", "time": "2026-12-09 10:36:57"}
+in 128 out 128: TTFT 221 -> 238 ms, decode 45.2 -> 45.4 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 211 -> 230 ms, decode 45.1 -> 45.0 tok/s, tokens equal False (first diff 149)
+in 128 out 512: TTFT 212 -> 239 ms, decode 43.6 -> 42.7 tok/s, tokens equal False (first diff 149)
+in 512 out 128: TTFT 829 -> 886 ms, decode 39.8 -> 40.5 tok/s, tokens equal False (first diff 93)
+in 512 out 256: TTFT 855 -> 958 ms, decode 38.6 -> 37.3 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 1055 -> 984 ms, decode 33.3 -> 34.8 tok/s, tokens equal True (first diff None)
+== sync_control_6L done 10:38:36
+== sync_control_1L (sync_control 14 resident) start 10:38:36
+setup: {"layers": [14], "note": "control: B wrapping, no ANE", "chunk": "256", "swa": "3", "setup_s": 2.3792032152414322e-05, "engine": "resident", "offload": false, "opt": "sync_control", "arg": "14", "time": "2026-12-09 10:38:41"}
+in 128 out 128: TTFT 385 -> 305 ms, decode 35.1 -> 36.5 tok/s, tokens equal True (first diff None)
+in 128 out 256: TTFT 299 -> 299 ms, decode 35.6 -> 35.8 tok/s, tokens equal True (first diff None)
+in 128 out 512: TTFT 305 -> 317 ms, decode 35.0 -> 34.8 tok/s, tokens equal True (first diff None)
+in 512 out 128: TTFT 935 -> 1063 ms, decode 34.7 -> 34.6 tok/s, tokens equal True (first diff None)
+in 512 out 256: TTFT 943 -> 1055 ms, decode 34.2 -> 34.1 tok/s, tokens equal True (first diff None)
+in 512 out 512: TTFT 932 -> 959 ms, decode 33.6 -> 33.6 tok/s, tokens equal True (first diff None)
+== sync_control_1L done 10:40:33
